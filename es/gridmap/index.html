@@ -35,10 +35,13 @@ gtag('set','url_passthrough',true);gtag('set','ads_data_redaction',true);</scrip
   #map{position:absolute;inset:0;background:#0b0e0f;cursor:crosshair;}
   .leaflet-control-attribution{background:rgba(0,0,0,0.5)!important;color:var(--ink-dim)!important;font-size:9px;}
   .leaflet-control-attribution a{color:var(--accent)!important;}
-  #topbar{position:absolute;top:10px;left:10px;right:10px;z-index:1000;display:flex;flex-wrap:wrap;gap:8px;align-items:center;pointer-events:none;}
+  #topbar{position:absolute;top:10px;left:10px;right:10px;z-index:1000;display:flex;flex-direction:column;align-items:flex-start;gap:8px;pointer-events:none;}
+  #row1,#row2{display:flex;flex-wrap:wrap;gap:8px;align-items:center;width:100%;}
+  #row1{position:relative;z-index:20;}
+  #row2{position:relative;z-index:10;}
   #topbar>*{pointer-events:auto;}
   .brand{font-family:var(--mono);font-size:13px;letter-spacing:.12em;color:var(--accent);background:var(--panel);border:1px solid var(--panel-border);padding:9px 14px;border-radius:10px;backdrop-filter:blur(8px);text-transform:uppercase;white-space:nowrap;}
-  #searchbox{display:flex;gap:6px;flex:1 1 260px;max-width:460px;position:relative;}
+  #searchbox{display:flex;gap:6px;flex:1 1 260px;max-width:460px;position:relative;z-index:30;}
   #q{flex:1;min-width:0;background:var(--panel);color:var(--ink);border:1px solid var(--panel-border);border-radius:10px;padding:9px 12px;font:14px var(--sans);outline:none;backdrop-filter:blur(8px);}
   #q:focus{border-color:var(--accent);}
   .btn,select{background:var(--panel);color:var(--ink);border:1px solid var(--panel-border);border-radius:10px;padding:9px 12px;font:13px var(--sans);cursor:pointer;backdrop-filter:blur(8px);outline:none;}
@@ -68,6 +71,7 @@ gtag('set','url_passthrough',true);gtag('set','ads_data_redaction',true);</scrip
 <div id="app">
   <div id="map"></div>
   <div id="topbar">
+    <div id="row1">
     <div class="brand">GridMap PU4FOS</div>
     <form id="searchbox" autocomplete="off">
       <input id="q" type="search" placeholder="Buscar lugar, locator o lat, lon…" aria-label="Buscar">
@@ -75,11 +79,14 @@ gtag('set','url_passthrough',true);gtag('set','ads_data_redaction',true);</scrip
       <button class="btn" id="me" type="button" title="Mi ubicación">📍</button>
       <ul id="results"></ul>
     </form>
+    </div>
+    <div id="row2">
     <button class="btn on" id="grid" type="button" title="Activar/desactivar grid (tecla G)">Grid</button>
     <select id="lvl" aria-label="Nivel" title="Nivel">
       <option value="auto">Auto (zoom)</option><option value="0">Campo (2)</option><option value="1">Cuadrado (4)</option><option value="2">Subcuadrado (6)</option><option value="3">Extendido (8)</option>
     </select>
     <div id="basemaps"><button data-layer="light" class="active">Claro</button><button data-layer="dark">Oscuro</button><button data-layer="sat">Satélite</button></div>
+    </div>
   </div>
   <div id="info">
     Marcador: <b id="mLoc">—</b> <small id="mLoc8"></small><button id="copy" type="button" title="Copiar locator">⧉</button><br>
