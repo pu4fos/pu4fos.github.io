@@ -67,3 +67,6 @@ https://pu4fos.github.io/es/twqsl/
 https://pu4fos.github.io/gridtrack/
 https://pu4fos.github.io/pt/gridtrack/
 https://pu4fos.github.io/es/gridtrack/
+https://pu4fos.github.io/gridmap/
+https://pu4fos.github.io/pt/gridmap/
+https://pu4fos.github.io/es/gridmap/

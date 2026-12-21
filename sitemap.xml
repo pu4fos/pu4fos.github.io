@@ -487,4 +487,25 @@
 		<xhtml:link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/gridtrack/"/>
 		<xhtml:link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/gridtrack/"/>
 	</url>
+	<url>
+		<loc>https://pu4fos.github.io/gridmap/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://pu4fos.github.io/gridmap/"/>
+		<xhtml:link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/gridmap/"/>
+		<xhtml:link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/gridmap/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/gridmap/"/>
+	</url>
+	<url>
+		<loc>https://pu4fos.github.io/pt/gridmap/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://pu4fos.github.io/gridmap/"/>
+		<xhtml:link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/gridmap/"/>
+		<xhtml:link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/gridmap/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/gridmap/"/>
+	</url>
+	<url>
+		<loc>https://pu4fos.github.io/es/gridmap/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://pu4fos.github.io/gridmap/"/>
+		<xhtml:link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/gridmap/"/>
+		<xhtml:link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/gridmap/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/gridmap/"/>
+	</url>
 </urlset>
