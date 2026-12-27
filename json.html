@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSV Shopee → JSON</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:1000px;margin:24px auto;padding:0 16px;color:#222}
+h1{font-size:20px}.box{border:2px dashed #bbb;border-radius:10px;padding:18px;text-align:center;background:#fafafa}
+.box.on{border-color:#ee4d2d;background:#fff4f1}
+button,.btn{background:#ee4d2d;color:#fff;border:0;border-radius:6px;padding:8px 14px;font-size:14px;cursor:pointer}
+button.sec{background:#666}button:disabled{opacity:.4;cursor:default}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:12.5px}th,td{border-bottom:1px solid #eee;padding:5px;text-align:left;vertical-align:top}
+td input[type=text]{width:100%;min-width:160px;font-size:12px}
+.muted{color:#777;font-size:12.5px}
+</style></head><body>
+<h1>CSV da Shopee Afiliados → products.json</h1>
+<div class="box" id="drop">
+  Arraste o CSV aqui ou <input type="file" id="f" accept=".csv,text/csv">
+  <div class="muted">Tudo roda no seu navegador; nada é enviado a lugar nenhum.</div>
+</div>
+<div class="row">
+  <label>JSON anterior (opcional, para manter as fotos já preenchidas): <input type="file" id="prev" accept=".json,application/json"></label>
+</div>
+<div id="app" hidden>
+  <div class="row">
+    <label>Ordenar <select id="ord"><option value="">como veio</option><option value="vendas">mais vendidos</option><option value="comissao">maior comissão</option></select></label>
+    <label>Máx. <input type="number" id="max" value="0" min="0" style="width:60px"> <span class="muted">(0 = todos)</span></label>
+    <label><input type="checkbox" id="semfoto" checked> incluir produtos sem foto</label>
+    <button id="dl">Baixar products.json</button>
+    <button id="cp" class="sec">Copiar JSON</button>
+    <span id="info" class="muted"></span>
+  </div>
+  <div class="muted">Coluna "Foto": cole o endereço da imagem (botão direito na foto → copiar endereço da imagem) ou deixe vazio.</div>
+  <table><thead><tr><th>✔</th><th>Produto</th><th>Preço</th><th>Vendas</th><th>Comissão</th><th>Foto (URL)</th></tr></thead><tbody id="tb"></tbody></table>
+</div>
+<script>
+/*PARSER*/
+function parseCSV(t){
+  t=t.replace(/^\uFEFF/,"");var rows=[],r=[],f="",q=false;
+  for(var i=0;i<t.length;i++){var c=t[i];
+    if(q){ if(c=='"'){ if(t[i+1]=='"'){f+='"';i++;} else q=false; } else f+=c; }
+    else if(c=='"') q=true;
+    else if(c==","){r.push(f);f="";}
+    else if(c=="\n"||c=="\r"){ if(c=="\r"&&t[i+1]=="\n")i++; r.push(f);f=""; if(r.length>1||r[0]!=="")rows.push(r); r=[]; }
+    else f+=c;
+  }
+  if(f!==""||r.length){r.push(f);rows.push(r);}
+  return rows;
+}
+function num(s){var n=parseFloat(String(s||"").replace("R$","").replace(/\./g,"").replace(",",".").trim());return isNaN(n)?0:n;}
+function csvParaProdutos(texto){
+  var rows=parseCSV(texto);if(!rows.length)return[];
+  var h=rows[0].map(function(x){return x.trim();}),ix=function(n){return h.indexOf(n);};
+  var c={id:ix("ID do Item"),nome:ix("Nome do Item"),preco:ix("Preço"),vendas:ix("Vendas"),loja:ix("Nome da Loja"),
+         com:ix("Comissão"),oferta:ix("Link de Oferta"),img:ix("Imagem")};
+  if(c.nome<0||c.oferta<0)throw new Error("Não parece o CSV de links em lote da Shopee (faltam 'Nome do Item' / 'Link de Oferta').");
+  return rows.slice(1).filter(function(r){return r[c.oferta];}).map(function(r){return{
+    id:(r[c.id]||"").trim(),titulo:r[c.nome].trim(),preco:num(r[c.preco]),vendas:Math.round(num(r[c.vendas])),
+    loja:c.loja>=0?(r[c.loja]||"").trim():"",comissao:num(r[c.com]),link:r[c.oferta].trim(),imagem:c.img>=0?(r[c.img]||"").trim():""};});
+}
+/*FIM PARSER*/
+var P=[],imgs={};
+var $=function(i){return document.getElementById(i);};
+function lerArquivo(file,cb){var fr=new FileReader();fr.onload=function(){cb(fr.result);};fr.readAsText(file,"utf-8");}
+function carregar(file){lerArquivo(file,function(t){
+  try{P=csvParaProdutos(t);}catch(e){alert(e.message);return;}
+  P.forEach(function(p){p._on=true;if(!p.imagem&&imgs[p.id])p.imagem=imgs[p.id];});
+  $("app").hidden=false;render();});}
+function render(){
+  var tb=$("tb");tb.innerHTML="";
+  P.forEach(function(p,i){var tr=document.createElement("tr");
+    tr.innerHTML='<td><input type="checkbox" '+(p._on?"checked":"")+'></td><td></td><td>R$ '+p.preco.toFixed(2).replace(".",",")+
+      '</td><td>'+p.vendas+'</td><td>R$ '+p.comissao.toFixed(2).replace(".",",")+'</td><td><input type="text" placeholder="https://…"></td>';
+    tr.children[1].textContent=p.titulo+" — "+p.loja;
+    var cb=tr.querySelector("input[type=checkbox]"),tx=tr.querySelector("input[type=text]");tx.value=p.imagem;
+    cb.onchange=function(){p._on=cb.checked;atualiza();};tx.oninput=function(){p.imagem=tx.value.trim();if(p.id)imgs[p.id]=p.imagem;atualiza();};
+    tb.appendChild(tr);});atualiza();
+}
+function saida(){
+  var l=P.filter(function(p){return p._on&&($("semfoto").checked||p.imagem);});
+  var o=$("ord").value;if(o==="vendas")l.sort(function(a,b){return b.vendas-a.vendas;});if(o==="comissao")l.sort(function(a,b){return b.comissao-a.comissao;});
+  var m=+$("max").value;if(m>0)l=l.slice(0,m);
+  return{atualizado_em:new Date().toISOString(),produtos:l.map(function(p){return{id:p.id,titulo:p.titulo,preco:p.preco,vendas:p.vendas,loja:p.loja,comissao:p.comissao,link:p.link,imagem:p.imagem};})};
+}
+function atualiza(){var s=saida();$("info").textContent=s.produtos.length+" de "+P.length+" produtos; "+s.produtos.filter(function(p){return p.imagem;}).length+" com foto";}
+["ord","max","semfoto"].forEach(function(i){$(i).onchange=atualiza;});
+$("dl").onclick=function(){var a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(saida(),null,1)],{type:"application/json"}));a.download="products.json";a.click();};
+$("cp").onclick=function(){navigator.clipboard.writeText(JSON.stringify(saida(),null,1));$("cp").textContent="Copiado!";setTimeout(function(){$("cp").textContent="Copiar JSON";},1500);};
+$("f").onchange=function(){if(this.files[0])carregar(this.files[0]);};
+$("prev").onchange=function(){if(!this.files[0])return;lerArquivo(this.files[0],function(t){
+  try{var j=JSON.parse(t);(j.produtos||j).forEach(function(p){if(p.id&&p.imagem)imgs[p.id]=p.imagem;});
+    P.forEach(function(p){if(!p.imagem&&imgs[p.id])p.imagem=imgs[p.id];});if(P.length)render();}catch(e){alert("JSON inválido");}});};
+var d=$("drop");d.ondragover=function(e){e.preventDefault();d.classList.add("on");};d.ondragleave=function(){d.classList.remove("on");};
+d.ondrop=function(e){e.preventDefault();d.classList.remove("on");if(e.dataTransfer.files[0])carregar(e.dataTransfer.files[0]);};
+</script></body></html>
