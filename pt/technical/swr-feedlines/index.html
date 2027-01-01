@@ -3,30 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ROE e Linhas de Transmissão — Impedância, Coaxial e Casamento</title>
-<meta name="description" content="O que a ROE realmente significa, como funcionam o cabo coaxial e o casamento de impedância, e por que 50 ohms importa. Conceitos práticos de casamento de">
-<link rel="canonical" href="https://pu4fos.github.io/pt/technical/swr-feedlines/">
-<link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/swr-feedlines/">
-<link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/swr-feedlines/">
-<link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/technical/swr-feedlines/">
-<link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/swr-feedlines/">
+<title>ROE (SWR) e Cabos Coaxiais — Reflexão, Perda de Retorno, Perda no Cabo e Casamento | PU4FOS</title>
+<meta name="description" content="O que a ROE realmente significa: descasamento de impedância, coeficiente de reflexão, perda de retorno e perda por descasamento com tabela de consulta; tipos de coaxial (RG-58, RG-213, LMR-400) com perda por 100 m, baluns, acopladores e como medir corretamente.">
+<meta name="keywords" content="ROE, SWR, VSWR, relação de onda estacionária, coaxial, linha de transmissão, RG-58, RG-213, LMR-400, perda de retorno, coeficiente de reflexão, casamento de impedância, acoplador de antena, balun">
+<link rel="canonical" href="https://pu4fos.github.io/pt/pt/technical/swr-feedlines/">
+<link rel="alternate" hreflang="en" href="https://pu4fos.github.io/pt/technical/swr-feedlines/">
+<link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/pt/technical/swr-feedlines/">
+<link rel="alternate" hreflang="es" href="https://pu4fos.github.io/pt/es/technical/swr-feedlines/">
+<link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/pt/technical/swr-feedlines/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="PU4FOS">
 <meta name="theme-color" content="#090909">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PU4FOS">
-<meta property="og:title" content="ROE e Linhas de Transmissão — Impedância, Coaxial e Casamento">
-<meta property="og:description" content="O que a ROE realmente significa, como funcionam o cabo coaxial e o casamento de impedância, e por que 50 ohms importa. Conceitos práticos de casamento de">
-<meta property="og:url" content="https://pu4fos.github.io/pt/technical/swr-feedlines/">
-<meta property="og:image" content="https://pu4fos.github.io/assets/img/logo.png">
-<meta property="og:image:alt" content="PU4FOS">
+<meta property="og:title" content="ROE (SWR) e Cabos Coaxiais — Reflexão, Perda de Retorno, Perda no Cabo e Casamento | PU4FOS">
+<meta property="og:description" content="O que a ROE realmente significa: descasamento de impedância, coeficiente de reflexão, perda de retorno e perda por descasamento com tabela de consulta; tipos de coaxial (RG-58, RG-213, LMR-400) com perda por 100 m, baluns, acopladores e como medir corretamente.">
+<meta property="og:url" content="https://pu4fos.github.io/pt/pt/technical/swr-feedlines/">
+<meta property="og:image" content="https://pu4fos.github.io/pt/assets/img/technical/swr-feedlines/swr-feedlines-transmission-line-reflections.gif">
+<meta property="og:image:alt" content="ROE e linhas de transmissão">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ROE e Linhas de Transmissão — Impedância, Coaxial e Casamento">
-<meta name="twitter:description" content="O que a ROE realmente significa, como funcionam o cabo coaxial e o casamento de impedância, e por que 50 ohms importa. Conceitos práticos de casamento de">
-<meta name="twitter:image" content="https://pu4fos.github.io/assets/img/logo.png">
+<meta name="twitter:title" content="ROE (SWR) e Cabos Coaxiais — Reflexão, Perda de Retorno, Perda no Cabo e Casamento | PU4FOS">
+<meta name="twitter:description" content="O que a ROE realmente significa: descasamento de impedância, coeficiente de reflexão, perda de retorno e perda por descasamento com tabela de consulta; tipos de coaxial (RG-58, RG-213, LMR-400) com perda por 100 m, baluns, acopladores e como medir corretamente.">
+<meta name="twitter:image" content="https://pu4fos.github.io/pt/assets/img/technical/swr-feedlines/swr-feedlines-transmission-line-reflections.gif">
 <link rel="icon" type="image/png" href="/assets/img/logo.png">
 <link rel="apple-touch-icon" href="/assets/img/logo.png">
 <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -49,7 +50,8 @@
 <meta name="google-adsense-account" content="ca-pub-2979531486195420">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2979531486195420" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="/assets/css/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pu4fos.github.io/#website", "url": "https://pu4fos.github.io/", "name": "PU4FOS", "description": "Amateur radio station, tools and knowledge base by PU4FOS.", "inLanguage": "pt-BR"}, {"@type": "Person", "@id": "https://pu4fos.github.io/#person", "name": "Fernando (PU4FOS)", "jobTitle": "Amateur radio operator", "url": "https://pu4fos.github.io/", "address": {"@type": "PostalAddress", "addressLocality": "Belo Horizonte", "addressRegion": "MG", "addressCountry": "BR"}}, {"@type": "Article", "@id": "https://pu4fos.github.io/pt/technical/swr-feedlines/#webpage", "url": "https://pu4fos.github.io/pt/technical/swr-feedlines/", "name": "ROE e Linhas de Transmissão — Impedância, Coaxial e Casamento", "description": "O que a ROE realmente significa, como funcionam o cabo coaxial e o casamento de impedância, e por que 50 ohms importa. Conceitos práticos de casamento de", "isPartOf": {"@id": "https://pu4fos.github.io/#website"}, "inLanguage": "pt-BR"}, {"@type": "Article", "headline": "ROE e linhas", "description": "O que a ROE realmente significa, como funcionam o cabo coaxial e o casamento de impedância, e por que 50 ohms importa. Conceitos práticos de casamento de", "author": {"@id": "https://pu4fos.github.io/#person"}, "publisher": {"@id": "https://pu4fos.github.io/#person"}, "datePublished": "2026-03-01", "dateModified": "2026-03-01", "mainEntityOfPage": "https://pu4fos.github.io/pt/technical/swr-feedlines/", "image": "https://pu4fos.github.io/assets/img/logo.png", "inLanguage": "pt-BR"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://pu4fos.github.io/pt/"}, {"@type": "ListItem", "position": 2, "name": "Biblioteca técnica", "item": "https://pu4fos.github.io/pt/technical/"}, {"@type": "ListItem", "position": 3, "name": "ROE e linhas", "item": "https://pu4fos.github.io/pt/technical/swr-feedlines/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pu4fos.github.io/#website","url":"https://pu4fos.github.io/","name":"PU4FOS","description":"Amateur radio station, tools and knowledge base by PU4FOS.","inLanguage":"pt-BR"},{"@type":"Person","@id":"https://pu4fos.github.io/#person","name":"Fernando (PU4FOS)","jobTitle":"Amateur radio operator","url":"https://pu4fos.github.io/","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},{"@type":"Article","@id":"https://pu4fos.github.io/pt/pt/technical/swr-feedlines/#article","url":"https://pu4fos.github.io/pt/pt/technical/swr-feedlines/","headline":"ROE e linhas de transmissão","name":"ROE (SWR) e Cabos Coaxiais — Reflexão, Perda de Retorno, Perda no Cabo e Casamento | PU4FOS","description":"O que a ROE realmente significa: descasamento de impedância, coeficiente de reflexão, perda de retorno e perda por descasamento com tabela de consulta; tipos de coaxial (RG-58, RG-213, LMR-400) com perda por 100 m, baluns, acopladores e como medir corretamente.","author":{"@id":"https://pu4fos.github.io/pt/#person"},"publisher":{"@id":"https://pu4fos.github.io/pt/#person"},"datePublished":"2026-03-01","dateModified":"2026-12-29","mainEntityOfPage":"https://pu4fos.github.io/pt/pt/technical/swr-feedlines/","image":"https://pu4fos.github.io/pt/assets/img/technical/swr-feedlines/swr-feedlines-transmission-line-reflections.gif","isPartOf":{"@id":"https://pu4fos.github.io/pt/#website"},"inLanguage":"pt-BR","keywords":"ROE, SWR, VSWR, relação de onda estacionária, coaxial, linha de transmissão, RG-58, RG-213, LMR-400, perda de retorno, coeficiente de reflexão, casamento de impedância, acoplador de antena, balun"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://pu4fos.github.io/pt/pt/"},{"@type":"ListItem","position":2,"name":"Biblioteca técnica","item":"https://pu4fos.github.io/pt/pt/technical/"},{"@type":"ListItem","position":3,"name":"ROE e linhas de transmissão","item":"https://pu4fos.github.io/pt/pt/technical/swr-feedlines/"}]}]}</script>
+
 </head>
 <body>
 <a class="skip-link" href="#main">Pular para o conteúdo</a>
@@ -64,22 +66,91 @@
 </div>
 <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile"><a href="/pt/">Início</a><a href="/pt/tools/">Ferramentas</a><a href="/pt/technical/">Aprender</a><a href="/pt/glossary/">Glossário</a><a href="/pt/history/">História</a><a href="/pt/bibliography/">Livros</a><a href="/pt/about/">Sobre</a></nav>
 </header>
-<nav class="crumb container" aria-label="Breadcrumb">Você está em: <a href="/pt/">Início</a> <span style="opacity:.5">/</span> <a href="/pt/technical/">Biblioteca técnica</a> <span style="opacity:.5">/</span> <span>ROE e linhas</span></nav><main id="main"><section class="section"><div class="container prose"><h1>ROE e linhas</h1>
-<p>Entre o rádio e a antena está a <strong>linha de transmissão</strong>, e o quão bem tudo está casado decide quanta potência de fato irradia. É aqui que entra o famoso número <strong>ROE</strong>.</p>
-<h2>Impedância e o mundo dos 50 ohms</h2>
-<p>Rádios, coaxial e a maioria das antenas são construídos em torno de uma impedância de <strong>50 ohms</strong>. Quando a impedância da antena na frequência de operação também parece 50 ohms, a energia flui bem. Quando não, parte da potência reflete de volta pela linha, formando ondas estacionárias.</p>
-<h2>Lendo a ROE</h2>
-<p>A <strong>ROE</strong> (Relação de Onda Estacionária) mede esse descasamento. O casamento perfeito é <strong>1:1</strong>; a maioria dos rádios opera bem abaixo de <strong>1,5:1</strong> e reduz a potência para se proteger acima de cerca de <strong>2:1</strong> ou <strong>3:1</strong>. ROE alta é sintoma, não doença — costuma indicar antena com comprimento errado, conector ruim ou água no coaxial.</p>
-<h2>Perda no coaxial e casamento</h2>
-<p>O cabo coaxial não é sem perdas: cabos finos e frequências altas desperdiçam mais sinal em calor, e essa perda <em>esconde</em> a ROE alta na estação. Escolha bom cabo, mantenha lances curtos em VHF/UHF e use um <strong>acoplador de antena</strong> apenas para satisfazer o rádio — lembre que ele não conserta a antena, só apresenta ao rádio uma carga de 50 ohms. A cura real é uma antena ressonante na sua faixa.</p>
+<nav class="crumb container" aria-label="Breadcrumb">Você está em: <a href="/pt/">Início</a> <span style="opacity:.5">/</span> <a href="/pt/technical/">Biblioteca técnica</a> <span style="opacity:.5">/</span> <span>ROE e linhas de transmissão</span></nav><main id="main"><section class="section"><div class="container prose"><!--pu4:article--><h1>ROE e linhas de transmissão</h1>
+<!--pu4:meta--><p class="article-meta">Última atualização: <time datetime="2026-12-29">2026-12-29</time></p><!--/pu4:meta-->
+<!--pu4:toc--><nav class="toc" aria-label="Neste artigo"><strong>Neste artigo</strong><ol><li><a href="#impedancia-caracteristica">Impedância característica</a></li><li><a href="#ondas-estacionarias-e-roe">Ondas estacionárias e ROE</a></li><li><a href="#quanta-potencia-realmente-se-perde">Quanta potência realmente se perde?</a></li><li><a href="#perda-no-cabo-e-roe">Perda no cabo e ROE</a></li><li><a href="#casamento-acopladores-e-baluns">Casamento, acopladores e baluns</a></li><li><a href="#medindo-a-roe-corretamente">Medindo a ROE corretamente</a></li><li><a href="#perguntas-comuns">Perguntas comuns</a></li><li><a href="#pontos-chave">Pontos-chave</a></li></ol></nav><!--/pu4:toc-->
+<p class="lead">"Minha ROE está 1,5 — isso é bom?" É uma das perguntas mais comuns do hobby, e a resposta quase sempre é "sim, pare de se preocupar". Para entender por quê — e quando a ROE <em>importa</em> — é preciso ver o que acontece no cabo.</p>
+<h2 id="impedancia-caracteristica">Impedância característica</h2>
+<p>Uma linha de transmissão (coaxial, fio paralelo, linha aberta) não é apenas um par de fios: sua geometria e isolante lhe dão uma <strong>impedância característica Z<sub>0</sub></strong>. É a razão entre a tensão e a corrente de uma onda que viaja pela linha. Z<sub>0</sub> não depende do comprimento do cabo e não pode ser medida com um multímetro. O radioamadorismo padronizou o coaxial de <strong>50 Ω</strong> (transmissores, instrumentos, a maioria das antenas modernas), enquanto a TV e algumas antenas multibanda usam linhas de 75 Ω ou 300 Ω/450 Ω.</p>
+<p>Quando a carga no fim da linha (a antena) tem a mesma impedância da linha, toda a potência que chega é absorvida. Quando não, parte da onda é <strong>refletida</strong> e volta em direção ao transmissor.</p>
+<figure class="diagram"><img src="/assets/img/technical/swr-feedlines/swr-feedlines-transmission-line-reflections.gif" alt="Animação de um pulso que viaja ao longo de uma linha de transmissão, chega ao fim e é refletido de volta" width="900" height="330" loading="lazy"><figcaption>Um pulso enviado por uma linha se reflete parcialmente numa carga descasada; num sinal senoidal, as ondas direta e refletida se somam formando uma onda estacionária.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Transmission_line_pulse_reflections.gif" target="_blank" rel="noopener">Sbyrnes321 · CC0 · Wikimedia Commons</a></span></figcaption></figure>
+<h2 id="ondas-estacionarias-e-roe">Ondas estacionárias e ROE</h2>
+<p>As ondas direta e refletida interferem. Onde se encontram em fase a tensão é máxima; onde se opõem, mínima. O padrão fica parado — uma <strong>onda estacionária</strong> — e a razão entre a tensão máxima e a mínima é a <strong>Relação de Onda Estacionária</strong> (ROE, em inglês SWR):</p>
+<figure class="diagram"><img src="/assets/img/technical/swr-feedlines/swr-feedlines-swr-diagram.svg" alt="Gráfico da tensão ao longo de uma linha de transmissão com máximo e mínimo marcados, e a ROE como a razão entre os dois" width="720" height="460" loading="lazy"><figcaption>A onda estacionária de tensão ao longo de uma linha descasada. ROE = V<sub>máx</sub> / V<sub>mín</sub>. Uma linha perfeitamente casada mostra tensão constante e ROE = 1:1.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Standing_Wave_Ratio.svg" target="_blank" rel="noopener">Inductiveload · Public domain · Wikimedia Commons</a></span></figcaption></figure>
+<div class="formula">ROE = V<sub>máx</sub> / V<sub>mín</sub> = (1 + |Γ|) / (1 − |Γ|)</div>
+<p>onde <strong>Γ</strong> (gama) é o <em>coeficiente de reflexão</em>, a fração da tensão que é refletida. Para uma carga resistiva R<sub>L</sub> numa linha de Z<sub>0</sub>:</p>
+<div class="formula">Γ = (R<sub>L</sub> − Z<sub>0</sub>) / (R<sub>L</sub> + Z<sub>0</sub>)   ⇒   ROE = R<sub>L</sub>/Z<sub>0</sub> (ou Z<sub>0</sub>/R<sub>L</sub>, o que for &gt; 1)</div>
+<div class="callout"><p><strong>Exemplos numa linha de 50 Ω</strong></p>
+<ul>
+<li>Carga de 50 Ω → ROE = 1:1 (perfeita).</li>
+<li>Carga de 75 Ω → ROE = 75/50 = <strong>1,5:1</strong>.</li>
+<li>Carga de 25 Ω → ROE = 50/25 = <strong>2:1</strong>.</li>
+<li>Carga de 200 Ω → ROE = <strong>4:1</strong>.</li>
+<li>Circuito aberto ou em curto → ROE = ∞.</li>
+</ul></div>
+<h2 id="quanta-potencia-realmente-se-perde">Quanta potência realmente se perde?</h2>
+<p>A potência refletida não é "queimada" — numa boa linha ela é simplesmente refletida de novo no lado do transmissor, soma-se à onda direta e (na maior parte) acaba irradiada. O que realmente importa é a <em>perda por descasamento</em> no transmissor, e a perda extra no cabo, causada pela mesma potência indo e voltando. Uma tabela de consulta:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>ROE</th><th>|Γ|</th><th>Perda de retorno (dB)</th><th>Potência refletida</th><th>Potência entregue à carga</th><th>Perda por descasamento (dB)</th></tr></thead>
+<tbody>
+<tr><td>1,0 : 1</td><td>0</td><td>∞</td><td>0 %</td><td>100 %</td><td>0</td></tr>
+<tr><td>1,2 : 1</td><td>0,09</td><td>20,8</td><td>0,8 %</td><td>99,2 %</td><td>0,03</td></tr>
+<tr><td>1,5 : 1</td><td>0,20</td><td>13,98</td><td>4 %</td><td>96 %</td><td>0,18</td></tr>
+<tr><td>2,0 : 1</td><td>0,33</td><td>9,54</td><td>11 %</td><td>89 %</td><td>0,51</td></tr>
+<tr><td>3,0 : 1</td><td>0,50</td><td>6,02</td><td>25 %</td><td>75 %</td><td>1,25</td></tr>
+<tr><td>5,0 : 1</td><td>0,67</td><td>3,52</td><td>44 %</td><td>56 %</td><td>2,5</td></tr>
+<tr><td>10 : 1</td><td>0,82</td><td>1,74</td><td>67 %</td><td>33 %</td><td>4,8</td></tr>
+</tbody></table></div>
+<div class="callout tip"><p>ROE 2:1 custa cerca de 0,5 dB — menos de um décimo de unidade S. Ninguém do outro lado percebe a diferença. As preocupações reais com ROE alta são outras: os transmissores modernos <em>reduzem a potência</em> (proteção) a partir de 2:1 ou 3:1, e um cabo longo e com perdas aumenta a perda combinada.</p></div>
+<h2 id="perda-no-cabo-e-roe">Perda no cabo e ROE</h2>
+<p>Todo coaxial tem perda, que cresce com a frequência e o comprimento. Com descasamento, o sinal percorre a linha mais de uma vez, então as perdas se somam. Uma tabela de perda em <em>linha casada</em> típica de cabos comuns de 50 Ω por 30 m (cerca de 100 pés) — consulte a folha de dados do seu cabo para valores exatos:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Cabo</th><th>Diâmetro</th><th>3,5 MHz</th><th>14 MHz</th><th>28 MHz</th><th>144 MHz</th><th>432 MHz</th></tr></thead>
+<tbody>
+<tr><td>RG-174</td><td>2,8 mm</td><td>≈ 3,3 dB</td><td>≈ 6,8 dB</td><td>≈ 9,5 dB</td><td>≈ 22 dB</td><td>≈ 40 dB</td></tr>
+<tr><td>RG-58</td><td>5 mm</td><td>≈ 1,3 dB</td><td>≈ 2,7 dB</td><td>≈ 3,9 dB</td><td>≈ 9,5 dB</td><td>≈ 18 dB</td></tr>
+<tr><td>RG-8X / mini-8</td><td>6,1 mm</td><td>≈ 0,9 dB</td><td>≈ 1,8 dB</td><td>≈ 2,6 dB</td><td>≈ 6 dB</td><td>≈ 11 dB</td></tr>
+<tr><td>RG-213 / RG-8</td><td>10,3 mm</td><td>≈ 0,6 dB</td><td>≈ 1,3 dB</td><td>≈ 1,9 dB</td><td>≈ 4,5 dB</td><td>≈ 8 dB</td></tr>
+<tr><td>Tipo LMR-400</td><td>10,3 mm</td><td>≈ 0,4 dB</td><td>≈ 0,8 dB</td><td>≈ 1,1 dB</td><td>≈ 2,6 dB</td><td>≈ 4,7 dB</td></tr>
+</tbody></table></div>
+<p><strong>Lendo a tabela.</strong> 30 m de RG-58 em 2 m (145 MHz) perdem cerca de 9,5 dB — só 11 % da potência chega à antena! O mesmo lance com LMR-400 perde 2,6 dB. Em HF, até o RG-58 serve para lances curtos. A regra: <strong>quanto maior a frequência e mais longo o lance, mais grosso o cabo necessário</strong>. Cabos com dielétrico de espuma perdem menos que os de dielétrico sólido; cabos só com malha são piores que os com blindagem adicional de fita metálica.</p>
+<p>Um efeito colateral importante: <strong>um cabo com perdas esconde uma antena ruim</strong>. Um cabo com 6 dB de perda (75 % da potência some) faz qualquer antena parecer ter ROE ≤ 1,5 no transmissor, porque a maior parte da onda refletida é absorvida pelo cabo na volta.</p>
+<h2 id="casamento-acopladores-e-baluns">Casamento, acopladores e baluns</h2>
+<ul>
+<li><strong>Corte a antena direito.</strong> A melhor cura para ROE alta é deixar a antena ressonante na frequência de operação (veja <a href="/pt/technical/antennas/">Antenas</a>).</li>
+<li><strong>Acoplador de antena (ATU).</strong> Um acoplador junto ao transmissor apresenta 50 Ω ao rádio, mas <em>não</em> elimina as ondas estacionárias no cabo entre o acoplador e a antena — ele evita os circuitos de proteção do rádio. Para antenas de fio multibanda alimentadas com linha aberta, é a solução padrão.</li>
+<li><strong>Seções de casamento.</strong> Uma seção de um quarto de onda de outra impedância pode transformar Z: Z<sub>m</sub> = √(Z<sub>1</sub> · Z<sub>2</sub>); uma seção de 75 Ω de um quarto de onda entre 50 Ω e 100 Ω é clássica.</li>
+<li><strong>Baluns e ununs.</strong> Um <em>balun</em> liga uma antena balanceada (dipolo) a um coaxial desbalanceado; um <em>unun</em> é de desbalanceado para desbalanceado (ex.: 9:1 para fios alimentados na ponta). As relações de impedância são 1:1, 4:1, 9:1...; a razão das impedâncias é o <em>quadrado</em> da razão de espiras. Um <strong>balun de corrente / choque</strong> na antena também impede correntes de modo comum na parte externa da malha.</li>
+<li><strong>Linha aberta / escada.</strong> Com perda de apenas algumas décimas de dB por 100 m mesmo com ROE alta, as linhas balanceadas com acoplador permitem que um único dipolo trabalhe em todas as bandas de HF.</li>
+</ul>
+<h2 id="medindo-a-roe-corretamente">Medindo a ROE corretamente</h2>
+<ol>
+<li><strong>Use o instrumento certo.</strong> Um medidor de ROE/potência em linha com o transmissor lê potência direta e refletida; um <em>analisador de antena</em> ou NanoVNA dá o quadro completo — ROE, resistência, reatância — em toda a banda.</li>
+<li><strong>Meça junto à antena</strong> sempre que possível, para eliminar o efeito de mascaramento do cabo. No mínimo, teste desconectando a antena: um cabo que mostra 1:1 numa carga fantasma de 50 Ω está bom.</li>
+<li><strong>Use pouca potência.</strong> Alguns watts bastam para ler a ROE num medidor analógico; use portadora FM/CW e nunca acione um transmissor em cabo aberto ou em curto com potência total.</li>
+<li><strong>Calibre numa carga fantasma.</strong> Ela deve marcar 1:1 em todas as frequências que você usa. Ache a ressonância (a frequência de menor ROE) e compare com o segmento de banda que você precisa.</li>
+</ol>
+<div class="callout warn"><p>Nunca opere com ROE alta por muito tempo e com potência alta: a tensão refletida pode superaquecer o amplificador final. A maioria dos rádios modernos reduz a potência automaticamente acima de 2:1, mas os antigos e os amplificadores a válvula não.</p></div>
+<h2 id="perguntas-comuns">Perguntas comuns</h2>
+<ul>
+<li><strong>"ROE baixa significa antena boa?"</strong> Não. Uma carga fantasma tem ROE 1:1 e não irradia nada. A ROE só mede o casamento; a eficiência de radiação é outra coisa.</li>
+<li><strong>"Que ROE é aceitável?"</strong> Abaixo de 1,5:1 é excelente; abaixo de 2:1 é boa para HF; acima de 3:1 merece ser corrigida na antena.</li>
+<li><strong>"O comprimento do cabo muda a ROE?"</strong> Com cabo sem perdas, não. Em cabos reais, lances mais longos mostram ROE menor no transmissor por causa da perda.</li>
+</ul>
+<h2 id="pontos-chave">Pontos-chave</h2>
+<ul>
+<li>A ROE mede o descasamento de impedância entre linha e carga: ROE = R<sub>L</sub>/Z<sub>0</sub> para cargas resistivas.</li>
+<li>ROE 2:1 = 11 % de potência refletida, ~0,5 dB de perda por descasamento. ROE baixa é conveniente, não mágica.</li>
+<li>A perda no cabo cresce com a frequência; use cabo mais grosso em VHF/UHF.</li>
+<li>Corrija a ROE alta primeiro ajustando a antena; use o acoplador como último recurso e um choque para impedir a corrente de modo comum.</li>
+<li>Tópicos relacionados: <a href="/pt/technical/antennas/">Antenas</a>, <a href="/pt/technical/radio-waves/">Ondas de rádio</a> (decibéis).</li>
+</ul>
+<!--/pu4:article-->
 <div class="ad-slot" aria-hidden="true"><small>Publicidade</small>
 
 <div><link rel="stylesheet" href="https://conexaoparauna.org/vitrine/vitrine.css">
 <div data-vitrine data-fonte="https://conexaoparauna.org/vitrine/json/radio.js" data-max="10" style="--vt-bg:#111 !important;border:1px solid #302a16 !important;"></div>
 <script src="https://conexaoparauna.org/vitrine/vitrine.js"></script></div>
-  <!--
-<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2979531486195420" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
-<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div> -->
 </div></section></main><footer class="site-footer">
 <div class="container">
 <div class="footer-grid">

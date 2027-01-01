@@ -3,30 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Noções de Antenas — Dipolos, Verticais, Ganho e Irradiação</title>
-<meta name="description" content="Fundamentos de antenas para radioamadores: o dipolo de meia onda, verticais e direcionais, o que o ganho realmente significa, polarização e por que a altura">
-<link rel="canonical" href="https://pu4fos.github.io/pt/technical/antennas/">
-<link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/antennas/">
-<link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/antennas/">
-<link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/technical/antennas/">
-<link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/antennas/">
+<title>Antenas de Radioamador — Dipolo, Vertical, Yagi, Ganho, Polarização e Altura | PU4FOS</title>
+<meta name="description" content="Teoria prática de antenas: o dipolo de meia onda e sua fórmula de comprimento, verticais com plano de terra, antenas Yagi, ganho em dBi e dBd, diagramas de radiação, polarização, altura, baluns e segurança.">
+<meta name="keywords" content="antena, dipolo, dipolo de meia onda, antena vertical, plano de terra, Yagi, ganho de antena, dBi, dBd, polarização, diagrama de radiação, balun, antenas de radioamador">
+<link rel="canonical" href="https://pu4fos.github.io/pt/pt/technical/antennas/">
+<link rel="alternate" hreflang="en" href="https://pu4fos.github.io/pt/technical/antennas/">
+<link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/pt/technical/antennas/">
+<link rel="alternate" hreflang="es" href="https://pu4fos.github.io/pt/es/technical/antennas/">
+<link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/pt/technical/antennas/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="PU4FOS">
 <meta name="theme-color" content="#090909">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PU4FOS">
-<meta property="og:title" content="Noções de Antenas — Dipolos, Verticais, Ganho e Irradiação">
-<meta property="og:description" content="Fundamentos de antenas para radioamadores: o dipolo de meia onda, verticais e direcionais, o que o ganho realmente significa, polarização e por que a altura">
-<meta property="og:url" content="https://pu4fos.github.io/pt/technical/antennas/">
-<meta property="og:image" content="https://pu4fos.github.io/assets/img/logo.png">
-<meta property="og:image:alt" content="PU4FOS">
+<meta property="og:title" content="Antenas de Radioamador — Dipolo, Vertical, Yagi, Ganho, Polarização e Altura | PU4FOS">
+<meta property="og:description" content="Teoria prática de antenas: o dipolo de meia onda e sua fórmula de comprimento, verticais com plano de terra, antenas Yagi, ganho em dBi e dBd, diagramas de radiação, polarização, altura, baluns e segurança.">
+<meta property="og:url" content="https://pu4fos.github.io/pt/pt/technical/antennas/">
+<meta property="og:image" content="https://pu4fos.github.io/pt/assets/img/technical/antennas/antennas-dipole-standing-wave.gif">
+<meta property="og:image:alt" content="Antenas">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Noções de Antenas — Dipolos, Verticais, Ganho e Irradiação">
-<meta name="twitter:description" content="Fundamentos de antenas para radioamadores: o dipolo de meia onda, verticais e direcionais, o que o ganho realmente significa, polarização e por que a altura">
-<meta name="twitter:image" content="https://pu4fos.github.io/assets/img/logo.png">
+<meta name="twitter:title" content="Antenas de Radioamador — Dipolo, Vertical, Yagi, Ganho, Polarização e Altura | PU4FOS">
+<meta name="twitter:description" content="Teoria prática de antenas: o dipolo de meia onda e sua fórmula de comprimento, verticais com plano de terra, antenas Yagi, ganho em dBi e dBd, diagramas de radiação, polarização, altura, baluns e segurança.">
+<meta name="twitter:image" content="https://pu4fos.github.io/pt/assets/img/technical/antennas/antennas-dipole-standing-wave.gif">
 <link rel="icon" type="image/png" href="/assets/img/logo.png">
 <link rel="apple-touch-icon" href="/assets/img/logo.png">
 <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -49,7 +50,8 @@
 <meta name="google-adsense-account" content="ca-pub-2979531486195420">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2979531486195420" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="/assets/css/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pu4fos.github.io/#website", "url": "https://pu4fos.github.io/", "name": "PU4FOS", "description": "Amateur radio station, tools and knowledge base by PU4FOS.", "inLanguage": "pt-BR"}, {"@type": "Person", "@id": "https://pu4fos.github.io/#person", "name": "Fernando (PU4FOS)", "jobTitle": "Amateur radio operator", "url": "https://pu4fos.github.io/", "address": {"@type": "PostalAddress", "addressLocality": "Belo Horizonte", "addressRegion": "MG", "addressCountry": "BR"}}, {"@type": "Article", "@id": "https://pu4fos.github.io/pt/technical/antennas/#webpage", "url": "https://pu4fos.github.io/pt/technical/antennas/", "name": "Noções de Antenas — Dipolos, Verticais, Ganho e Irradiação", "description": "Fundamentos de antenas para radioamadores: o dipolo de meia onda, verticais e direcionais, o que o ganho realmente significa, polarização e por que a altura", "isPartOf": {"@id": "https://pu4fos.github.io/#website"}, "inLanguage": "pt-BR"}, {"@type": "Article", "headline": "Antenas", "description": "Fundamentos de antenas para radioamadores: o dipolo de meia onda, verticais e direcionais, o que o ganho realmente significa, polarização e por que a altura", "author": {"@id": "https://pu4fos.github.io/#person"}, "publisher": {"@id": "https://pu4fos.github.io/#person"}, "datePublished": "2026-03-01", "dateModified": "2026-03-01", "mainEntityOfPage": "https://pu4fos.github.io/pt/technical/antennas/", "image": "https://pu4fos.github.io/assets/img/logo.png", "inLanguage": "pt-BR"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://pu4fos.github.io/pt/"}, {"@type": "ListItem", "position": 2, "name": "Biblioteca técnica", "item": "https://pu4fos.github.io/pt/technical/"}, {"@type": "ListItem", "position": 3, "name": "Antenas", "item": "https://pu4fos.github.io/pt/technical/antennas/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pu4fos.github.io/#website","url":"https://pu4fos.github.io/","name":"PU4FOS","description":"Amateur radio station, tools and knowledge base by PU4FOS.","inLanguage":"pt-BR"},{"@type":"Person","@id":"https://pu4fos.github.io/#person","name":"Fernando (PU4FOS)","jobTitle":"Amateur radio operator","url":"https://pu4fos.github.io/","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},{"@type":"Article","@id":"https://pu4fos.github.io/pt/pt/technical/antennas/#article","url":"https://pu4fos.github.io/pt/pt/technical/antennas/","headline":"Antenas","name":"Antenas de Radioamador — Dipolo, Vertical, Yagi, Ganho, Polarização e Altura | PU4FOS","description":"Teoria prática de antenas: o dipolo de meia onda e sua fórmula de comprimento, verticais com plano de terra, antenas Yagi, ganho em dBi e dBd, diagramas de radiação, polarização, altura, baluns e segurança.","author":{"@id":"https://pu4fos.github.io/pt/#person"},"publisher":{"@id":"https://pu4fos.github.io/pt/#person"},"datePublished":"2026-03-01","dateModified":"2026-12-29","mainEntityOfPage":"https://pu4fos.github.io/pt/pt/technical/antennas/","image":"https://pu4fos.github.io/pt/assets/img/technical/antennas/antennas-dipole-standing-wave.gif","isPartOf":{"@id":"https://pu4fos.github.io/pt/#website"},"inLanguage":"pt-BR","keywords":"antena, dipolo, dipolo de meia onda, antena vertical, plano de terra, Yagi, ganho de antena, dBi, dBd, polarização, diagrama de radiação, balun, antenas de radioamador"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://pu4fos.github.io/pt/pt/"},{"@type":"ListItem","position":2,"name":"Biblioteca técnica","item":"https://pu4fos.github.io/pt/pt/technical/"},{"@type":"ListItem","position":3,"name":"Antenas","item":"https://pu4fos.github.io/pt/pt/technical/antennas/"}]}]}</script>
+
 </head>
 <body>
 <a class="skip-link" href="#main">Pular para o conteúdo</a>
@@ -64,23 +66,108 @@
 </div>
 <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile"><a href="/pt/">Início</a><a href="/pt/tools/">Ferramentas</a><a href="/pt/technical/">Aprender</a><a href="/pt/glossary/">Glossário</a><a href="/pt/history/">História</a><a href="/pt/bibliography/">Livros</a><a href="/pt/about/">Sobre</a></nav>
 </header>
-<nav class="crumb container" aria-label="Breadcrumb">Você está em: <a href="/pt/">Início</a> <span style="opacity:.5">/</span> <a href="/pt/technical/">Biblioteca técnica</a> <span style="opacity:.5">/</span> <span>Antenas</span></nav><main id="main"><section class="section"><div class="container prose"><h1>Antenas</h1>
-<p>A antena é a parte mais importante de qualquer estação. Uma boa antena com um rádio modesto vence um rádio caro com uma antena ruim sempre — é onde seu sinal de fato vira onda de rádio.</p>
-<figure><img src="/assets/img/svg/dipole.svg" alt="Diagrama de antena dipolo de meia onda" loading="lazy" width="800" height="300"></figure>
-<h2>O dipolo de meia onda</h2>
-<p>O dipolo é a antena de referência: um fio cortado com cerca de meio comprimento de onda, alimentado no centro. Seu comprimento em metros é aproximadamente <strong>143 ÷ frequência (MHz)</strong>. Simples, barato e eficaz, irradia melhor perpendicularmente ao fio e é o ponto de partida honesto para entender qualquer outra antena.</p>
-<h2>Verticais e direcionais</h2>
-<p>Uma <strong>vertical</strong> irradia igualmente em todas as direções horizontais (omnidirecional) e precisa de terra ou radiais; é popular onde falta espaço e para DX em ângulo baixo. Uma <strong>direcional Yagi</strong> acrescenta elementos parasitas para concentrar energia numa direção, oferecendo <strong>ganho</strong> e rejeitando ruído de outras direções — ao custo de tamanho e um rotor.</p>
-<h2>Ganho, polarização e altura</h2>
-<p><strong>Ganho</strong> não é potência de graça; é foco — concentrar a irradiação onde você quer, medido em dBi ou dBd. A <strong>polarização</strong> (vertical ou horizontal) geralmente deve coincidir entre estações em VHF/UHF. E a <strong>altura</strong> importa enormemente: elevar a antena livra obstáculos e reduz o ângulo de irradiação, muitas vezes fazendo mais pelo seu sinal do que mais potência jamais faria.</p>
+<nav class="crumb container" aria-label="Breadcrumb">Você está em: <a href="/pt/">Início</a> <span style="opacity:.5">/</span> <a href="/pt/technical/">Biblioteca técnica</a> <span style="opacity:.5">/</span> <span>Antenas</span></nav><main id="main"><section class="section"><div class="container prose"><!--pu4:article--><h1>Antenas</h1>
+<!--pu4:meta--><p class="article-meta">Última atualização: <time datetime="2026-12-29">2026-12-29</time></p><!--/pu4:meta-->
+<!--pu4:toc--><nav class="toc" aria-label="Neste artigo"><strong>Neste artigo</strong><ol><li><a href="#como-uma-antena-funciona">Como uma antena funciona</a></li><li><a href="#o-dipolo-de-meia-onda">O dipolo de meia onda</a></li><li><a href="#verticais-e-o-plano-de-terra">Verticais e o plano de terra</a></li><li><a href="#direcionais-a-yagi-uda">Direcionais: a Yagi-Uda</a></li><li><a href="#ganho-decibeis-e-erp">Ganho, decibéis e ERP</a></li><li><a href="#polarizacao">Polarização</a></li><li><a href="#altura-solo-e-angulo-de-saida">Altura, solo e ângulo de saída</a></li><li><a href="#comparacao-das-antenas-comuns">Comparação das antenas comuns</a></li><li><a href="#balun-linha-de-transmissao-e-corrente-de-modo-comum">Balun, linha de transmissão e corrente de modo comum</a></li><li><a href="#dicas-praticas">Dicas práticas</a></li><li><a href="#pontos-chave">Pontos-chave</a></li></ol></nav><!--/pu4:toc-->
+<p class="lead">A antena é a parte mais importante de qualquer estação. Um rádio modesto com uma boa antena vence um rádio caro com uma antena ruim, sempre: é na antena que o seu sinal finalmente <em>vira</em> uma onda de rádio — e onde as ondas recebidas voltam a ser sinal.</p>
+<h2 id="como-uma-antena-funciona">Como uma antena funciona</h2>
+<p>Uma antena é um condutor disposto de modo que a corrente que circula nele lance uma onda eletromagnética (e o inverso). Ela é mais eficaz quando <strong>ressonante</strong>: quando seu comprimento elétrico corresponde a uma fração simples do comprimento de onda, a corrente e a tensão se refletem nas pontas e se reforçam, formando uma <em>onda estacionária</em> — exatamente como uma corda de violão vibrando na fundamental. A animação mostra isso na antena mais simples de todas, o dipolo de meia onda: a corrente (azul) é máxima no centro, onde o rádio é ligado, e zero nas pontas, enquanto a tensão (vermelho) faz o oposto.</p>
+<figure class="diagram"><img src="/assets/img/technical/antennas/antennas-dipole-standing-wave.gif" alt="Animação de um dipolo de meia onda mostrando a onda estacionária de corrente em barras azuis, maior no centro, e a tensão em barras vermelhas, maior nas duas pontas" width="682" height="316" loading="lazy"><figcaption>Ondas estacionárias num dipolo de meia onda: a corrente (azul) é máxima no centro, a tensão (vermelho) nas pontas.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Dipole_antenna_standing_waves_animation_6_-_5fps.gif" target="_blank" rel="noopener">Chetvorno · CC0 · Wikimedia Commons</a></span></figcaption></figure>
+<h2 id="o-dipolo-de-meia-onda">O dipolo de meia onda</h2>
+<p>Dois fios iguais, cada um com cerca de um quarto de comprimento de onda, alimentados no centro: o dipolo é a antena de referência do hobby, simples de construir e surpreendentemente eficaz. Como o sinal viaja um pouco mais devagar num fio real que no espaço livre (efeito de ponta, espessura do fio), o comprimento prático é um pouco menor que uma meia onda exata:</p>
+<div class="formula">Comprimento total (m) ≈ 142,5 / f (MHz)   |   cada perna ≈ 71,25 / f (MHz)</div>
+<div class="callout"><p><strong>Exemplos</strong></p>
+<ul>
+<li>7,100 MHz (40 m): 142,5 / 7,1 ≈ <strong>20,1 m</strong> no total, 10,04 m por perna.</li>
+<li>14,200 MHz (20 m): ≈ <strong>10,0 m</strong> no total, 5,0 m por perna.</li>
+<li>145,000 MHz (2 m): ≈ <strong>0,98 m</strong> no total, 49 cm por perna.</li>
+</ul>
+<p>Corte sempre um pouco mais comprido e apare enquanto mede a ROE com um analisador — a ressonância exata depende da altura, de objetos próximos e do fio. A <a href="/pt/calculators/dipole/">calculadora de dipolo</a> faz a conta para você.</p></div>
+<figure class="diagram"><img src="/assets/img/technical/antennas/antennas-dipole-impedance.svg" alt="Gráfico da resistência e da reatância no ponto de alimentação de um dipolo em função do seu comprimento, mostrando a ressonância perto de meia onda" width="640" height="640" loading="lazy"><figcaption>A impedância no ponto de alimentação de um dipolo em função do comprimento: na ressonância (reatância zero) a resistência é próxima de 73 ohms no espaço livre.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Dipole_antenna_impedance.svg" target="_blank" rel="noopener">Mysid · Public domain · Wikimedia Commons</a></span></figcaption></figure>
+<p><strong>Impedância.</strong> No espaço livre o centro de um dipolo ressonante apresenta cerca de 73 Ω; em alturas práticas sobre solo real fica tipicamente entre 50 e 75 Ω — uma feliz coincidência para cabo coaxial de 50 Ω (veja <a href="/pt/technical/swr-feedlines/">ROE e linhas de transmissão</a>).</p>
+<p><strong>Diagrama.</strong> Um dipolo horizontal irradia como uma rosquinha em torno do fio: mais forte <em>de lado</em> (perpendicular ao fio), com nulos profundos nas pontas. Oriente-o de modo que o lado largo aponte para a região que você quer trabalhar.</p>
+<figure class="diagram"><img src="/assets/img/technical/antennas/antennas-dipole-4-frames.png" alt="Quatro quadros de uma animação mostrando o campo elétrico de um dipolo transmissor se formando e se desprendendo como onda de rádio ao longo de um ciclo" width="816" height="636" loading="lazy"><figcaption>Um ciclo de radiação de um dipolo: o campo é mais forte em ângulo reto com a antena e nulo ao longo do seu eixo.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Dipole-antenna-4-frames-summary.png" target="_blank" rel="noopener">Chetvorno · CC0 · Wikimedia Commons</a></span></figcaption></figure>
+<h3 id="variacoes-do-dipolo">Variações do dipolo</h3>
+<ul>
+<li><strong>V invertido</strong> — centro alto num único mastro, pernas inclinadas para baixo. Precisa de um só suporte, reduz o vão necessário, ressoa alguns por cento mais baixo (apare uns 3–5 %) e dá um diagrama mais omnidirecional; a impedância cai para perto de 50 Ω.</li>
+<li><strong>Dipolo em leque / multibanda</strong> — vários dipolos para bandas diferentes compartilhando um ponto de alimentação.</li>
+<li><strong>Dipolo dobrado</strong> — impedância ≈ 300 Ω, grande largura de banda; comum em FM e como elemento excitado de Yagis.</li>
+<li><strong>Alimentado fora do centro (OCF)</strong> — funciona em várias bandas harmonicamente relacionadas com um balun 4:1.</li>
+</ul>
+<h2 id="verticais-e-o-plano-de-terra">Verticais e o plano de terra</h2>
+<p>Uma <strong>vertical de um quarto de onda</strong> é metade de um dipolo em pé sobre uma superfície condutora; o solo (ou um conjunto de radiais) faz o papel da metade que falta. Comprimento ≈ <strong>71,25 / f (MHz)</strong> metros.</p>
+<figure class="diagram sm"><img src="/assets/img/technical/antennas/antennas-ground-plane.svg" alt="Diagrama de uma antena com plano de terra: elemento vertical de um quarto de onda sobre radiais, alimentado por cabo coaxial" width="276" height="451" loading="lazy"><figcaption>Antena com plano de terra: um elemento vertical de um quarto de onda com radiais de um quarto de onda formando o solo artificial.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Ground_plane_antenna_diagram.svg" target="_blank" rel="noopener">Chetvorno · CC0 · Wikimedia Commons</a></span></figcaption></figure>
+<ul>
+<li><strong>Omnidirecional</strong> em azimute e com polarização vertical, com ângulo de saída baixo — boa para DX em 160–40 m e para repetidoras de VHF.</li>
+<li><strong>As radiais importam.</strong> Uma vertical com solo ruim perde boa parte da potência em calor. Em HF, 16 ou mais radiais de um quarto de onda no solo ou logo acima são uma meta sensata; verticais elevadas precisam de apenas 2–4 radiais ressonantes.</li>
+<li><strong>Impedância de alimentação</strong> ≈ 36 Ω com radiais horizontais; ≈ 50 Ω se as radiais caem 45° — uma forma cômoda de casar o coaxial sem sintonizador.</li>
+<li><strong>Pontos fracos</strong> típicos: capta mais ruído urbano que uma antena horizontal e é sensível a metais próximos.</li>
+</ul>
+<h2 id="direcionais-a-yagi-uda">Direcionais: a Yagi-Uda</h2>
+<p>Uma <strong>Yagi</strong> acrescenta <em>elementos parasitas</em> — condutores não ligados ao rádio — a um dipolo excitado. Um <strong>refletor</strong> ligeiramente mais longo atrás e um ou mais <strong>diretores</strong> ligeiramente mais curtos na frente induzem correntes que defasam a radiação de modo que ela se soma para a frente e se cancela para trás.</p>
+<figure class="diagram"><img src="/assets/img/technical/antennas/antennas-yagi.svg" alt="Esquema de uma antena Yagi-Uda com dipolo excitado e elementos parasitas" width="512" height="349" loading="lazy"><figcaption>Funcionamento de uma antena Yagi-Uda: os elementos parasitas reirradiam com defasagem e concentram o diagrama para a frente.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Yagi_en.svg" target="_blank" rel="noopener">Cmglee · CC BY-SA 3.0 · Wikimedia Commons</a></span></figcaption></figure>
+<p>Desempenho típico (valores indicativos): uma Yagi de 3 elementos dá cerca de 7–8 dBi, uma de 5 elementos cerca de 10–11 dBi, com relação frente-costas de 20–25 dB. O preço é um feixe mais estreito (é preciso apontar a antena), peso mecânico e um rotor. Em VHF/UHF, uma pequena Yagi portátil (como o popular tipo "Arrow") torna possível o trabalho com satélites (veja <a href="/pt/technical/satellites/">Satélites</a>).</p>
+<h2 id="ganho-decibeis-e-erp">Ganho, decibéis e ERP</h2>
+<p><strong>Ganho não é potência grátis; é concentração.</strong> Pegue os 100 W do seu transmissor e concentre-os numa direção: o sinal ali é mais forte que o de uma fonte que irradia igualmente para todos os lados — ao custo de ser mais fraco nas demais. O ganho é uma razão em decibéis (veja <a href="/pt/technical/radio-waves/">Ondas de rádio</a>) relativa a uma referência:</p>
+<ul>
+<li><strong>dBi</strong> — relativo a um radiador <em>isotrópico</em> (uma fonte pontual teórica que irradia igualmente em todas as direções).</li>
+<li><strong>dBd</strong> — relativo a um dipolo de meia onda. Como o dipolo tem 2,15 dBi: <strong>dBi = dBd + 2,15</strong>.</li>
+</ul>
+<div class="formula">EIRP = P<sub>TX</sub> − L<sub>linha</sub> + G<sub>ant</sub> (dBi)</div>
+<p>Exemplo: 100 W (50 dBm) − 2 dB de perda no cabo + 9 dBi = 57 dBm ≈ <strong>500 W EIRP</strong> na direção do feixe principal. <strong>Note</strong> que o ganho funciona nos dois sentidos: a mesma antena melhora a recepção no mesmo número de dB — e melhora a relação sinal/<em>ruído</em> ao rejeitar o ruído vindo dos lados.</p>
+<h2 id="polarizacao">Polarização</h2>
+<p>A polarização é a orientação do campo elétrico irradiado pela antena.</p>
+<figure class="diagram sm"><img src="/assets/img/technical/antennas/antennas-polarization-linear.svg" alt="Diagrama de uma onda eletromagnética com polarização linear, com o campo elétrico oscilando em um único plano" width="250" height="625" loading="lazy"><figcaption>Na polarização linear o campo elétrico oscila em um único plano — vertical ou horizontal, em termos de antena.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Polarisation_(Linear).svg" target="_blank" rel="noopener">Inductiveload · Public domain · Wikimedia Commons</a></span></figcaption></figure>
+<ul>
+<li><strong>Vertical</strong> — fios verticais, chicotes e verticais. Padrão para repetidoras FM e handies.</li>
+<li><strong>Horizontal</strong> — dipolos e direcionais paralelos ao solo. Padrão em VHF/UHF de sinal fraco (SSB, CW, FT8) e em geral mais silenciosa.</li>
+<li><strong>Circular</strong> — o campo gira; à direita ou à esquerda. Usada em satélites porque a orientação do satélite muda o tempo todo.</li>
+</ul>
+<p>Num enlace em linha de visada, a polarização <em>cruzada</em> (uma vertical, outra horizontal) perde 20 dB ou mais. Uma antena circular trabalhando com uma linear perde 3 dB, qualquer que seja a orientação. Em HF, as reflexões na ionosfera embaralham a polarização, então a escolha importa bem menos.</p>
+<h2 id="altura-solo-e-angulo-de-saida">Altura, solo e ângulo de saída</h2>
+<p>O diagrama de radiação de uma antena horizontal no plano <em>vertical</em> depende de sua altura sobre o solo, porque o solo reflete a onda:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Altura de um dipolo horizontal</th><th>Elevação do lóbulo principal</th><th>Bom para</th></tr></thead>
+<tbody>
+<tr><td>0,1 – 0,25 λ</td><td>Ângulo alto (45–90°)</td><td>NVIS, contatos regionais até ~500 km</td></tr>
+<tr><td>0,5 λ</td><td>≈ 30°</td><td>Alcance misto</td></tr>
+<tr><td>1 λ ou mais</td><td>≈ 15° e lóbulos mais baixos</td><td>DX</td></tr>
+</tbody></table></div>
+<p>Em 20 m (λ ≈ 21 m), um dipolo a 10 m já está a "meia onda" de altura; em 40 m a mesma altura é só 0,25 λ — ótima antena NVIS, mas fraca para DX. Em VHF e UHF, poucos metros são muitos comprimentos de onda, e livrar obstáculos importa ainda mais: levantar a antena acima do telhado costuma melhorar mais que qualquer amplificador.</p>
+<h2 id="comparacao-das-antenas-comuns">Comparação das antenas comuns</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Antena</th><th>Ganho típico</th><th>Diagrama</th><th>Vantagens</th><th>Desvantagens</th></tr></thead>
+<tbody>
+<tr><td>Dipolo de meia onda</td><td>2,15 dBi</td><td>Bidirecional (em 8 no plano)</td><td>Barata, balanceada, silenciosa</td><td>Dois suportes; uma banda</td></tr>
+<tr><td>V invertido</td><td>≈ 1–2 dBi</td><td>Quase omni</td><td>Um suporte, ~50 Ω</td><td>Ganho um pouco menor</td></tr>
+<tr><td>Vertical de ¼ de onda</td><td>≈ 0–5 dBi (depende do solo)</td><td>Omnidirecional</td><td>Ângulo baixo, pouco espaço</td><td>Radiais; capta ruído</td></tr>
+<tr><td>Yagi de 3 elementos</td><td>7–8 dBi</td><td>Direcional</td><td>Ganho e rejeição de ruído lateral</td><td>Rotor, mastro, carga de vento</td></tr>
+<tr><td>Vertical 5/8 λ (VHF)</td><td>≈ 3–5 dBi</td><td>Omnidirecional</td><td>Mais ganho em ângulos baixos que ¼ λ</td><td>Precisa de rede de casamento</td></tr>
+</tbody></table></div>
+<h2 id="balun-linha-de-transmissao-e-corrente-de-modo-comum">Balun, linha de transmissão e corrente de modo comum</h2>
+<p>Um dipolo é <em>balanceado</em>, mas o coaxial é <em>desbalanceado</em>. Ligá-los diretamente deixa a corrente fluir pela parte externa da malha — transformando a linha em parte da antena, distorcendo o diagrama, levando RF para a estação e captando ruído. Um <strong>balun</strong> (balun de corrente 1:1, ou um choque de contas de ferrite / várias voltas de coaxial) no ponto de alimentação evita isso. Transformadores 4:1 ou 9:1 servem para casar antenas de alta impedância. Mais sobre isso em <a href="/pt/technical/swr-feedlines/">ROE e linhas de transmissão</a>.</p>
+<h2 id="dicas-praticas">Dicas práticas</h2>
+<ul>
+<li><strong>Suba e afaste-se do ruído.</strong> Mantenha a antena longe de fontes chaveadas, iluminação LED e outros equipamentos eletrônicos.</li>
+<li><strong>Use o fio certo.</strong> Aço cobreado isolado ou cobre multifilar; evite alumínio barato que corrói. Use isoladores de ponta adequados e um suporte central que alivie a tração no coaxial.</li>
+<li><strong>Meça.</strong> Um analisador de antena barato ou um NanoVNA mostra a frequência de ressonância e a impedância; apare a partir daí.</li>
+<li><strong>Aterramento e raios.</strong> O mastro precisa de um bom aterramento; desconecte e aterre o coaxial do lado de fora durante tempestades.</li>
+</ul>
+<div class="callout warn"><p><strong>Segurança em primeiro lugar.</strong> Nunca instale uma antena onde ela possa cair sobre — ou ser levada pelo vento ou baixada contra — linhas de energia; é o acidente fatal mais comum do hobby. Mantenha pelo menos a altura do mastro mais uma boa margem de distância de qualquer fio, nunca trabalhe sozinho num mastro e respeite os limites de exposição à RF ao usar potência alta perto de pessoas.</p></div>
+<h2 id="pontos-chave">Pontos-chave</h2>
+<ul>
+<li>O comprimento da antena escala com o comprimento de onda: dipolo ≈ 142,5 / f(MHz) metros; vertical de ¼ de onda ≈ 71,25 / f(MHz).</li>
+<li>Ganho é concentração: dBi = dBd + 2,15; uma direcional ajuda tanto na transmissão quanto na recepção.</li>
+<li>Case a polarização em VHF/UHF; use circular para satélites.</li>
+<li>Altura e qualidade do solo costumam importar mais que a potência.</li>
+<li>Evite corrente de modo comum com um choque/balun. Depois verifique o casamento: <a href="/pt/technical/swr-feedlines/">ROE e linhas de transmissão</a>.</li>
+</ul>
+<!--/pu4:article-->
 <div class="ad-slot" aria-hidden="true"><small>Publicidade</small>
 
 <div><link rel="stylesheet" href="https://conexaoparauna.org/vitrine/vitrine.css">
 <div data-vitrine data-fonte="https://conexaoparauna.org/vitrine/json/radio.js" data-max="10" style="--vt-bg:#111 !important;border:1px solid #302a16 !important;"></div>
 <script src="https://conexaoparauna.org/vitrine/vitrine.js"></script></div>
-  <!--
-<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2979531486195420" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
-<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div> -->
 </div></section></main><footer class="site-footer">
 <div class="container">
 <div class="footer-grid">

@@ -3,30 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Modos de Operação — CW, SSB, FM e Digitais</title>
-<meta name="description" content="Os principais modos do radioamadorismo explicados: CW (Morse), voz em AM e SSB, FM e modos digitais como FT8, PSK31 e RTTY. Quando e por que usar cada um.">
-<link rel="canonical" href="https://pu4fos.github.io/pt/technical/modes/">
-<link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/modes/">
-<link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/modes/">
-<link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/technical/modes/">
-<link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/modes/">
+<title>Modos do Radioamadorismo — CW, SSB, AM, FM, FT8, RTTY e PSK31 Comparados | PU4FOS</title>
+<meta name="description" content="Os principais modos de radioamador comparados: CW, AM, SSB, FM, RTTY, PSK31, FT8/FT4 e voz digital. Largura de banda, relação sinal-ruído, noções de modulação, onde encontrar cada modo e como escolher.">
+<meta name="keywords" content="modos radioamador, CW, SSB, AM, FM, FT8, FT4, PSK31, RTTY, modos digitais, largura de banda, modulação, WSJT-X, banda lateral, relação sinal-ruído">
+<link rel="canonical" href="https://pu4fos.github.io/pt/pt/technical/modes/">
+<link rel="alternate" hreflang="en" href="https://pu4fos.github.io/pt/technical/modes/">
+<link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/pt/technical/modes/">
+<link rel="alternate" hreflang="es" href="https://pu4fos.github.io/pt/es/technical/modes/">
+<link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/pt/technical/modes/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="PU4FOS">
 <meta name="theme-color" content="#090909">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PU4FOS">
-<meta property="og:title" content="Modos de Operação — CW, SSB, FM e Digitais">
-<meta property="og:description" content="Os principais modos do radioamadorismo explicados: CW (Morse), voz em AM e SSB, FM e modos digitais como FT8, PSK31 e RTTY. Quando e por que usar cada um.">
-<meta property="og:url" content="https://pu4fos.github.io/pt/technical/modes/">
-<meta property="og:image" content="https://pu4fos.github.io/assets/img/logo.png">
-<meta property="og:image:alt" content="PU4FOS">
+<meta property="og:title" content="Modos do Radioamadorismo — CW, SSB, AM, FM, FT8, RTTY e PSK31 Comparados | PU4FOS">
+<meta property="og:description" content="Os principais modos de radioamador comparados: CW, AM, SSB, FM, RTTY, PSK31, FT8/FT4 e voz digital. Largura de banda, relação sinal-ruído, noções de modulação, onde encontrar cada modo e como escolher.">
+<meta property="og:url" content="https://pu4fos.github.io/pt/pt/technical/modes/">
+<meta property="og:image" content="https://pu4fos.github.io/pt/assets/img/technical/modes/modes-am-fm.gif">
+<meta property="og:image:alt" content="Modos">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Modos de Operação — CW, SSB, FM e Digitais">
-<meta name="twitter:description" content="Os principais modos do radioamadorismo explicados: CW (Morse), voz em AM e SSB, FM e modos digitais como FT8, PSK31 e RTTY. Quando e por que usar cada um.">
-<meta name="twitter:image" content="https://pu4fos.github.io/assets/img/logo.png">
+<meta name="twitter:title" content="Modos do Radioamadorismo — CW, SSB, AM, FM, FT8, RTTY e PSK31 Comparados | PU4FOS">
+<meta name="twitter:description" content="Os principais modos de radioamador comparados: CW, AM, SSB, FM, RTTY, PSK31, FT8/FT4 e voz digital. Largura de banda, relação sinal-ruído, noções de modulação, onde encontrar cada modo e como escolher.">
+<meta name="twitter:image" content="https://pu4fos.github.io/pt/assets/img/technical/modes/modes-am-fm.gif">
 <link rel="icon" type="image/png" href="/assets/img/logo.png">
 <link rel="apple-touch-icon" href="/assets/img/logo.png">
 <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -49,7 +50,8 @@
 <meta name="google-adsense-account" content="ca-pub-2979531486195420">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2979531486195420" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="/assets/css/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pu4fos.github.io/#website", "url": "https://pu4fos.github.io/", "name": "PU4FOS", "description": "Amateur radio station, tools and knowledge base by PU4FOS.", "inLanguage": "pt-BR"}, {"@type": "Person", "@id": "https://pu4fos.github.io/#person", "name": "Fernando (PU4FOS)", "jobTitle": "Amateur radio operator", "url": "https://pu4fos.github.io/", "address": {"@type": "PostalAddress", "addressLocality": "Belo Horizonte", "addressRegion": "MG", "addressCountry": "BR"}}, {"@type": "Article", "@id": "https://pu4fos.github.io/pt/technical/modes/#webpage", "url": "https://pu4fos.github.io/pt/technical/modes/", "name": "Modos de Operação — CW, SSB, FM e Digitais", "description": "Os principais modos do radioamadorismo explicados: CW (Morse), voz em AM e SSB, FM e modos digitais como FT8, PSK31 e RTTY. Quando e por que usar cada um.", "isPartOf": {"@id": "https://pu4fos.github.io/#website"}, "inLanguage": "pt-BR"}, {"@type": "Article", "headline": "Modos", "description": "Os principais modos do radioamadorismo explicados: CW (Morse), voz em AM e SSB, FM e modos digitais como FT8, PSK31 e RTTY. Quando e por que usar cada um.", "author": {"@id": "https://pu4fos.github.io/#person"}, "publisher": {"@id": "https://pu4fos.github.io/#person"}, "datePublished": "2026-03-01", "dateModified": "2026-03-01", "mainEntityOfPage": "https://pu4fos.github.io/pt/technical/modes/", "image": "https://pu4fos.github.io/assets/img/logo.png", "inLanguage": "pt-BR"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://pu4fos.github.io/pt/"}, {"@type": "ListItem", "position": 2, "name": "Biblioteca técnica", "item": "https://pu4fos.github.io/pt/technical/"}, {"@type": "ListItem", "position": 3, "name": "Modos", "item": "https://pu4fos.github.io/pt/technical/modes/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pu4fos.github.io/#website","url":"https://pu4fos.github.io/","name":"PU4FOS","description":"Amateur radio station, tools and knowledge base by PU4FOS.","inLanguage":"pt-BR"},{"@type":"Person","@id":"https://pu4fos.github.io/#person","name":"Fernando (PU4FOS)","jobTitle":"Amateur radio operator","url":"https://pu4fos.github.io/","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},{"@type":"Article","@id":"https://pu4fos.github.io/pt/pt/technical/modes/#article","url":"https://pu4fos.github.io/pt/pt/technical/modes/","headline":"Modos","name":"Modos do Radioamadorismo — CW, SSB, AM, FM, FT8, RTTY e PSK31 Comparados | PU4FOS","description":"Os principais modos de radioamador comparados: CW, AM, SSB, FM, RTTY, PSK31, FT8/FT4 e voz digital. Largura de banda, relação sinal-ruído, noções de modulação, onde encontrar cada modo e como escolher.","author":{"@id":"https://pu4fos.github.io/pt/#person"},"publisher":{"@id":"https://pu4fos.github.io/pt/#person"},"datePublished":"2026-03-01","dateModified":"2026-12-29","mainEntityOfPage":"https://pu4fos.github.io/pt/pt/technical/modes/","image":"https://pu4fos.github.io/pt/assets/img/technical/modes/modes-am-fm.gif","isPartOf":{"@id":"https://pu4fos.github.io/pt/#website"},"inLanguage":"pt-BR","keywords":"modos radioamador, CW, SSB, AM, FM, FT8, FT4, PSK31, RTTY, modos digitais, largura de banda, modulação, WSJT-X, banda lateral, relação sinal-ruído"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://pu4fos.github.io/pt/pt/"},{"@type":"ListItem","position":2,"name":"Biblioteca técnica","item":"https://pu4fos.github.io/pt/pt/technical/"},{"@type":"ListItem","position":3,"name":"Modos","item":"https://pu4fos.github.io/pt/pt/technical/modes/"}]}]}</script>
+
 </head>
 <body>
 <a class="skip-link" href="#main">Pular para o conteúdo</a>
@@ -64,22 +66,87 @@
 </div>
 <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile"><a href="/pt/">Início</a><a href="/pt/tools/">Ferramentas</a><a href="/pt/technical/">Aprender</a><a href="/pt/glossary/">Glossário</a><a href="/pt/history/">História</a><a href="/pt/bibliography/">Livros</a><a href="/pt/about/">Sobre</a></nav>
 </header>
-<nav class="crumb container" aria-label="Breadcrumb">Você está em: <a href="/pt/">Início</a> <span style="opacity:.5">/</span> <a href="/pt/technical/">Biblioteca técnica</a> <span style="opacity:.5">/</span> <span>Modos</span></nav><main id="main"><section class="section"><div class="container prose"><h1>Modos</h1>
-<p>Um <strong>modo</strong> é a forma como a informação é impressa na onda portadora. Cada um equilibra largura de banda, complexidade e robustez de um jeito, e parte da arte é escolher o certo para as condições.</p>
-<h2>CW — código Morse</h2>
-<p>O <strong>CW</strong> (onda contínua) liga e desliga uma portadora como Morse. Ocupa quase nenhuma largura de banda e vence o ruído melhor que a voz, então alguns watts em CW cruzam um oceano quando o SSB não consegue. Segue querido pela eficiência e simplicidade.</p>
-<h2>Voz: AM, SSB e FM</h2>
-<p>O <strong>AM</strong> é o modo de voz mais antigo, hoje de nicho. O <strong>SSB</strong> (banda lateral única) retira a portadora e uma banda lateral, concentrando toda a potência na voz — o cavalo de batalha do DX em HF. O <strong>FM</strong> dá áudio limpo e silencioso e reina nas repetidoras de VHF/UHF e no simplex local, ao custo de mais largura de banda e uma queda brusca quando o sinal enfraquece.</p>
-<h2>Modos digitais</h2>
-<p>Os computadores abriram uma nova era. <strong>RTTY</strong> e <strong>PSK31</strong> enviam texto de teclado a teclado. O <strong>FT8</strong> e seus parentes usam codificação engenhosa para decodificar sinais afundados abaixo do ruído, tornando possíveis contatos mundiais com pouquíssima potência e antenas de compromisso — uma razão de o radioamadorismo continuar crescendo.</p>
+<nav class="crumb container" aria-label="Breadcrumb">Você está em: <a href="/pt/">Início</a> <span style="opacity:.5">/</span> <a href="/pt/technical/">Biblioteca técnica</a> <span style="opacity:.5">/</span> <span>Modos</span></nav><main id="main"><section class="section"><div class="container prose"><!--pu4:article--><h1>Modos</h1>
+<!--pu4:meta--><p class="article-meta">Última atualização: <time datetime="2026-12-29">2026-12-29</time></p><!--/pu4:meta-->
+<!--pu4:toc--><nav class="toc" aria-label="Neste artigo"><strong>Neste artigo</strong><ol><li><a href="#modulacao-numa-imagem">Modulação numa imagem</a></li><li><a href="#comparacao-dos-modos">Comparação dos modos</a></li><li><a href="#cw-codigo-morse">CW — código Morse</a></li><li><a href="#ssb-banda-lateral-unica">SSB — banda lateral única</a></li><li><a href="#am-e-fm">AM e FM</a></li><li><a href="#modos-digitais">Modos digitais</a></li><li><a href="#escolhendo-um-modo">Escolhendo um modo</a></li><li><a href="#cortesia-e-planos-de-banda">Cortesia e planos de banda</a></li><li><a href="#pontos-chave">Pontos-chave</a></li></ol></nav><!--/pu4:toc-->
+<p class="lead">Um <em>modo</em> é o método usado para colocar informação numa onda de rádio. Escolher um é um compromisso entre quatro coisas: <strong>largura de banda</strong>, <strong>sensibilidade</strong> (quão fraco o sinal pode ser e ainda ser decodificado), <strong>velocidade</strong> e <strong>simplicidade</strong>.</p>
+<h2 id="modulacao-numa-imagem">Modulação numa imagem</h2>
+<p>Uma portadora pura numa frequência fixa não carrega nada. Para enviar informação variamos uma de suas três propriedades — <strong>amplitude</strong>, <strong>frequência</strong> ou <strong>fase</strong> — no ritmo da mensagem (áudio, um tom manipulado ou dados):</p>
+<figure class="diagram"><img src="/assets/img/technical/modes/modes-am-fm.gif" alt="Animação que mostra uma portadora modulada em amplitude (AM) num traço e em frequência (FM) em outro, pelo mesmo sinal de áudio" width="256" height="200" loading="lazy"><figcaption>O mesmo sinal de áudio modulando uma portadora em amplitude (AM, acima) e em frequência (FM, abaixo).<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Amfm3.gif" target="_blank" rel="noopener">Berserkerus · CC BY-SA 2.5 · Wikimedia Commons</a></span></figcaption></figure>
+<ul>
+<li><strong>AM</strong> — a amplitude (intensidade) da portadora acompanha o áudio.</li>
+<li><strong>FM</strong> — a frequência da portadora oscila para cima e para baixo acompanhando o áudio. Imune a ruído de amplitude.</li>
+<li><strong>PM / PSK</strong> — a fase muda; usada pelos modos de dados.</li>
+<li><strong>Chaveamento liga-desliga</strong> — a portadora é simplesmente ligada e desligada: código Morse, CW.</li>
+</ul>
+<p>Todo sinal modulado ocupa uma faixa de espectro em torno da portadora: sua <strong>largura de banda</strong>. Uma regra que vale decorar: <strong>quanto mais estreito o sinal, mais da sua potência fica dentro do filtro do receptor e menos ruído entra</strong>. Reduzir a largura de banda por um fator 10 melhora a relação sinal-ruído em 10 dB — equivalente a multiplicar a potência do transmissor por dez.</p>
+<div class="formula">Potência de ruído ∝ largura de banda  ⇒  ΔS/N (dB) = 10 · log<sub>10</sub>(B<sub>1</sub> / B<sub>2</sub>)</div>
+<figure class="diagram"><img src="/assets/img/technical/modes/modes-waterfall.jpg" alt="Gráfico de cascata de uma portadora AM modulada por um tom de 1 kHz, com a portadora e suas bandas laterais" width="1867" height="940" loading="lazy"><figcaption>Um display de cascata: a frequência na horizontal, o tempo na vertical e o brilho indica a intensidade. Aqui, uma portadora AM modulada por um tom de 1 kHz.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Waterfall_AM.jpg" target="_blank" rel="noopener">Wtshymanski · CC BY-SA 4.0 · Wikimedia Commons</a></span></figcaption></figure>
+<h2 id="comparacao-dos-modos">Comparação dos modos</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Modo</th><th>Largura de banda</th><th>Desempenho com sinal fraco</th><th>Uso típico</th></tr></thead>
+<tbody>
+<tr><td><strong>CW</strong> (Morse)</td><td>≈ 100–500 Hz</td><td>Excelente; o ouvido é um bom decodificador</td><td>DX, QRP, concursos, emergência</td></tr>
+<tr><td><strong>FT8</strong></td><td>50 Hz</td><td>Extraordinário: decodifica até ≈ −21 dB de SNR (ref. 2,5 kHz)</td><td>Contatos mundiais com 5 W ou uma antena modesta</td></tr>
+<tr><td><strong>FT4</strong></td><td>≈ 80 Hz</td><td>Muito bom (cerca de −17 dB), mais rápido</td><td>Concursos</td></tr>
+<tr><td><strong>PSK31</strong></td><td>≈ 31 Hz</td><td>Bom (cerca de −10 dB)</td><td>Bate-papo por teclado</td></tr>
+<tr><td><strong>RTTY</strong></td><td>≈ 250–500 Hz</td><td>Moderado</td><td>Concursos, modo histórico</td></tr>
+<tr><td><strong>SSB</strong></td><td>≈ 2,4–3 kHz</td><td>Moderado</td><td>Voz em HF (o padrão)</td></tr>
+<tr><td><strong>AM</strong></td><td>≈ 6–10 kHz</td><td>Ruim</td><td>Rádios antigos, radiodifusão, aeronáutica</td></tr>
+<tr><td><strong>FM</strong></td><td>12–25 kHz (estreita/larga)</td><td>Ruim perto do limiar, excelente acima dele</td><td>Voz em VHF/UHF, repetidoras, handies</td></tr>
+<tr><td><strong>Voz digital</strong> (DMR, D-STAR, C4FM)</td><td>6,25–12,5 kHz</td><td>"Penhasco digital": perfeito ou nada</td><td>Redes VHF/UHF</td></tr>
+</tbody></table></div>
+<h2 id="cw-codigo-morse">CW — código Morse</h2>
+<p>O CW (onda contínua) liga e desliga a portadora; o receptor a bate contra um oscilador local para produzir um tom audível. É o modo mais antigo e ainda um dos mais eficazes: <strong>largura de banda estreitíssima, transmissor simples e um cérebro humano excelente em extrair um tom do ruído</strong>. Um sinal CW de 5 W costuma ser legível quando um sinal SSB de 100 W não é. O tempo se baseia numa unidade (o "ponto"): um traço vale 3 unidades, o intervalo entre elementos é 1, entre letras 3, entre palavras 7. A velocidade em palavras por minuto (WPM) é 1,2 / duração do ponto em segundos.</p>
+<p>Métodos de aprendizado como o <em>Koch</em> (caractere por caractere, já em velocidade plena) são recomendados. Códigos Q (QTH, QRM, QSL…) e abreviaturas mantêm as trocas compactas.</p>
+<h2 id="ssb-banda-lateral-unica">SSB — banda lateral única</h2>
+<p>Um sinal AM contém uma portadora mais duas <em>bandas laterais</em> espelhadas — mas só as bandas laterais carregam informação e apenas uma é necessária. <strong>A SSB elimina a portadora e uma banda lateral</strong>, concentrando toda a potência em 2,4–3 kHz. É cerca de 4–9 dB mais eficiente que a AM com um terço da largura de banda. A convenção: <strong>LSB (banda lateral inferior) abaixo de 10 MHz, USB (superior) acima</strong> — com USB em 60 m e em todos os modos digitais.</p>
+<p>A qualidade da SSB depende de um áudio limpo: ganho de microfone moderado, um pouco de compressão e sem saturar. Um sinal com "splatter" invade frequências vizinhas e é uma questão de cortesia.</p>
+<h2 id="am-e-fm">AM e FM</h2>
+<ul>
+<li><strong>AM</strong> — simples e ainda usada em equipamentos antigos, redes AM em 80 m/40 m e na aviação. Larga e ineficiente, mas querida pelo som.</li>
+<li><strong>FM</strong> — o padrão da voz em VHF/UHF: o "efeito de captura" faz o sinal mais forte vencer, o ruído é suprimido acima de um nível limiar, e funciona por <strong>repetidoras</strong> que recebem numa frequência e retransmitem em outra (o <em>deslocamento</em>, p. ex. −600 kHz em 2 m, ±5 MHz em 70 cm; muitas vezes com um tom subaudível CTCSS para abrir a repetidora). A largura de banda é de 12,5 ou 25 kHz; um handy de 5 W basta para contato local.</li>
+</ul>
+<h2 id="modos-digitais">Modos digitais</h2>
+<p>A saída de áudio de um transceptor SSB pode levar qualquer som — inclusive os tons produzidos por um computador. O software codifica texto nesses tons e os decodifica do outro lado. É assim que funcionam <strong>FT8, PSK31, RTTY, WSPR, JS8Call, Olivia, Packet/APRS…</strong>, e por isso usam USB com uma placa de som e (hoje) o software gratuito <em>WSJT-X</em>.</p>
+<h3 id="ft8-e-a-revolucao-do-sinal-fraco">FT8 e a "revolução do sinal fraco"</h3>
+<p>O FT8 (desenvolvido por Joe Taylor K1JT e Steve Franke K9AN, 2017) é um protocolo em intervalos de 15 segundos: sua estação e a do parceiro se alternam. Uma mensagem tem só 77 bits, protegidos por forte correção de erros (LDPC) e enviados como 79 símbolos de tons 8-FSK espaçados de 6,25 Hz. Isso permite ao decodificador recuperar sinais <strong>15–20 dB abaixo do ruído</strong> numa largura de 2,5 kHz, e é por isso que uma estação QRP com antena de fio pode trabalhar o mundo. A troca é fixa: chamada, relatório, "RR73", "73". O relógio deve estar sincronizado em cerca de um segundo (NTP ou GPS).</p>
+<div class="callout tip"><p><strong>Frequências típicas do FT8 (USB):</strong> 1,840, 3,573, 7,074, 10,136, 14,074, 18,100, 21,074, 24,915, 28,074, 50,313 MHz. Mantenha o nível de áudio baixo (a potência de saída não deve passar de cerca de metade do máximo) para evitar distorção; o FT8 é um modo de envoltória constante, mas áudio saturado gera harmônicos.</p></div>
+<ul>
+<li><strong>WSPR</strong> — modo de farol: banda de 200 Hz, transmissões de 2 minutos, sem contatos, usado para medir a propagação.</li>
+<li><strong>JS8Call</strong> — modo de teclado a teclado com tecnologia FT8, com mensagens e retransmissão.</li>
+<li><strong>PSK31</strong> — modo de 31,25 Hz de largura em que a fase de um tom é invertida para codificar bits; ideal para QSOs casuais por teclado.</li>
+<li><strong>RTTY</strong> — chaveamento de desvio de frequência entre dois tons separados por 170 Hz, a 45,45 baud (a clássica velocidade de teletipo de 60 WPM).</li>
+<li><strong>Voz digital</strong> — DMR, D-STAR, System Fusion/C4FM: a voz é digitalizada por um codec (AMBE) e enviada como dados; oferece excelente clareza até o limiar e depois falha de repente (o "penhasco digital"). Conectada por refletores de internet ou grupos de conversa.</li>
+<li><strong>Packet / APRS</strong> — AFSK de 1 200 baud em 144,390 MHz nas Américas: uma rede de posição e mensagens curtas baseada em AX.25.</li>
+</ul>
+<h2 id="escolhendo-um-modo">Escolhendo um modo</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Objetivo</th><th>Boas escolhas</th></tr></thead>
+<tbody>
+<tr><td>Bate-papo local na cidade</td><td>FM em 2 m / 70 cm por repetidora ou simplex</td></tr>
+<tr><td>Primeiro DX com antena modesta ou pouca potência</td><td>FT8 (ou CW, se você sabe)</td></tr>
+<tr><td>Um contato de voz tranquilo em HF</td><td>SSB (LSB em 80/40 m, USB de 20 m para cima)</td></tr>
+<tr><td>Concurso</td><td>SSB / CW / RTTY / FT4 conforme o concurso</td></tr>
+<tr><td>Emergência ou comunicação sem infraestrutura</td><td>CW, SSB, Winlink/Pactor, JS8Call</td></tr>
+<tr><td>VHF+ de sinal fraco (6 m, EME, meteor scatter)</td><td>SSB, CW, FT8, MSK144</td></tr>
+</tbody></table></div>
+<h2 id="cortesia-e-planos-de-banda">Cortesia e planos de banda</h2>
+<p>Cada banda é dividida em segmentos por modo (CW na parte baixa, digitais, depois fonia). Siga o plano de bandas do seu país e da IARU: as frequências do FT8 são compartilhadas por centenas de estações, então <strong>ouça antes de transmitir</strong> e nunca chame "CQ" por cima de um contato em andamento. Nunca transmita em entradas de repetidoras ou em faróis.</p>
+<h2 id="pontos-chave">Pontos-chave</h2>
+<ul>
+<li>A informação viaja em variações de amplitude, frequência ou fase; todo modo tem uma largura de banda.</li>
+<li>Mais estreito = mais sensível: 10× mais estreito vale +10 dB. É por isso que CW e FT8 fazem tanto com tão pouca potência.</li>
+<li>A SSB é o padrão de voz em HF; a FM domina VHF/UHF.</li>
+<li>Os modos digitais apenas passam tons pela mesma cadeia de áudio da SSB — um computador e uma interface de som bastam.</li>
+<li>Para onde o sinal vai depende da banda: <a href="/pt/technical/propagation/">Propagação</a>. Para onde vai a energia depende da antena: <a href="/pt/technical/antennas/">Antenas</a>.</li>
+</ul>
+<!--/pu4:article-->
 <div class="ad-slot" aria-hidden="true"><small>Publicidade</small>
 
 <div><link rel="stylesheet" href="https://conexaoparauna.org/vitrine/vitrine.css">
 <div data-vitrine data-fonte="https://conexaoparauna.org/vitrine/json/radio.js" data-max="10" style="--vt-bg:#111 !important;border:1px solid #302a16 !important;"></div>
 <script src="https://conexaoparauna.org/vitrine/vitrine.js"></script></div>
-  <!--
-<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2979531486195420" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
-<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div> -->
 </div></section></main><footer class="site-footer">
 <div class="container">
 <div class="footer-grid">
