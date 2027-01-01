@@ -6,11 +6,11 @@
 <title>ROE (SWR) e Cabos Coaxiais — Reflexão, Perda de Retorno, Perda no Cabo e Casamento | PU4FOS</title>
 <meta name="description" content="O que a ROE realmente significa: descasamento de impedância, coeficiente de reflexão, perda de retorno e perda por descasamento com tabela de consulta; tipos de coaxial (RG-58, RG-213, LMR-400) com perda por 100 m, baluns, acopladores e como medir corretamente.">
 <meta name="keywords" content="ROE, SWR, VSWR, relação de onda estacionária, coaxial, linha de transmissão, RG-58, RG-213, LMR-400, perda de retorno, coeficiente de reflexão, casamento de impedância, acoplador de antena, balun">
-<link rel="canonical" href="https://pu4fos.github.io/pt/pt/technical/swr-feedlines/">
-<link rel="alternate" hreflang="en" href="https://pu4fos.github.io/pt/technical/swr-feedlines/">
-<link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/pt/technical/swr-feedlines/">
-<link rel="alternate" hreflang="es" href="https://pu4fos.github.io/pt/es/technical/swr-feedlines/">
-<link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/pt/technical/swr-feedlines/">
+<link rel="canonical" href="https://pu4fos.github.io/pt/technical/swr-feedlines/">
+<link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/swr-feedlines/">
+<link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/swr-feedlines/">
+<link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/technical/swr-feedlines/">
+<link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/swr-feedlines/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="PU4FOS">
 <meta name="theme-color" content="#090909">
@@ -18,8 +18,8 @@
 <meta property="og:site_name" content="PU4FOS">
 <meta property="og:title" content="ROE (SWR) e Cabos Coaxiais — Reflexão, Perda de Retorno, Perda no Cabo e Casamento | PU4FOS">
 <meta property="og:description" content="O que a ROE realmente significa: descasamento de impedância, coeficiente de reflexão, perda de retorno e perda por descasamento com tabela de consulta; tipos de coaxial (RG-58, RG-213, LMR-400) com perda por 100 m, baluns, acopladores e como medir corretamente.">
-<meta property="og:url" content="https://pu4fos.github.io/pt/pt/technical/swr-feedlines/">
-<meta property="og:image" content="https://pu4fos.github.io/pt/assets/img/technical/swr-feedlines/swr-feedlines-transmission-line-reflections.gif">
+<meta property="og:url" content="https://pu4fos.github.io/pt/technical/swr-feedlines/">
+<meta property="og:image" content="https://pu4fos.github.io/assets/img/technical/swr-feedlines/swr-feedlines-transmission-line-reflections.gif">
 <meta property="og:image:alt" content="ROE e linhas de transmissão">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="en_US">
@@ -27,7 +27,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ROE (SWR) e Cabos Coaxiais — Reflexão, Perda de Retorno, Perda no Cabo e Casamento | PU4FOS">
 <meta name="twitter:description" content="O que a ROE realmente significa: descasamento de impedância, coeficiente de reflexão, perda de retorno e perda por descasamento com tabela de consulta; tipos de coaxial (RG-58, RG-213, LMR-400) com perda por 100 m, baluns, acopladores e como medir corretamente.">
-<meta name="twitter:image" content="https://pu4fos.github.io/pt/assets/img/technical/swr-feedlines/swr-feedlines-transmission-line-reflections.gif">
+<meta name="twitter:image" content="https://pu4fos.github.io/assets/img/technical/swr-feedlines/swr-feedlines-transmission-line-reflections.gif">
 <link rel="icon" type="image/png" href="/assets/img/logo.png">
 <link rel="apple-touch-icon" href="/assets/img/logo.png">
 <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -50,7 +50,7 @@
 <meta name="google-adsense-account" content="ca-pub-2979531486195420">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2979531486195420" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="/assets/css/style.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pu4fos.github.io/#website","url":"https://pu4fos.github.io/","name":"PU4FOS","description":"Amateur radio station, tools and knowledge base by PU4FOS.","inLanguage":"pt-BR"},{"@type":"Person","@id":"https://pu4fos.github.io/#person","name":"Fernando (PU4FOS)","jobTitle":"Amateur radio operator","url":"https://pu4fos.github.io/","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},{"@type":"Article","@id":"https://pu4fos.github.io/pt/pt/technical/swr-feedlines/#article","url":"https://pu4fos.github.io/pt/pt/technical/swr-feedlines/","headline":"ROE e linhas de transmissão","name":"ROE (SWR) e Cabos Coaxiais — Reflexão, Perda de Retorno, Perda no Cabo e Casamento | PU4FOS","description":"O que a ROE realmente significa: descasamento de impedância, coeficiente de reflexão, perda de retorno e perda por descasamento com tabela de consulta; tipos de coaxial (RG-58, RG-213, LMR-400) com perda por 100 m, baluns, acopladores e como medir corretamente.","author":{"@id":"https://pu4fos.github.io/pt/#person"},"publisher":{"@id":"https://pu4fos.github.io/pt/#person"},"datePublished":"2026-03-01","dateModified":"2026-12-29","mainEntityOfPage":"https://pu4fos.github.io/pt/pt/technical/swr-feedlines/","image":"https://pu4fos.github.io/pt/assets/img/technical/swr-feedlines/swr-feedlines-transmission-line-reflections.gif","isPartOf":{"@id":"https://pu4fos.github.io/pt/#website"},"inLanguage":"pt-BR","keywords":"ROE, SWR, VSWR, relação de onda estacionária, coaxial, linha de transmissão, RG-58, RG-213, LMR-400, perda de retorno, coeficiente de reflexão, casamento de impedância, acoplador de antena, balun"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://pu4fos.github.io/pt/pt/"},{"@type":"ListItem","position":2,"name":"Biblioteca técnica","item":"https://pu4fos.github.io/pt/pt/technical/"},{"@type":"ListItem","position":3,"name":"ROE e linhas de transmissão","item":"https://pu4fos.github.io/pt/pt/technical/swr-feedlines/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pu4fos.github.io/#website","url":"https://pu4fos.github.io/","name":"PU4FOS","description":"Amateur radio station, tools and knowledge base by PU4FOS.","inLanguage":"pt-BR"},{"@type":"Person","@id":"https://pu4fos.github.io/#person","name":"Fernando (PU4FOS)","jobTitle":"Amateur radio operator","url":"https://pu4fos.github.io/","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},{"@type":"Article","@id":"https://pu4fos.github.io/pt/technical/swr-feedlines/#article","url":"https://pu4fos.github.io/pt/technical/swr-feedlines/","headline":"ROE e linhas de transmissão","name":"ROE (SWR) e Cabos Coaxiais — Reflexão, Perda de Retorno, Perda no Cabo e Casamento | PU4FOS","description":"O que a ROE realmente significa: descasamento de impedância, coeficiente de reflexão, perda de retorno e perda por descasamento com tabela de consulta; tipos de coaxial (RG-58, RG-213, LMR-400) com perda por 100 m, baluns, acopladores e como medir corretamente.","author":{"@id":"https://pu4fos.github.io/#person"},"publisher":{"@id":"https://pu4fos.github.io/#person"},"datePublished":"2026-03-01","dateModified":"2027-01-01","mainEntityOfPage":"https://pu4fos.github.io/pt/technical/swr-feedlines/","image":"https://pu4fos.github.io/assets/img/technical/swr-feedlines/swr-feedlines-transmission-line-reflections.gif","isPartOf":{"@id":"https://pu4fos.github.io/#website"},"inLanguage":"pt-BR","keywords":"ROE, SWR, VSWR, relação de onda estacionária, coaxial, linha de transmissão, RG-58, RG-213, LMR-400, perda de retorno, coeficiente de reflexão, casamento de impedância, acoplador de antena, balun"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://pu4fos.github.io/pt/"},{"@type":"ListItem","position":2,"name":"Biblioteca técnica","item":"https://pu4fos.github.io/pt/technical/"},{"@type":"ListItem","position":3,"name":"ROE e linhas de transmissão","item":"https://pu4fos.github.io/pt/technical/swr-feedlines/"}]}]}</script>
 
 </head>
 <body>
@@ -67,7 +67,7 @@
 <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile"><a href="/pt/">Início</a><a href="/pt/tools/">Ferramentas</a><a href="/pt/technical/">Aprender</a><a href="/pt/glossary/">Glossário</a><a href="/pt/history/">História</a><a href="/pt/bibliography/">Livros</a><a href="/pt/about/">Sobre</a></nav>
 </header>
 <nav class="crumb container" aria-label="Breadcrumb">Você está em: <a href="/pt/">Início</a> <span style="opacity:.5">/</span> <a href="/pt/technical/">Biblioteca técnica</a> <span style="opacity:.5">/</span> <span>ROE e linhas de transmissão</span></nav><main id="main"><section class="section"><div class="container prose"><!--pu4:article--><h1>ROE e linhas de transmissão</h1>
-<!--pu4:meta--><p class="article-meta">Última atualização: <time datetime="2026-12-29">2026-12-29</time></p><!--/pu4:meta-->
+<!--pu4:meta--><p class="article-meta">Última atualização: <time datetime="2027-01-01">2027-01-01</time></p><!--/pu4:meta-->
 <!--pu4:toc--><nav class="toc" aria-label="Neste artigo"><strong>Neste artigo</strong><ol><li><a href="#impedancia-caracteristica">Impedância característica</a></li><li><a href="#ondas-estacionarias-e-roe">Ondas estacionárias e ROE</a></li><li><a href="#quanta-potencia-realmente-se-perde">Quanta potência realmente se perde?</a></li><li><a href="#perda-no-cabo-e-roe">Perda no cabo e ROE</a></li><li><a href="#casamento-acopladores-e-baluns">Casamento, acopladores e baluns</a></li><li><a href="#medindo-a-roe-corretamente">Medindo a ROE corretamente</a></li><li><a href="#perguntas-comuns">Perguntas comuns</a></li><li><a href="#pontos-chave">Pontos-chave</a></li></ol></nav><!--/pu4:toc-->
 <p class="lead">"Minha ROE está 1,5 — isso é bom?" É uma das perguntas mais comuns do hobby, e a resposta quase sempre é "sim, pare de se preocupar". Para entender por quê — e quando a ROE <em>importa</em> — é preciso ver o que acontece no cabo.</p>
 <h2 id="impedancia-caracteristica">Impedância característica</h2>
@@ -151,6 +151,9 @@
 <div><link rel="stylesheet" href="https://conexaoparauna.org/vitrine/vitrine.css">
 <div data-vitrine data-fonte="https://conexaoparauna.org/vitrine/json/radio.js" data-max="10" style="--vt-bg:#111 !important;border:1px solid #302a16 !important;"></div>
 <script src="https://conexaoparauna.org/vitrine/vitrine.js"></script></div>
+  <!--
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2979531486195420" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div> -->
 </div></section></main><footer class="site-footer">
 <div class="container">
 <div class="footer-grid">

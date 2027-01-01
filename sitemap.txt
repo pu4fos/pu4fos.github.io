@@ -31,9 +31,6 @@ https://pu4fos.github.io/es/bibliography/
 https://pu4fos.github.io/calculators/
 https://pu4fos.github.io/pt/calculators/
 https://pu4fos.github.io/es/calculators/
-https://pu4fos.github.io/technical/swr-feedlines/
-https://pu4fos.github.io/pt/technical/swr-feedlines/
-https://pu4fos.github.io/es/technical/swr-feedlines/
 https://pu4fos.github.io/technical/modes/
 https://pu4fos.github.io/pt/technical/modes/
 https://pu4fos.github.io/es/technical/modes/
@@ -49,6 +46,9 @@ https://pu4fos.github.io/es/technical/propagation/
 https://pu4fos.github.io/technical/antennas/
 https://pu4fos.github.io/pt/technical/antennas/
 https://pu4fos.github.io/es/technical/antennas/
+https://pu4fos.github.io/technical/swr-feedlines/
+https://pu4fos.github.io/pt/technical/swr-feedlines/
+https://pu4fos.github.io/es/technical/swr-feedlines/
 https://pu4fos.github.io/calculators/dipole/
 https://pu4fos.github.io/pt/calculators/dipole/
 https://pu4fos.github.io/es/calculators/dipole/
