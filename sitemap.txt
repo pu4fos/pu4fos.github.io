@@ -31,9 +31,6 @@ https://pu4fos.github.io/es/bibliography/
 https://pu4fos.github.io/calculators/
 https://pu4fos.github.io/pt/calculators/
 https://pu4fos.github.io/es/calculators/
-https://pu4fos.github.io/technical/radio-waves/
-https://pu4fos.github.io/pt/technical/radio-waves/
-https://pu4fos.github.io/es/technical/radio-waves/
 https://pu4fos.github.io/technical/propagation/
 https://pu4fos.github.io/pt/technical/propagation/
 https://pu4fos.github.io/es/technical/propagation/
@@ -49,6 +46,9 @@ https://pu4fos.github.io/es/technical/modes/
 https://pu4fos.github.io/technical/satellites/
 https://pu4fos.github.io/pt/technical/satellites/
 https://pu4fos.github.io/es/technical/satellites/
+https://pu4fos.github.io/technical/radio-waves/
+https://pu4fos.github.io/pt/technical/radio-waves/
+https://pu4fos.github.io/es/technical/radio-waves/
 https://pu4fos.github.io/calculators/dipole/
 https://pu4fos.github.io/pt/calculators/dipole/
 https://pu4fos.github.io/es/calculators/dipole/
