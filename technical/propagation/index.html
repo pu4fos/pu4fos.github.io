@@ -81,7 +81,8 @@
 <h2 id="line-of-sight-and-the-radio-horizon">Line of sight and the radio horizon</h2>
 <p>Above about 30 MHz the ionosphere usually lets the signal pass straight through, so range is set by geometry. The atmosphere bends waves slightly downward, so the <em>radio</em> horizon is about 15 % farther than the visual one. For antenna heights in metres, the distance in kilometres is approximately:</p>
 <div class="formula">d (km) ≈ 4.12 · ( √h<sub>1</sub> + √h<sub>2</sub> )</div>
-<div class="callout"><p><strong>Example:</strong> a handheld at 1.5 m reaching a repeater antenna at 60 m: d ≈ 4.12 × (1.22 + 7.75) ≈ <strong>37 km</strong>. Lift your own antenna to 10 m and the figure becomes ≈ 4.12 × (3.16 + 7.75) ≈ <strong>45 km</strong>. Height is the cheapest "power" there is.</p></div>
+<div class="callout"><p><strong>Example:</strong> a handheld at 1.5 m reaching a repeater antenna at 60 m: d ≈ 4.12 × (1.22 + 7.75) ≈ <strong>37 km</strong>. Lift your own antenna to 10 m and the figure becomes ≈ 4.12 × (3.16 + 7.75) ≈ <strong>45 km</strong>. Height is the cheapest "power" there is.</p>
+</div>
 <p>Hills, buildings and trees reduce the range further. Use the <a href="/calculators/radio-horizon/">radio-horizon calculator</a> to try your own numbers.</p>
 <h2 id="the-ionosphere">The ionosphere</h2>
 <p>Between roughly 60 and 1 000 km above us, solar ultraviolet and X-ray radiation strips electrons from atoms of the thin upper atmosphere. The resulting cloud of free electrons and ions, the <strong>ionosphere</strong>, is not uniform: it organises itself in layers, each with its own personality.</p>
@@ -93,7 +94,8 @@
 <tr><td><strong>E</strong></td><td>90 – 150 km</td><td>Mostly daytime</td><td>Reflects frequencies up to a few MHz in normal conditions; limits single-hop distance to about 2 000 km. Also hosts sporadic-E.</td></tr>
 <tr><td><strong>F1</strong></td><td>150 – 220 km</td><td>Daytime</td><td>Partial reflector in summer; mostly lets signals through to F2.</td></tr>
 <tr><td><strong>F2</strong></td><td>220 – 400+ km</td><td>Day and night</td><td>The DX workhorse. Reflects the highest frequencies; single hop up to about 4 000 km. Merges with F1 at night.</td></tr>
-</tbody></table></div>
+</tbody></table>
+</div>
 <p>The wave is not "bounced like a ball" but gradually <em>refracted</em> as it enters regions of increasing electron density — and the higher the frequency, the denser the layer needed to turn it back. That leads to the concept every DXer uses daily.</p>
 <h2 id="critical-frequency-muf-luf-and-skip-distance">Critical frequency, MUF, LUF and skip distance</h2>
 <ul>
@@ -104,7 +106,8 @@
 </ul>
 <figure class="diagram"><img src="/assets/img/technical/propagation/propagation-muf.svg" alt="Diagram showing rays leaving an antenna at different angles to the ionosphere: steep rays pass through, shallower rays return to Earth, and the lowest-angle ray travels farthest" width="1194" height="638" loading="lazy" style="background-color: white"><figcaption>The lower the take-off angle, the higher the frequency the ionosphere can still return, and the farther the signal lands.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:IonosphereMUF.svg" target="_blank" rel="noopener">Sebastian Janke · CC BY-SA 2.5 · Wikimedia Commons</a></span></figcaption></figure>
 <p>This also explains the <strong>skip zone</strong>: when you transmit at a frequency near the MUF, the ground wave has died out and the first sky-wave return lands hundreds of kilometres away. Between the two there is a ring where nobody hears you — a "skip zone" — which shrinks as you move to a lower frequency. Longer paths use <strong>multi-hop</strong>: the signal returns to the ground, is reflected, and goes up again; each hop costs some 3–6 dB.</p>
-<div class="callout tip"><p><strong>Low angle matters.</strong> A low take-off angle (about 5–15°) is what reaches distant stations in one or two hops. That is why antenna height and the radiation pattern in the vertical plane make such a difference on HF — see <a href="/technical/antennas/">Antennas</a>.</p></div>
+<div class="callout tip"><p><strong>Low angle matters.</strong> A low take-off angle (about 5–15°) is what reaches distant stations in one or two hops. That is why antenna height and the radiation pattern in the vertical plane make such a difference on HF — see <a href="/technical/antennas/">Antennas</a>.</p>
+</div>
 <figure class="diagram"><img src="/assets/img/technical/propagation/propagation-ionosphere-day-night.png" alt="Cross-section of the ionosphere comparing its layers during the day and at night" width="1137" height="653" loading="lazy"><figcaption>The ionosphere changes from day to night. After sunset the D layer disappears and the F region becomes the main reflector.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Ionospheric_layers_from_night_to_day.png" target="_blank" rel="noopener">Carlos Molina · CC BY-SA 4.0 · Wikimedia Commons</a></span></figcaption></figure>
 <h2 id="the-sun-s-cycle">The Sun's cycle</h2>
 <p>The ionosphere is built by the Sun, so propagation follows solar activity. The number of <strong>sunspots</strong> rises and falls in a cycle of about <strong>11 years</strong>.</p>
@@ -115,7 +118,8 @@
 <tr><td><strong>SFI</strong> (10.7 cm solar flux)</td><td>Radio noise from the Sun at 2 800 MHz — a good proxy for ionisation</td><td>≈ 70 = very poor; 100–120 = 15–20 m reliably open; &gt; 150 = 10–12 m open worldwide</td></tr>
 <tr><td><strong>A-index</strong> (daily)</td><td>Average disturbance of the Earth's magnetic field</td><td>&lt; 10 quiet; &gt; 30 disturbed</td></tr>
 <tr><td><strong>K-index</strong> (3-hourly, 0–9)</td><td>How disturbed the field is right now</td><td>0–2 quiet; 3–4 unsettled; ≥ 5 geomagnetic storm (HF paths near the poles collapse)</td></tr>
-</tbody></table></div>
+</tbody></table>
+</div>
 <p>A solar flare brings a <strong>sudden ionospheric disturbance</strong>: minutes after the X-rays arrive, the D layer absorbs everything on the sunlit side — a daytime HF blackout lasting from minutes to hours. A later cloud of charged particles (CME) can cause a geomagnetic storm and, at high latitudes, the aurora — which itself reflects VHF signals.</p>
 <h2 id="band-by-band-what-to-expect">Band-by-band: what to expect</h2>
 <div class="table-wrap"><table>
@@ -128,7 +132,8 @@
 <tr><td>12 / 10 m</td><td>DX at solar maximum; local sporadic-E otherwise</td><td>Closed</td><td>SFI &gt; 120–150 for reliable DX</td></tr>
 <tr><td>6 m</td><td>Sporadic-E (late spring, summer), F2 at peak years</td><td>Occasional</td><td>Time of year, luck</td></tr>
 <tr><td>2 m and up</td><td>Line of sight; tropo and sporadic-E openings</td><td>Tropo ducting improves</td><td>Weather, season</td></tr>
-</tbody></table></div>
+</tbody></table>
+</div>
 <h2 id="beyond-the-f-layer-other-ways-to-go-far">Beyond the F layer: other ways to go far</h2>
 <ul>
 <li><strong>Sporadic-E (Es)</strong> — dense, thin patches of ionisation in the E layer, most common in the summer months near the tropics. They can reflect 28 MHz, 50 MHz and sometimes 144 MHz over 1 000–2 300 km, usually opening and closing within minutes.</li>
