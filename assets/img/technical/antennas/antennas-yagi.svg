@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%" viewBox="0 0 286 195">
+ <title>Operation of a Yagi-Uda antenna</title>
+ <desc>Schematics of a simple Yagi-Uda antenna with just a driven dipole and a director and their emitted fields, drawn by CMG Lee based on http://commons.wikimedia.org/wiki/File:Yagi_es.jpg</desc>
+ <defs>
+  <path id="wave1" d="M -100 -100 C -63.5 -100  -36.5 100  0 100 S 63.5 -100  100 -100" fill="none"/>
+  <g id="wave6">
+   <use xlink:href="#wave1" transform="translate(100)"/>
+   <use xlink:href="#wave1" transform="translate(300)"/>
+   <use xlink:href="#wave1" transform="translate(500)"/>
+   <use xlink:href="#wave1" transform="translate(700)"/>
+   <use xlink:href="#wave1" transform="translate(900)"/>
+   <use xlink:href="#wave1" transform="translate(1100)"/>
+  </g>
+  <clipPath id="clip0"><rect x="0" y="0" width="142" height="195"/></clipPath>
+  <clipPath id="clip1"><rect x="142" y="0" width="144" height="195"/></clipPath>
+  <clipPath id="clip2"><rect x="0" y="0" width="148" height="195"/></clipPath>
+  <clipPath id="clip3"><rect x="148" y="0" width="138" height="195"/></clipPath>
+ </defs>
+ <g font-size="14" font-family="sans-serif" letter-spacing="-1" stroke-linecap="round">
+  <g id="row0">
+   <path d="M 0 40 H 286" stroke="#000000" stroke-dasharray="8,4"/>
+   <g stroke-width="2" fill="none">
+    <path d="M 142 12 V 38 H 140 M 140 42 H 142 V 68" stroke="#009900"/>
+    <path d="M 148 15 V 65" stroke="#0000cc"/>
+   </g>
+   <path d="M 122 20 L 140 31" stroke="#000000" stroke-width="0.5" fill="none"/>
+   <text x="120" y="22" text-anchor="end" fill="#000000">Driven element</text>
+   <path d="M 175 22 L 152 31" stroke="#000000" stroke-width="0.5" fill="none"/>
+   <text x="176" y="24" text-anchor="start" fill="#000000">Director</text>
+  </g>
+  <g id="row1">
+   <path d="M 0 98 H 286" stroke="#000000" stroke-dasharray="8,4"/>
+   <g stroke="#009900" stroke-width="2">
+    <g clip-path="url(#clip0)">
+     <use xlink:href="#wave6" transform="translate(-57,98) scale(0.321,0.23)"/>
+    </g>
+    <g clip-path="url(#clip1)">
+     <use xlink:href="#wave6" transform="translate(-44,98) scale(0.321,0.23)"/>
+    </g>
+   </g>
+   <path d="M 114 65 L 130 74" stroke="#009900" stroke-width="0.5" fill="none"/>
+   <text x="120" y="54" text-anchor="end" fill="#009900"><tspan>Driven element</tspan><tspan x="120" dy="11">emission</tspan></text>
+   <g stroke="#0000cc" stroke-width="2">
+    <g clip-path="url(#clip2)">
+     <use xlink:href="#wave6" transform="translate(-57,98) scale(0.321,-0.275)"/>
+    </g>
+    <g clip-path="url(#clip3)">
+     <use xlink:href="#wave6" transform="translate(-32,98) scale(0.321,-0.275)"/>
+    </g>
+   </g>
+   <path d="M 220 65 L 200 72" stroke="#0000cc" stroke-width="0.5" fill="none"/>
+   <text x="286" y="64" text-anchor="end" fill="#0000cc">Director emission</text>
+  </g>
+  <g id="row2">
+   <path d="M 0 144 H 286" stroke="#000000" stroke-dasharray="8,4"/>
+   <g stroke="#006699">
+    <g clip-path="url(#clip0)" stroke-width="5">
+     <use xlink:href="#wave6" transform="translate(-57,144) scale(0.321,-0.05)"/>
+    </g>
+    <g clip-path="url(#clip3)" stroke-width="2">
+     <use xlink:href="#wave6" transform="translate(-55,144) scale(0.321,0.295)"/>
+    </g>
+   </g>
+   <text x="6" y="163" text-anchor="start" fill="#006699">Backward emission</text>
+   <text x="278" y="184" text-anchor="end" fill="#006699">Forward emission</text>
+  </g>
+ </g>
+</svg>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg width="460.8" height="345.6" version="1.1" viewBox="0 0 460.8 345.6" font-family="sans-serif" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <linearGradient id="linearGradient4707">
+   <stop stop-color="#c5c8c8" offset="0"/>
+   <stop stop-color="#1a1a1a" offset=".2"/>
+   <stop offset="1"/>
+  </linearGradient>
+  <linearGradient id="linearGradient4717" x1="1.7985" x2="14.885" y1="301.4" y2="301.4" gradientTransform="matrix(.60644 -.27018 .27018 .60644 -73.068 107.68)" gradientUnits="userSpaceOnUse" spreadMethod="reflect" xlink:href="#linearGradient4707"/>
+  <linearGradient id="linearGradient6229" x1="1.7985" x2="14.885" y1="301.4" y2="301.4" gradientTransform="matrix(-.60644 -.27018 -.27018 .60644 516.53 107.68)" gradientUnits="userSpaceOnUse" spreadMethod="reflect" xlink:href="#linearGradient4707"/>
+  <linearGradient id="linearGradient6286" x1="108.15" x2="108.15" y1="-2.5626" y2="342.31" gradientTransform="matrix(2.3142 0 0 1 352.83 2.9288)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#6582ec" stop-opacity=".99216" offset="0"/>
+   <stop stop-color="#c2d1fd" offset="1"/>
+  </linearGradient>
+  <radialGradient id="radialGradient6302" cx="222.13" cy="231.81" r="292.38" gradientTransform="matrix(1.0215 6.9486e-8 -3.2445e-8 .47695 -4.7653 277.11)" gradientUnits="userSpaceOnUse">
+   <stop stop-color="#3aab48" offset="0"/>
+   <stop stop-color="#4ca248" offset=".87096"/>
+   <stop stop-color="#56c591" offset="1"/>
+  </radialGradient>
+ </defs>
+ <g transform="translate(8.2693)">
+  <g>
+   <rect x="-17.056" y="-20.502" width="501.56" height="444.45" ry="0" fill="url(#linearGradient6286)"/>
+   <path d="m0.34617 269.68 21.581 20.52-20.759 9.2483z" fill="url(#linearGradient4717)"/>
+   <path d="m443.11 269.68-21.581 20.52 20.759 9.2483z" fill="url(#linearGradient6229)"/>
+   <ellipse cx="222.13" cy="387.67" rx="292.38" ry="136.52" fill="url(#radialGradient6302)"/>
+  </g>
+  <path d="m33.452 120.84-25.962-29.84c124.24-38.608 163.07-34.125 216.04-36.457 52.968 2.3319 91.806-2.1504 216.04 36.457l-25.962 29.84c-65.491-21.799-128.8-33.289-190.08-32.312-61.284-0.97755-124.59 10.513-190.08 32.312z" fill-opacity=".33333"/>
+  <path d="m8.4203 269.08 85.668-15.376" fill="#000080" fill-rule="evenodd" stroke="#000080" stroke-linecap="round"/>
+ <path d="m8.4203 269.08 84.936-182.68 138.02 165.48 136.19-165.11 84.936 182.32" fill="none" stroke="#800000" stroke-linecap="round"/>
+  
+ <switch transform="translate(20 314)" font-size="30px" text-anchor="start">
+  
+  <text systemLanguage="ca">Emissor</text>
+  <text systemLanguage="de">Sender</text>
+  <text systemLanguage="en">Transmitter</text>
+  <text systemLanguage="es">Transmisor</text>
+  <text systemLanguage="it">Trasmettitore</text>
+  <text systemLanguage="nl">Zender</text>
+  <text>Transmitter</text>
+  </switch>
+  
+  <switch transform="translate(430 314)" font-size="30px" text-anchor="end">
+  <text systemLanguage="ca">Receptor</text>
+  <text systemLanguage="de">Empfänger</text>
+  <text systemLanguage="en">Receiver</text>
+  <text systemLanguage="es">Receptor</text>
+  <text systemLanguage="it">Ricevitore</text>
+  <text systemLanguage="nl">Ontvanger</text>
+  <text>Receiver</text>
+  </switch>
+  
+  <switch transform="translate(230 50)" font-size="17px" text-anchor="middle">
+  
+  <text systemLanguage="ca">Ionosfera</text>
+  <text systemLanguage="de">Ionosphäre</text>
+  <text systemLanguage="en">Ionosphere</text>
+  <text systemLanguage="es">Ionosfera</text>
+  <text systemLanguage="it">Ionosfera</text>
+  <text systemLanguage="nl">Ionosfeer</text>
+  <text>Ionosphere</text>
+  </switch>
+  
+  
+ <switch transform="translate (174 170) rotate(50.844)" font-size="17px" text-anchor="middle" fill="#800000">
+ <text systemLanguage="ca">Propagació ionosfèrica</text>
+  <text systemLanguage="de">Raumwelle</text>
+  <text systemLanguage="en">Skywave</text>
+  <text systemLanguage="es">Onda ionosférica</text>
+  <text systemLanguage="it">Onde spaziali</text>
+  <text systemLanguage="nl">Luchtgolf</text>
+  <text>Skywave</text>
+  </switch>
+
+<switch transform="translate (25 260) rotate(-11)" font-size="17px" text-anchor="start" fill="#000080">
+ <text systemLanguage="ca">Propagació terrestre</text>
+  <text systemLanguage="de">Bodenwelle</text>
+  <text systemLanguage="en">Surface wave</text>
+  <text systemLanguage="es">Onda de superficie</text>
+  <text systemLanguage="it">Onde superficiali</text>
+  <text systemLanguage="nl">Grondgolf</text>
+  <text>Surface wave</text>
+  </switch>
+ </g>
+</svg>
