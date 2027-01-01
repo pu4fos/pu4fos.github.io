@@ -52,6 +52,9 @@ https://pu4fos.github.io/es/technical/swr-feedlines/
 https://pu4fos.github.io/technical/lotw-logbook-of-the-world-guide/
 https://pu4fos.github.io/pt/technical/lotw-logbook-of-the-world-guide/
 https://pu4fos.github.io/es/technical/lotw-logbook-of-the-world-guide/
+https://pu4fos.github.io/technical/satelites-fm-antena-direcional-vs-vertical-ht/
+https://pu4fos.github.io/pt/technical/satelites-fm-antena-direcional-vs-vertical-ht/
+https://pu4fos.github.io/es/technical/satelites-fm-antena-direcional-vs-vertical-ht/
 https://pu4fos.github.io/calculators/dipole/
 https://pu4fos.github.io/pt/calculators/dipole/
 https://pu4fos.github.io/es/calculators/dipole/

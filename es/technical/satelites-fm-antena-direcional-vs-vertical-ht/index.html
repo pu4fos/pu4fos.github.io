@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Satélites FM: directiva vs vertical del HT | PU4FOS</title>
+<meta name="description" content="Antena directiva o vertical del HT para satélites FM en la ciudad: ruido, polarización, MMANA-GAL, diseños de PY4ZBZ y la OWA cruzada de PU4FOS.">
+<meta name="keywords" content="satélite FM, SO-50, ISS, antena directiva, Yagi OWA, MMANA-GAL, PY4ZBZ, HT, polarización, ruido urbano, diplexor, Doppler">
+<link rel="canonical" href="https://pu4fos.github.io/es/technical/satelites-fm-antena-direcional-vs-vertical-ht/">
+<link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/satelites-fm-antena-direcional-vs-vertical-ht/">
+<link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/satelites-fm-antena-direcional-vs-vertical-ht/">
+<link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/technical/satelites-fm-antena-direcional-vs-vertical-ht/">
+<link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/satelites-fm-antena-direcional-vs-vertical-ht/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="PU4FOS">
+<meta name="theme-color" content="#090909">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PU4FOS">
+<meta property="og:title" content="Satélites FM: directiva vs vertical del HT | PU4FOS">
+<meta property="og:description" content="Antena directiva o vertical del HT para satélites FM en la ciudad: ruido, polarización, MMANA-GAL, diseños de PY4ZBZ y la OWA cruzada de PU4FOS.">
+<meta property="og:url" content="https://pu4fos.github.io/es/technical/satelites-fm-antena-direcional-vs-vertical-ht/">
+<meta property="og:image" content="https://pu4fos.github.io/assets/satelites-fm/infografico/comparativo-vertical-vs-yagi.jpg">
+<meta property="og:image:alt" content="Satélites FM: ¿antena directiva o la vertical del HT?">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Satélites FM: directiva vs vertical del HT | PU4FOS">
+<meta name="twitter:description" content="Antena directiva o vertical del HT para satélites FM en la ciudad: ruido, polarización, MMANA-GAL, diseños de PY4ZBZ y la OWA cruzada de PU4FOS.">
+<meta name="twitter:image" content="https://pu4fos.github.io/assets/satelites-fm/infografico/comparativo-vertical-vs-yagi.jpg">
+<link rel="icon" type="image/png" href="/assets/img/logo.png">
+<link rel="apple-touch-icon" href="/assets/img/logo.png">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<!-- Consent Mode v2 defaults (set before analytics/ads): analytics + non-personalized ads work; consent adds personalization -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent','default',{
+    'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied',
+    'analytics_storage':'granted','wait_for_update':2000
+  });
+  gtag('set','url_passthrough',true);
+  gtag('set','ads_data_redaction',true);
+</script>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R2BSZ7PX74"></script>
+<script>gtag('js', new Date());gtag('config','G-R2BSZ7PX74');</script>
+<!-- Google AdSense -->
+<meta name="google-adsense-account" content="ca-pub-2979531486195420">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2979531486195420" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pu4fos.github.io/#website","url":"https://pu4fos.github.io/","name":"PU4FOS","description":"Amateur radio station, tools and knowledge base by PU4FOS.","inLanguage":"es"},{"@type":"Person","@id":"https://pu4fos.github.io/#person","name":"Fernando (PU4FOS)","jobTitle":"Amateur radio operator","url":"https://pu4fos.github.io/","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},{"@type":"Article","@id":"https://pu4fos.github.io/es/technical/satelites-fm-antena-direcional-vs-vertical-ht/#article","url":"https://pu4fos.github.io/es/technical/satelites-fm-antena-direcional-vs-vertical-ht/","headline":"Satélites FM: ¿antena directiva o la vertical del HT?","name":"Satélites FM: directiva vs vertical del HT | PU4FOS","description":"Antena directiva o vertical del HT para satélites FM en la ciudad: ruido, polarización, MMANA-GAL, diseños de PY4ZBZ y la OWA cruzada de PU4FOS.","author":{"@id":"https://pu4fos.github.io/#person"},"publisher":{"@id":"https://pu4fos.github.io/#person"},"datePublished":"2027-01-01","dateModified":"2027-01-01","mainEntityOfPage":"https://pu4fos.github.io/es/technical/satelites-fm-antena-direcional-vs-vertical-ht/","image":"https://pu4fos.github.io/assets/satelites-fm/infografico/comparativo-vertical-vs-yagi.jpg","isPartOf":{"@id":"https://pu4fos.github.io/#website"},"inLanguage":"es","keywords":"satélite FM, SO-50, ISS, antena directiva, Yagi OWA, MMANA-GAL, PY4ZBZ, HT, polarización, ruido urbano, diplexor, Doppler"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://pu4fos.github.io/es/"},{"@type":"ListItem","position":2,"name":"Biblioteca técnica","item":"https://pu4fos.github.io/es/technical/"},{"@type":"ListItem","position":3,"name":"Satélites FM: ¿antena directiva o la vertical del HT?","item":"https://pu4fos.github.io/es/technical/satelites-fm-antena-direcional-vs-vertical-ht/"}]}]}</script>
+
+</head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+<header class="site-header">
+<div class="container nav">
+<a class="brand" href="/es/"><img src="/assets/img/logo.png" alt="PU4FOS logo" width="38" height="38"><span>PU4FOS</span></a>
+<nav class="nav-links" aria-label="Primary"><a href="/es/">Inicio</a><a href="/es/tools/">Herramientas</a><a href="/es/technical/">Aprender</a><a href="/es/glossary/">Glosario</a><a href="/es/history/">Historia</a><a href="/es/bibliography/">Libros</a><a href="/es/about/">Acerca</a></nav>
+<div class="nav-right">
+<div class="lang-switch" aria-label="Language"><a  href="/technical/satelites-fm-antena-direcional-vs-vertical-ht/" hreflang="en">EN</a><a  href="/pt/technical/satelites-fm-antena-direcional-vs-vertical-ht/" hreflang="pt-br">PT</a><a class="active" href="/es/technical/satelites-fm-antena-direcional-vs-vertical-ht/" hreflang="es">ES</a></div>
+<button class="menu-btn" id="menu-btn" aria-label="Menú" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+</div>
+</div>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile"><a href="/es/">Inicio</a><a href="/es/tools/">Herramientas</a><a href="/es/technical/">Aprender</a><a href="/es/glossary/">Glosario</a><a href="/es/history/">Historia</a><a href="/es/bibliography/">Libros</a><a href="/es/about/">Acerca</a></nav>
+</header>
+<nav class="crumb container" aria-label="Breadcrumb">Estás en: <a href="/es/">Inicio</a> <span style="opacity:.5">/</span> <a href="/es/technical/">Biblioteca técnica</a> <span style="opacity:.5">/</span> <span>Satélites FM: ¿antena directiva o la vertical del HT?</span></nav><main id="main"><section class="section"><div class="container prose"><!--pu4:article--><h1>Satélites FM: ¿antena directiva o la vertical del HT?</h1>
+<!--pu4:meta--><p class="article-meta">Última actualización: <time datetime="2027-01-01">2027-01-01</time></p><!--/pu4:meta-->
+<!--pu4:toc--><nav class="toc" aria-label="En este artículo"><strong>En este artículo</strong><ol><li><a href="#la-pregunta-y-la-respuesta-corta">La pregunta y la respuesta corta</a></li><li><a href="#como-funciona-un-satelite-fm">Cómo funciona un satélite FM</a></li><li><a href="#vertical-del-ht-yagi-portatil-y-antenas-fijas">Vertical del HT, Yagi portátil y antenas fijas</a></li><li><a href="#patron-de-radiacion-donde-escucha-cada-antena">Patrón de radiación: dónde &quot;escucha&quot; cada antena</a></li><li><a href="#y-el-ruido-de-la-ciudad">¿Y el ruido de la ciudad?</a></li><li><a href="#polarizacion-lo-que-mas-sorprende">Polarización: lo que más sorprende</a></li><li><a href="#la-ciencia-de-la-antena-sin-formulas">La ciencia de la antena, sin fórmulas</a></li><li><a href="#mmana-gal-el-laboratorio-de-la-mesa">MMANA-GAL: el laboratorio de la mesa</a></li><li><a href="#lo-que-publico-py4zbz">Lo que publicó PY4ZBZ</a></li><li><a href="#la-antena-de-pu4fos-owa-cruzada-2-elementos-en-vhf-y-4-en-uhf">La antena de PU4FOS: OWA cruzada, 2 elementos en VHF y 4 en UHF</a></li><li><a href="#como-probarlo-en-tu-ciudad">Cómo probarlo en tu ciudad</a></li><li><a href="#conclusion">Conclusión</a></li><li><a href="#fuentes-y-lectura">Fuentes y lectura</a></li></ol></nav><!--/pu4:toc-->
+<h2 id="la-pregunta-y-la-respuesta-corta">La pregunta y la respuesta corta</h2>
+<p>Casi todos empiezan en los satélites FM con lo que ya tienen: el handy con su antena de goma. Funciona, sobre todo en pasadas altas, y por eso tanta gente se engancha por este camino. Pero en la ciudad, con fuentes conmutadas, LED, edificios que reflejan y aparatos del vecino, surge la duda: ¿una antena directiva escucha menos ruido e interferencia que la vertical del HT?</p>
+<p>La respuesta corta es sí, <strong>cuando está bien apuntada</strong>. La respuesta honesta tiene tres salvedades: la ganancia de una directiva solo ayuda si mantienes el haz sobre el satélite, la polarización cambia lo que escuchas, y el ruido urbano no viene de un solo lado. El infográfico de abajo resume la idea. El resto de la página explica lo que hay detrás y dónde simplifica.</p>
+<figure class="wide"><img src="/assets/satelites-fm/infografico/comparativo-vertical-vs-yagi.jpg" alt="Comparación entre la antena vertical de HT y una Yagi directiva, con pros y contras de cada una" loading="lazy"><figcaption>Vertical de HT de un lado, Yagi del otro. Infográfico en portugués.<span class="credit">PU4FOS</span></figcaption></figure>
+<h2 id="como-funciona-un-satelite-fm">Cómo funciona un satélite FM</h2>
+<p>Los satélites FM de radioaficionado son repetidoras en el espacio. Transmites en una banda, el satélite recibe y retransmite en otra, y quien esté en su alcance lo escucha. El modo más común es V/U: subida en VHF (2 m), bajada en UHF (70 cm). Algunos hacen lo contrario.</p>
+<p>Tres hechos mandan en la elección de la antena:</p>
+<ul><li><strong>La pasada es corta.</strong> Un satélite de órbita baja queda al alcance menos de 15 minutos, según <a href="https://www.qsl.net/pu6mxu/sats.html" target="_blank" rel="noopener">el material de PU6MXU</a>. Vale para quien sostiene una Yagi y para quien usa una antena fija.</li><li><strong>Hay Doppler.</strong> En 70 cm la frecuencia de bajada varía unos 10 kHz hacia arriba y hacia abajo entre el inicio y el final de la pasada. La misma página de PU6MXU arma memorias del equipo (AOS, centro, LOS) para seguirlo.</li><li><strong>Cambia la distancia.</strong> Cerca del horizonte el satélite está varias veces más lejos que cuando pasa por arriba. Bob Bruninga, WB4APR, <a href="http://aprs.org/LEO-tracking.html" target="_blank" rel="noopener">lo dibuja a escala</a>: la diferencia de potencia entre horizonte y cenit es del orden de 10 dB.</li></ul>
+<h3 id="que-satelites-fm-estan-activos">Qué satélites FM están activos</h3>
+<p>La lista de AMSAT, <a href="https://www.amsat.org/live-fm-satellites/" target="_blank" rel="noopener">actualizada el 17 de diciembre de 2026</a>, muestra las repetidoras FM en servicio. Revisa siempre el estado actual antes de buscar señal, porque los satélites pequeños se reinician, entran en eclipse y mueren.</p>
+<div class="table-wrap"><table><thead><tr><th>Satélite</th><th>Subida (MHz)</th><th>Bajada (MHz)</th><th>Tono</th><th>Nota</th></tr></thead><tbody><tr><td>SO-50 (SaudiSat-1C)</td><td>145,850</td><td>436,795</td><td>67 Hz</td><td>Temporizador de 10 min: se arma con 2 s de portadora y tono de 74,4 Hz</td></tr><tr><td>ISS</td><td>145,990</td><td>437,800</td><td>67 Hz</td><td>La repetidora no siempre está encendida; mira el estado de AMSAT/ARISS</td></tr><tr><td>AO-123 (ASRTU-1)</td><td>145,850</td><td>435,400</td><td>67 Hz</td><td></td></tr><tr><td>AO-91 (RadFxSat)</td><td>435,250</td><td>145,960</td><td>sin tono</td><td>Evita usarlo en eclipse, por la batería</td></tr><tr><td>PO-101 (Diwata-2)</td><td>437,500</td><td>145,900</td><td>141,3 Hz</td><td>Se informa que está fallando; opera por agenda</td></tr><tr><td>IO-86 (LAPAN-A2)</td><td>145,880</td><td>435,880</td><td>88,5 Hz</td><td>Órbita de baja inclinación, con agenda</td></tr><tr><td>CAS-3H (LilacSat-2)</td><td>144,350</td><td>437,200</td><td>sin tono</td><td>Sin agenda fija</td></tr><tr><td>RS95S (QMR-KWT-2)</td><td>145,920</td><td>436,950</td><td>67 Hz</td><td>En pruebas; también envía SSTV</td></tr><tr><td>SO-131 (UNNE-1B)</td><td>145,925</td><td>436,888</td><td>sin tono</td><td>Los miércoles el dueño reserva el canal para señales FSK</td></tr></tbody></table></div>
+<p>La misma página menciona también el SO-132 (HADES-L, subida en 29,472 MHz) y los TEVEL2, que tienen problemas de reinicio y no sirven para operar con seguridad. En la práctica, SO-50, ISS y AO-123 son la base para quien empieza hoy, y los demás entran según agenda.</p>
+<p>Brasil tiene una escena grande. <a href="https://www.qsl.net/p/pq2hx/arsatc/depoimentosps8et.html" target="_blank" rel="noopener">PS8ET</a> cuenta más de 700 contactos en cuatro satélites FM en seis meses con un UV-5R y una antena Moxon con sleeve. La <a href="https://www.qsl.net/pq2hx/comooperar.html" target="_blank" rel="noopener">página de PQ2HX</a> es una buena puerta de entrada, en portugués, a la operación FM.</p>
+<h2 id="vertical-del-ht-yagi-portatil-y-antenas-fijas">Vertical del HT, Yagi portátil y antenas fijas</h2>
+<p>En el mundo hay básicamente cuatro familias:</p>
+<ol><li><strong>La vertical del propio HT</strong> (de goma o de 1/4 de onda). Ganancia baja, patrón en todas las direcciones y un "agujero" hacia el cenit. Es práctica y no exige apuntar.</li><li><strong>Yagi portátil de mano.</strong> La más conocida es la Arrow, con la Elk logoperiódica como alternativa. En comparaciones publicadas en la lista AMSAT-BB en 2011, Arrow y Elk tuvieron ganancia prácticamente idéntica y una Yagi cruzada casera de 4/9 elementos midió 2 dB más.</li><li><strong>Diseños caseros.</strong> Aquí brilla la comunidad brasileña: Yagis de 2 elementos por banda, Moxon con sleeve y OWAs, con destaque para el trabajo de PY4ZBZ, detallado más abajo.</li><li><strong>Antenas fijas omnidireccionales</strong> (turnstile, eggbeater). Para principiantes con presupuesto corto, AMSAT sugiere <a href="https://www.amsat.org/wordpress/xtra/Getting%20Started%203.pdf" target="_blank" rel="noopener">considerar una omni</a> porque no necesita rotor. El costo es ganancia baja y unos 3 dB de pérdida cuando la ganancia se reparte para generar polarización circular.</li></ol>
+<p>No existe la mejor antena, existe la mejor para tu patio, tu equipo y tu paciencia para apuntar.</p>
+<h2 id="patron-de-radiacion-donde-escucha-cada-antena">Patrón de radiación: dónde "escucha" cada antena</h2>
+<p>La vertical del HT tiene un patrón de rosquilla: sensible alrededor, casi ciega hacia arriba. La Yagi tiene un lóbulo principal en la dirección de los elementos y mucha menos sensibilidad en las demás.</p>
+<figure class="wide"><img src="/assets/satelites-fm/infografico/diagramas-de-irradiacao.jpg" alt="Diagramas de radiación: la rosquilla de la vertical y el lóbulo dirigido de la Yagi" loading="lazy"><figcaption>A la izquierda, la rosquilla de la vertical. A la derecha, el lóbulo de la Yagi. Ilustración del infográfico, en portugués.<span class="credit">PU4FOS</span></figcaption></figure>
+<p>Dos consecuencias prácticas:</p>
+<ul><li>En una pasada <strong>alta</strong>, el satélite queda justo donde la vertical es peor y donde la Yagi apuntada hacia arriba es mejor.</li><li>En una pasada <strong>baja</strong>, la Yagi apunta al horizonte, donde también "ve" la ciudad. La ganancia ayuda, pero el rechazo de ruido desaparece.</li></ul>
+<h2 id="y-el-ruido-de-la-ciudad">¿Y el ruido de la ciudad?</h2>
+<p>El infográfico señala tres villanos: reflexiones en edificios, fuentes electrónicas y señales del horizonte.</p>
+<figure class="wide"><img src="/assets/satelites-fm/infografico/ruidos-da-cidade.jpg" alt="Tres fuentes de ruido urbano: edificios, electrónica y torres en el horizonte" loading="lazy"><figcaption>Las tres fuentes de ruido del infográfico. En portugués.<span class="credit">PU4FOS</span></figcaption></figure>
+<p>El cuadro técnico detrás de esto:</p>
+<ul><li>En VHF/UHF domina el ruido artificial, según el <a href="https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-SM.2155-2009-PDF-E.pdf" target="_blank" rel="noopener">informe ITU-R SM.2155</a>. La <a href="https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.372-18-202609-I!!PDF-E.pdf" target="_blank" rel="noopener">Recomendación ITU-R P.372</a> es la referencia para los niveles, y las <a href="https://its.ntia.gov/publications/download/TR-02-390.pdf" target="_blank" rel="noopener">mediciones de NTIA</a> muestran que buena parte es impulsivo, hecho de ráfagas cortas.</li><li>La ganancia por sí sola <strong>no mejora la relación señal/ruido</strong> cuando el ruido llega de la misma dirección que la señal. Lo que mejora es tener más ganancia hacia el satélite que hacia el ruido. Como buena parte del ruido urbano viene del suelo y del horizonte, apuntar hacia arriba ayuda.</li><li>Hay un segundo problema que mucha gente confunde con ruido: la <strong>sobrecarga del receptor</strong>. Los portátiles baratos tienen entrada ancha y poca selectividad. Como <a href="https://www.qsl.net/z/z33t/baofeng_uv-5r.html" target="_blank" rel="noopener">observa Z33T</a>, al conectar una mejor antena expones la etapa de entrada a más señales fuertes fuera de banda, como la FM comercial, y el receptor pierde sensibilidad. Una mejor directiva puede, por tanto, empeorar lo que oyes si no hay filtro.</li></ul>
+<h3 id="la-comparacion-del-infografico-en-tabla">La comparación del infográfico, en tabla</h3>
+<div class="table-wrap"><table><thead><tr><th>Característica</th><th>HT vertical</th><th>Yagi directiva</th></tr></thead><tbody><tr><td>Rechazo de ruido lateral</td><td>Bajo</td><td>Bueno</td></tr><tr><td>Rechazo de ruido terrestre</td><td>Limitado</td><td>Generalmente mejor</td></tr><tr><td>Ganancia hacia el satélite</td><td>Baja</td><td>Mayor</td></tr><tr><td>Recepción en ángulos elevados</td><td>Desfavorable</td><td>Favorable si está apuntada</td></tr><tr><td>Facilidad de operación</td><td>Excelente</td><td>Exige apuntar</td></tr><tr><td>Multitrayecto urbano</td><td>Más susceptible</td><td>Puede reducir el problema</td></tr></tbody></table></div>
+<p>Lee la tabla como una tendencia, no como una ley. La fila de "ángulos elevados" muestra la vertical peor por su nulo en el cenit, y la Yagi mejor porque puedes inclinar el haz.</p>
+<h2 id="polarizacion-lo-que-mas-sorprende">Polarización: lo que más sorprende</h2>
+<p>Las ondas de radio tienen orientación. Si la antena del satélite es lineal y la tuya también, girar la tuya cambia la señal. Si una es circular y la otra lineal, la pérdida ronda los 3 dB. La polarización cruzada entre lineales puede costar 20 dB o más, según discusiones en la lista AMSAT-BB.</p>
+<figure class="wide"><img src="/assets/satelites-fm/infografico/polarizacao-leo.jpg" alt="Una Yagi de elementos cruzados y flechas que indican la rotación de la polarización durante la pasada" loading="lazy"><figcaption>La polarización cambia a lo largo de la pasada. Infográfico en portugués.<span class="credit">PU4FOS</span></figcaption></figure>
+<p>El infográfico dice que una Yagi de elementos cruzados puede dar polarización circular. Es cierto, con una condición: los dos planos deben alimentarse con 90° de desfase. Un proyecto de satélite publicado por la ARRL explica por qué vale la pena: la circular elimina el desvanecimiento causado por el giro del satélite y por la rotación de Faraday en la ionosfera.</p>
+<p>Dos lecciones del uso diario:</p>
+<ul><li>En las pruebas de Arrow y Elk citadas antes, los autores notan que la orientación de la antena (horizontal, vertical o intermedia) importa incluso con satélite circular. Si sostienes la antena en la mano, <strong>gírala para sacar lo mejor</strong> en ambas frecuencias. Ese desacople de polarización puede costar más que la ganancia extra.</li><li>No todo satélite es circular. PY4ZBZ escribe en <a href="https://www.qsl.net/p/py4zbz/satelite.htm" target="_blank" rel="noopener">su página de satélites</a> que la mayoría transmite en circular, que el SO-50 es lineal, y que la señal puede llegar lineal o elíptica por la actitud del satélite.</li></ul>
+<h2 id="la-ciencia-de-la-antena-sin-formulas">La ciencia de la antena, sin fórmulas</h2>
+<p><strong>Yagi-Uda.</strong> Una Yagi tiene un elemento excitado (el radiador), un reflector detrás y uno o más directores delante. Los elementos pasivos reirradian la señal con otra fase. Sumado todo, la energía se concentra al frente y cae atrás y a los lados.</p>
+<figure class="diagram sm"><img src="/assets/img/technical/satelites-fm-antena-direcional-vs-vertical-ht/yagi-3-element.svg" alt="Yagi de tres elementos: reflector, radiador y director" width="155" height="213" loading="lazy" style="background-color: white"><figcaption>Reflector, radiador y director. Con más directores, así nace el lóbulo de la Yagi.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Yagi_3_element.svg" target="_blank" rel="noopener">Sankeytm, CC BY-SA 3.0</a></span></figcaption></figure>
+<p><strong>Ganancia.</strong> Se mide en dBi (contra una fuente isotrópica) o dBd (contra un dipolo de media onda). La conversión es dBi = dBd + 2,15. La ganancia existe solo porque la antena deja de irradiar hacia otras direcciones.</p>
+<p><strong>Relación frente/espalda (F/B).</strong> Cuanto menos señal entra por detrás, mejor. Ayuda a rechazar interferencia que llega del lado opuesto al satélite.</p>
+<p><strong>ROE (SWR).</strong> Muestra qué tan bien se adapta la antena a los 50 Ω del cable. Cerca de 1:1 es excelente; cerca de 1,5:1 todavía funciona. En recepción una ROE peor suele costar poco, pero en transmisión desperdicia potencia y castiga al equipo.</p>
+<p><strong>Ancho del haz.</strong> Es el precio de la ganancia. Más ganancia significa haz más estrecho y más dificultad para seguir el satélite a mano. En antenas portátiles la elección suele frenarse entre 6 y 10 dBi.</p>
+<p><strong>OWA.</strong> La sigla significa Optimized Wideband Antenna. Según la <a href="https://www.qsl.net/p/py4zbz/antenas/owa.htm" target="_blank" rel="noopener">página de PY4ZBZ sobre el tema</a>, es una Yagi optimizada para mantener la ROE baja en una banda ancha, y no para la máxima ganancia. Características: impedancia cercana a 50 Ω sin adaptación, radiador simple y el primer director muy cerca del radiador. La ganancia es algo menor que la de una Yagi de máxima ganancia, lo que conviene al satélite, donde una misma antena debe cubrir una banda entera con Doppler.</p>
+<h2 id="mmana-gal-el-laboratorio-de-la-mesa">MMANA-GAL: el laboratorio de la mesa</h2>
+<p>MMANA-GAL es un programa gratuito de simulación de antenas. La <a href="https://hamsoft.ca/pages/mmana-gal/basic-help.php" target="_blank" rel="noopener">ayuda oficial</a> describe un analizador basado en el método de los momentos, derivado de MININEC, escrito por DL1PBD, DL2KQ y JE3HHT. La versión Basic tiene un límite de 512 hilos y 8192 segmentos, según <a href="https://cq.sk/en/mmana-gal-basic-antenna-modeling/" target="_blank" rel="noopener">este artículo</a>, más que suficiente para cualquier Yagi de satélite.</p>
+<p>El flujo es simple:</p>
+<ol><li>En la pestaña <strong>Geometry</strong> escribes cada elemento como un hilo: coordenadas de inicio y fin en metros y el radio en milímetros.</li><li>Defines los puntos de alimentación y las frecuencias.</li><li>El programa calcula impedancia, ROE, ganancia, F/B y diagramas de radiación, en 2D y 3D.</li><li>Un optimizador automático ajusta longitudes y espaciados para alcanzar metas de ROE, ganancia y F/B.</li></ol>
+<p>Los atributos de la tabla de resultados son:</p>
+<div class="table-wrap"><table><thead><tr><th>Columna</th><th>Significado</th></tr></thead><tbody><tr><td>F (MHz)</td><td>Frecuencia calculada</td></tr><tr><td>R (Ω) y jX (Ω)</td><td>Parte resistiva y reactiva de la impedancia en el punto de alimentación. Lo ideal es R cerca de 50 y jX cerca de 0</td></tr><tr><td>SWR 50</td><td>ROE en un sistema de 50 Ω</td></tr><tr><td>Gh dBd</td><td>Ganancia sobre un dipolo de media onda</td></tr><tr><td>Ga dBi</td><td>Ganancia absoluta, sobre una fuente isotrópica</td></tr><tr><td>F/B dB</td><td>Relación frente/espalda</td></tr></tbody></table></div>
+<p>Ojo: MMANA calcula por defecto en espacio libre. Suelo, cable, mástil y cuerpos cercanos cambian el resultado en la vida real. PY4ZBZ comprueba sus proyectos con vatímetro, y ese es el mejor camino también para ti.</p>
+<h2 id="lo-que-publico-py4zbz">Lo que publicó PY4ZBZ</h2>
+<p>El radioaficionado <a href="https://www.qsl.net/py4zbz/" target="_blank" rel="noopener">PY4ZBZ</a> mantiene en qsl.net uno de los mejores acervos en portugués sobre antenas de satélite. Cuatro páginas sirven de punto de partida:</p>
+<ul><li><a href="https://qsl.net/py4zbz/antenas/yagips.htm" target="_blank" rel="noopener">Yagi portátil para satélite</a>: dos Yagis de 2 elementos, una en VHF y otra en UHF, a 90° en un boom de PVC de 540 mm. Ganancia de 6,2 dBi en VHF y 4,5 dBi en UHF, con un solo cable y sin diplexor. El archivo .maa para MMANA está en la página.</li><li><a href="https://qsl.net/py4zbz/antenas/slv4zbz.htm" target="_blank" rel="noopener">Antena portátil dual band</a>: un dipolo de resonadores acoplados, derivado de la "open sleeve", con 10 dBi en UHF y 6,3 dBi en VHF, alimentada por un solo cable y sin diplexor.</li><li><a href="https://www.qsl.net/p/py4zbz/antenas/owa.htm" target="_blank" rel="noopener">Yagis OWA</a>: la familia de OWAs, incluidas las antenas para satélite ZBZ46 y ZBZ46BL, con medidas de punta a punta.</li><li><a href="https://www.qsl.net/p/py4zbz/satelite.htm" target="_blank" rel="noopener">Satélites</a>: su visión sobre la operación, repetidoras FM y lineales, y registros de recepción.</li></ul>
+<p>Si vas a construir, empieza por ahí. Las medidas están probadas y los archivos de MMANA ahorran semanas.</p>
+<h2 id="la-antena-de-pu4fos-owa-cruzada-2-elementos-en-vhf-y-4-en-uhf">La antena de PU4FOS: OWA cruzada, 2 elementos en VHF y 4 en UHF</h2>
+<p>La antena que uso es una OWA cruzada: dos elementos para VHF y cuatro para UHF en el mismo boom, con los dos conjuntos a 90° entre sí. Sigue la misma idea de distribución de las antenas de PY4ZBZ citadas arriba. El boom es un caño de PVC, como se ve en la foto.</p>
+<figure class="sm right"><img src="/assets/satelites-fm/fotos/owa-cruzada-pu4fos-montada.jpg" alt="La OWA cruzada de PU4FOS armada, con el HT en la base y cables hacia los equipos" loading="lazy"><figcaption>La OWA cruzada armada para prueba, con el equipo en la base.<span class="credit">PU4FOS</span></figcaption></figure>
+<h3 id="el-modelo-en-mmana-gal">El modelo en MMANA-GAL</h3>
+<figure class="diagram wide"><img src="/assets/satelites-fm/modelagem/mmana-owa-cruzada-pu4fos.png" alt="Geometría de la antena en MMANA-GAL, tabla de hilos, diagramas de UHF y VHF y tabla de resultados" loading="lazy"><figcaption>El modelo en MMANA-GAL: geometría, hilos, diagramas y resultados en 436,8 y 145,85 MHz.<span class="credit">PU4FOS</span></figcaption></figure>
+<p>Según la tabla de hilos, la geometría es esta (longitudes de punta a punta, calculadas a partir de las coordenadas):</p>
+<div class="table-wrap"><table><thead><tr><th>Banda</th><th>Función</th><th>Posición en el boom</th><th>Longitud</th></tr></thead><tbody><tr><td>VHF</td><td>Reflector</td><td>0 mm</td><td>1000 mm</td></tr><tr><td>VHF</td><td>Excitado</td><td>410 mm</td><td>945 mm</td></tr><tr><td>UHF</td><td>Reflector</td><td>40 mm</td><td>340 mm</td></tr><tr><td>UHF</td><td>Excitado</td><td>177 mm</td><td>329 mm</td></tr><tr><td>UHF</td><td>Director 1</td><td>290 mm</td><td>302 mm</td></tr><tr><td>UHF</td><td>Director 2</td><td>475 mm</td><td>298 mm</td></tr></tbody></table></div>
+<p>Todos los hilos tienen 1,6 mm de radio. Fíjate en que el reflector siempre es más largo que el excitado y los directores son más cortos, tal como manda la teoría. Fíjate también en que, en el modelo, los hilos de VHF corren en el eje Y y los de UHF en el eje Z. O sea, las dos bandas son <strong>lineales</strong>, giradas 90° entre sí, y no una antena de polarización circular.</p>
+<p>Los resultados simulados en espacio libre:</p>
+<div class="table-wrap"><table><thead><tr><th>Frecuencia</th><th>R (Ω)</th><th>jX (Ω)</th><th>ROE</th><th>Ganancia (dBd)</th><th>Ganancia (dBi)</th><th>F/B (dB)</th></tr></thead><tbody><tr><td>436,8 MHz (UHF)</td><td>48,18</td><td>-3,40</td><td>1,08</td><td>7,36</td><td>9,51</td><td>13,1</td></tr><tr><td>145,85 MHz (VHF)</td><td>49,17</td><td>-0,49</td><td>1,02</td><td>4,34</td><td>6,49</td><td>8,07</td></tr></tbody></table></div>
+<p>Lectura rápida: las dos bandas se adaptan casi perfectamente a 50 Ω, el UHF da 9,5 dBi con cuatro elementos y el VHF da 6,5 dBi con dos, y el F/B es mejor en UHF. No es una antena de récord, es una buena relación entre tamaño, ganancia y facilidad de apuntar. Con 6,5 dBi, el haz en VHF tiende a ser más ancho, lo que perdona errores de apuntado; en UHF se cierra más.</p>
+<p>Las frecuencias de diseño, 145,85 y 436,8 MHz, son las del SO-50: 145,85 MHz es la subida y 436,8 MHz la bajada.</p>
+<h3 id="full-duplex-los-dos-equipos-y-el-diplexor">Full dúplex: los dos equipos y el diplexor</h3>
+<pre><code>Mi estación usa dos equipos: uno transmite mientras el otro recibe de forma continua.
+</code></pre>
+<ul><li><code>El UV-K5(8), de Quansheng, va directo al puerto VHF de la OWA. Es el equipo que transmite la subida en VHF.
+</code></li></ul>
+<ul><li><code>El KG-UV9D Plus, de Wouxun, es el equipo que recibe el UHF mientras yo transmito en VHF.
+</code></li></ul>
+<ul><li><code>En la entrada del equipo de UHF hay un micro-diplexor de 10 W usado solo como filtro en recepción, conectado al revés de lo habitual: el puerto UHF del diplexor va al equipo y su puerto "radio" va al cable UHF de la antena.
+</code></li></ul>
+<ul><li><code>El puerto VHF del diplexor lleva una carga fantasma de 50 Ω.
+</code></li></ul>
+<pre><code>
+¿Por qué este arreglo? Es razonamiento de filtro, no una medición. Un diplexor tiene una rama para UHF y otra para VHF unidas en un puerto común. Con el puerto común en la antena, la rama UHF deja pasar los 436 MHz y atenúa lo que está en VHF, como la señal de mi propio transmisor de 145 MHz, que está en el mismo boom. El puerto VHF lleva una carga de 50 Ω para que esa rama vea una terminación conocida en lugar de un puerto abierto.
+Esto ataca el problema de que el receptor se sature mientras transmito, y me permite oír en tiempo real mi propio retorno desde el satélite.</code></pre>
+<h2 id="como-probarlo-en-tu-ciudad">Cómo probarlo en tu ciudad</h2>
+<p>La "Dica de Ouro" del infográfico es el mejor consejo de la página: haz la prueba tú mismo.</p>
+<ol><li>Elige una pasada alta del SO-50 o de la ISS, de preferencia con más de 50° de elevación.</li><li>Escucha la bajada con la vertical del HT. Anota el ruido de fondo y la intensidad de la señal cuando aparece, al inicio, en medio y al final.</li><li>En la pasada siguiente, repite con la directiva, apuntando al satélite y luego a otras regiones del cielo.</li><li>Repite en tres días y en dos horarios, uno con la casa "en silencio" y otro con todo encendido.</li><li>Cambia la orientación de la antena: gira la directiva sobre su eje y mira la diferencia en las dos bandas.</li></ol>
+<p>Tres cuidados: mantén la antena lejos de fuentes conmutadas, cargadores y del router; sal al balcón o a la azotea si puedes, porque una ventana cerrada refleja y atenúa; y usa un cable corto y de buena calidad, sobre todo en UHF.</p>
+<h2 id="conclusion">Conclusión</h2>
+<p>La vertical del HT es la puerta de entrada y nunca deja de ser útil: es liviana, no pide apuntar y funciona bien en pasadas altas. Pero en una ciudad con mucha interferencia, una directiva <strong>bien apuntada</strong> tiende a dar una recepción más limpia, por tres motivos: más ganancia hacia el satélite, rechazo de las otras direcciones y un haz que se puede inclinar hacia arriba, lejos del horizonte ruidoso.</p>
+<p>Eso tiene un costo: seguir al satélite, tratar la polarización y proteger el receptor de señales fuertes fuera de banda. El camino más eficiente es el de PY4ZBZ: simular en MMANA-GAL, construir con material barato, medir la ROE y probar en pasadas reales.</p>
+<figure class="wide"><img src="/assets/satelites-fm/infografico/conclusao-e-dica.jpg" alt="La conclusión del infográfico: una directiva bien apuntada entrega una recepción más limpia, y el consejo de comparar el ruido con las dos antenas" loading="lazy"><figcaption>La conclusión y el consejo de oro del infográfico. En portugués.<span class="credit">PU4FOS</span></figcaption></figure>
+<p>Menos ruido, más señal. Buenos contactos, y 73.</p>
+<h2 id="fuentes-y-lectura">Fuentes y lectura</h2>
+<ul><li><a href="https://www.amsat.org/live-fm-satellites/" target="_blank" rel="noopener">Lista de satélites FM de AMSAT</a> y <a href="https://www.amsat.org/?p=2144" target="_blank" rel="noopener">guía de operación FM</a></li><li><a href="https://www.qsl.net/py4zbz/" target="_blank" rel="noopener">PY4ZBZ en qsl.net</a>: antenas, OWA y satélites</li><li><a href="https://hamsoft.ca/pages/mmana-gal/basic-help.php" target="_blank" rel="noopener">Ayuda de MMANA-GAL Basic</a></li><li><a href="https://www.amsat.org/wordpress/xtra/Getting%20Started%203.pdf" target="_blank" rel="noopener">Eggbeaters y omnis para LEO, AMSAT</a></li><li><a href="http://aprs.org/LEO-tracking.html" target="_blank" rel="noopener">Seguimiento de LEO, WB4APR</a></li><li><a href="https://its.ntia.gov/publications/download/TR-02-390.pdf" target="_blank" rel="noopener">Ruido artificial, NTIA</a> e <a href="https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.372-18-202609-I!!PDF-E.pdf" target="_blank" rel="noopener">ITU-R P.372</a></li></ul>
+<!--/pu4:article-->
+<div class="ad-slot" aria-hidden="true"><small>Publicidad</small>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2979531486195420" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+</div></section></main><footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<h4>PU4FOS</h4>
+<p>Estación de radioaficionado PU4FOS — Belo Horizonte, Brasil.</p>
+<p><a href="https://www.qrz.com/db/PU4FOS" rel="noopener" target="_blank">QRZ · PU4FOS</a></p>
+</div>
+<div>
+<h4>Explorar</h4>
+<a href="/es/technical/">Biblioteca técnica</a>
+<a href="/es/glossary/">Glosario</a>
+<a href="/es/history/">Historia</a>
+<a href="/es/bibliography/">Bibliografía</a>
+<a href="/es/calculators/">Calculadoras</a>
+</div>
+<div>
+<h4>Legal e info</h4>
+<a href="/es/about/">Acerca de</a>
+<a href="/es/contact/">Contacto</a>
+<a href="/es/privacy/">Política de Privacidad</a>
+<a href="/es/terms/">Términos de Uso</a>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 PU4FOS. Todos los derechos reservados.</span>
+<button type="button" data-manage-consent>Gestionar preferencias de privacidad</button>
+</div>
+</div>
+</footer>
+<div id="consent" role="dialog" aria-live="polite" aria-label="Preferencias de privacidad">
+<div class="cw">
+<p>Usamos cookies y tecnologías similares para analítica y publicidad. La analítica y los anuncios no personalizados funcionan igualmente; aceptar también habilita anuncios personalizados. Consulta nuestra <a href="/es/privacy/">Política de Privacidad</a>.</p>
+<div class="btns">
+<button class="manage" id="consent-manage" type="button">Gestionar</button>
+<button class="reject" id="consent-reject" type="button">Rechazar</button>
+<button class="accept" id="consent-accept" type="button">Aceptar todo</button>
+</div>
+</div>
+</div>
+<div class="consent-modal" id="consent-modal" role="dialog" aria-modal="true" aria-label="Preferencias de privacidad">
+<div class="box">
+<h3>Preferencias de privacidad</h3>
+<div class="opt"><div><strong>Estrictamente necesario</strong><small>Necesario para el sitio y la medición básica. Siempre activo.</small></div>
+<label class="switch"><input type="checkbox" checked disabled><span class="sl"></span></label></div>
+<div class="opt"><div><strong>Publicidad personalizada</strong><small>Permitir anuncios y contenido adaptados a ti.</small></div>
+<label class="switch"><input type="checkbox" id="cm-ads"><span class="sl"></span></label></div>
+<div class="btns" style="display:flex;gap:10px;justify-content:flex-end;margin-top:18px">
+<button class="reject" id="cm-cancel" type="button" style="padding:9px 16px;border-radius:10px;background:transparent;border:1px solid var(--line-soft);color:var(--muted);cursor:pointer">Cancelar</button>
+<button class="accept" id="cm-save" type="button" style="padding:9px 16px;border-radius:10px;background:var(--gold);border:1px solid var(--gold);color:#111;font-weight:700;cursor:pointer">Guardar</button>
+</div>
+</div>
+</div>
+<script src="/assets/js/consent.js" defer></script>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>

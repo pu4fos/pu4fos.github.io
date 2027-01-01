@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FM Satellites: Directional vs HT Whip Antenna | PU4FOS</title>
+<meta name="description" content="Directional antenna or HT whip for FM satellites in the city: noise, polarization, MMANA-GAL, PY4ZBZ designs and PU4FOS&#039;s crossed OWA in use.">
+<meta name="keywords" content="FM satellite, SO-50, ISS, directional antenna, OWA Yagi, MMANA-GAL, PY4ZBZ, HT, polarization, urban noise, diplexer, Doppler">
+<link rel="canonical" href="https://pu4fos.github.io/technical/satelites-fm-antena-direcional-vs-vertical-ht/">
+<link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/satelites-fm-antena-direcional-vs-vertical-ht/">
+<link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/satelites-fm-antena-direcional-vs-vertical-ht/">
+<link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/technical/satelites-fm-antena-direcional-vs-vertical-ht/">
+<link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/satelites-fm-antena-direcional-vs-vertical-ht/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="PU4FOS">
+<meta name="theme-color" content="#090909">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PU4FOS">
+<meta property="og:title" content="FM Satellites: Directional vs HT Whip Antenna | PU4FOS">
+<meta property="og:description" content="Directional antenna or HT whip for FM satellites in the city: noise, polarization, MMANA-GAL, PY4ZBZ designs and PU4FOS&#039;s crossed OWA in use.">
+<meta property="og:url" content="https://pu4fos.github.io/technical/satelites-fm-antena-direcional-vs-vertical-ht/">
+<meta property="og:image" content="https://pu4fos.github.io/assets/satelites-fm/infografico/comparativo-vertical-vs-yagi.jpg">
+<meta property="og:image:alt" content="FM Satellites: Directional Antenna or the HT Whip?">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FM Satellites: Directional vs HT Whip Antenna | PU4FOS">
+<meta name="twitter:description" content="Directional antenna or HT whip for FM satellites in the city: noise, polarization, MMANA-GAL, PY4ZBZ designs and PU4FOS&#039;s crossed OWA in use.">
+<meta name="twitter:image" content="https://pu4fos.github.io/assets/satelites-fm/infografico/comparativo-vertical-vs-yagi.jpg">
+<link rel="icon" type="image/png" href="/assets/img/logo.png">
+<link rel="apple-touch-icon" href="/assets/img/logo.png">
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<link rel="preconnect" href="https://pagead2.googlesyndication.com">
+<!-- Consent Mode v2 defaults (set before analytics/ads): analytics + non-personalized ads work; consent adds personalization -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent','default',{
+    'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied',
+    'analytics_storage':'granted','wait_for_update':2000
+  });
+  gtag('set','url_passthrough',true);
+  gtag('set','ads_data_redaction',true);
+</script>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-R2BSZ7PX74"></script>
+<script>gtag('js', new Date());gtag('config','G-R2BSZ7PX74');</script>
+<!-- Google AdSense -->
+<meta name="google-adsense-account" content="ca-pub-2979531486195420">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2979531486195420" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="/assets/css/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pu4fos.github.io/#website","url":"https://pu4fos.github.io/","name":"PU4FOS","description":"Amateur radio station, tools and knowledge base by PU4FOS.","inLanguage":"en"},{"@type":"Person","@id":"https://pu4fos.github.io/#person","name":"Fernando (PU4FOS)","jobTitle":"Amateur radio operator","url":"https://pu4fos.github.io/","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},{"@type":"Article","@id":"https://pu4fos.github.io/technical/satelites-fm-antena-direcional-vs-vertical-ht/#article","url":"https://pu4fos.github.io/technical/satelites-fm-antena-direcional-vs-vertical-ht/","headline":"FM Satellites: Directional Antenna or the HT Whip?","name":"FM Satellites: Directional vs HT Whip Antenna | PU4FOS","description":"Directional antenna or HT whip for FM satellites in the city: noise, polarization, MMANA-GAL, PY4ZBZ designs and PU4FOS's crossed OWA in use.","author":{"@id":"https://pu4fos.github.io/#person"},"publisher":{"@id":"https://pu4fos.github.io/#person"},"datePublished":"2027-01-01","dateModified":"2027-01-01","mainEntityOfPage":"https://pu4fos.github.io/technical/satelites-fm-antena-direcional-vs-vertical-ht/","image":"https://pu4fos.github.io/assets/satelites-fm/infografico/comparativo-vertical-vs-yagi.jpg","isPartOf":{"@id":"https://pu4fos.github.io/#website"},"inLanguage":"en","keywords":"FM satellite, SO-50, ISS, directional antenna, OWA Yagi, MMANA-GAL, PY4ZBZ, HT, polarization, urban noise, diplexer, Doppler"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pu4fos.github.io/"},{"@type":"ListItem","position":2,"name":"Technical library","item":"https://pu4fos.github.io/technical/"},{"@type":"ListItem","position":3,"name":"FM Satellites: Directional Antenna or the HT Whip?","item":"https://pu4fos.github.io/technical/satelites-fm-antena-direcional-vs-vertical-ht/"}]}]}</script>
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="container nav">
+<a class="brand" href="/"><img src="/assets/img/logo.png" alt="PU4FOS logo" width="38" height="38"><span>PU4FOS</span></a>
+<nav class="nav-links" aria-label="Primary"><a href="/">Home</a><a href="/tools/">Tools</a><a href="/technical/">Learn</a><a href="/glossary/">Glossary</a><a href="/history/">History</a><a href="/bibliography/">Books</a><a href="/about/">About</a></nav>
+<div class="nav-right">
+<div class="lang-switch" aria-label="Language"><a class="active" href="/technical/satelites-fm-antena-direcional-vs-vertical-ht/" hreflang="en">EN</a><a  href="/pt/technical/satelites-fm-antena-direcional-vs-vertical-ht/" hreflang="pt-br">PT</a><a  href="/es/technical/satelites-fm-antena-direcional-vs-vertical-ht/" hreflang="es">ES</a></div>
+<button class="menu-btn" id="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+</div>
+</div>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile"><a href="/">Home</a><a href="/tools/">Tools</a><a href="/technical/">Learn</a><a href="/glossary/">Glossary</a><a href="/history/">History</a><a href="/bibliography/">Books</a><a href="/about/">About</a></nav>
+</header>
+<nav class="crumb container" aria-label="Breadcrumb">You are here: <a href="/">Home</a> <span style="opacity:.5">/</span> <a href="/technical/">Technical library</a> <span style="opacity:.5">/</span> <span>FM Satellites: Directional Antenna or the HT Whip?</span></nav><main id="main"><section class="section"><div class="container prose"><!--pu4:article--><h1>FM Satellites: Directional Antenna or the HT Whip?</h1>
+<!--pu4:meta--><p class="article-meta">Last updated: <time datetime="2027-01-01">2027-01-01</time></p><!--/pu4:meta-->
+<!--pu4:toc--><nav class="toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#the-question-and-the-short-answer">The question and the short answer</a></li><li><a href="#how-an-fm-satellite-works">How an FM satellite works</a></li><li><a href="#ht-whip-handheld-yagi-and-fixed-antennas">HT whip, handheld Yagi and fixed antennas</a></li><li><a href="#radiation-pattern-where-each-antenna-listens">Radiation pattern: where each antenna &quot;listens&quot;</a></li><li><a href="#what-about-city-noise">What about city noise?</a></li><li><a href="#polarization-the-point-that-surprises-people-most">Polarization: the point that surprises people most</a></li><li><a href="#antenna-science-without-the-equations">Antenna science, without the equations</a></li><li><a href="#mmana-gal-the-bench-laboratory">MMANA-GAL: the bench laboratory</a></li><li><a href="#py4zbz-antennas">PY4ZBZ antennas</a></li><li><a href="#pu4fos-s-antenna-crossed-owa-2-elements-on-vhf-and-4-on-uhf">PU4FOS&#039;s antenna: crossed OWA, 2 elements on VHF and 4 on UHF</a></li><li><a href="#how-to-test-it-in-your-city">How to test it in your city</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#sources-and-further-reading">Sources and further reading</a></li></ol></nav><!--/pu4:toc-->
+<h2 id="the-question-and-the-short-answer">The question and the short answer</h2>
+<p>Most people start on FM satellites with what they already own: the handheld and its rubber duck. It works, especially on high passes, and that is why so many hams get hooked this way. In a city, though, with switching supplies, LEDs, reflecting buildings and a neighbor's electronics, a question appears: does a directional antenna hear less noise and interference than the HT whip?</p>
+<p>The short answer is yes, <strong>when it is well pointed</strong>. The honest answer has three caveats: directional gain only helps if you keep the beam on the satellite, polarization changes what you hear, and urban noise does not come from one side only. The infographic below sums up the idea. The rest of this page explains what sits behind it and where it simplifies.</p>
+<figure class="wide"><img src="/assets/satelites-fm/infografico/comparativo-vertical-vs-yagi.jpg" alt="Comparison between the HT vertical antenna and a directional Yagi, with pros and cons of each" loading="lazy"><figcaption>HT whip on one side, Yagi on the other. Infographic in Portuguese.<span class="credit">PU4FOS</span></figcaption></figure>
+<h2 id="how-an-fm-satellite-works">How an FM satellite works</h2>
+<p>Amateur FM satellites are repeaters in space. You transmit on one band, the satellite receives and retransmits on another, and anyone in range hears it. The common mode is V/U: uplink on VHF (2 m), downlink on UHF (70 cm). A few do the reverse.</p>
+<p>Three facts drive the antenna choice:</p>
+<ul><li><strong>The pass is short.</strong> A low-orbit satellite stays in range for under 15 minutes, as <a href="https://www.qsl.net/pu6mxu/sats.html" target="_blank" rel="noopener">PU6MXU's notes</a> put it. That is true whether you hold a Yagi or use a fixed antenna.</li><li><strong>There is Doppler.</strong> On 70 cm the downlink drifts about 10 kHz up and down between the start and the end of a pass. The same PU6MXU page builds radio memories (AOS, middle, LOS) to follow it.</li><li><strong>Distance changes.</strong> Near the horizon the satellite is several times farther away than when it passes overhead. Bob Bruninga, WB4APR, <a href="http://aprs.org/LEO-tracking.html" target="_blank" rel="noopener">draws this to scale</a>: the power difference between horizon and zenith is on the order of 10 dB.</li></ul>
+<h3 id="which-fm-satellites-are-active">Which FM satellites are active</h3>
+<p>AMSAT's list, <a href="https://www.amsat.org/live-fm-satellites/" target="_blank" rel="noopener">updated on 17 December 2026</a>, shows the FM repeaters in service. Always check the current status before hunting for a signal, because small satellites reboot, go through eclipse and die.</p>
+<div class="table-wrap"><table><thead><tr><th>Satellite</th><th>Uplink (MHz)</th><th>Downlink (MHz)</th><th>Tone</th><th>Note</th></tr></thead><tbody><tr><td>SO-50 (SaudiSat-1C)</td><td>145.850</td><td>436.795</td><td>67 Hz</td><td>10-min timer: arm it with a 2 s carrier and a 74.4 Hz tone</td></tr><tr><td>ISS</td><td>145.990</td><td>437.800</td><td>67 Hz</td><td>The repeater is not always on; check AMSAT/ARISS status</td></tr><tr><td>AO-123 (ASRTU-1)</td><td>145.850</td><td>435.400</td><td>67 Hz</td><td></td></tr><tr><td>AO-91 (RadFxSat)</td><td>435.250</td><td>145.960</td><td>none</td><td>Avoid use in eclipse, because of the battery</td></tr><tr><td>PO-101 (Diwata-2)</td><td>437.500</td><td>145.900</td><td>141.3 Hz</td><td>Reported as failing; scheduled operation</td></tr><tr><td>IO-86 (LAPAN-A2)</td><td>145.880</td><td>435.880</td><td>88.5 Hz</td><td>Low-inclination orbit, scheduled</td></tr><tr><td>CAS-3H (LilacSat-2)</td><td>144.350</td><td>437.200</td><td>none</td><td>No fixed schedule</td></tr><tr><td>RS95S (QMR-KWT-2)</td><td>145.920</td><td>436.950</td><td>67 Hz</td><td>Testing; also sends SSTV</td></tr><tr><td>SO-131 (UNNE-1B)</td><td>145.925</td><td>436.888</td><td>none</td><td>On Wednesdays the owner reserves the channel for FSK</td></tr></tbody></table></div>
+<p>The same page also lists SO-132 (HADES-L, uplink on 29.472 MHz) and the TEVEL2 satellites, which have reboot problems and are not reliable for operating. In practice, SO-50, the ISS and AO-123 are the base for anyone starting today, and the others come and go by schedule.</p>
+<p>Brazil has a big scene. <a href="https://www.qsl.net/p/pq2hx/arsatc/depoimentosps8et.html" target="_blank" rel="noopener">PS8ET</a> reports more than 700 contacts on four FM satellites in six months with a UV-5R and a Moxon-sleeve antenna. <a href="https://www.qsl.net/pq2hx/comooperar.html" target="_blank" rel="noopener">PQ2HX's page</a> is a good Portuguese entry point to FM operating.</p>
+<h2 id="ht-whip-handheld-yagi-and-fixed-antennas">HT whip, handheld Yagi and fixed antennas</h2>
+<p>Worldwide, there are basically four families:</p>
+<ol><li><strong>The HT's own whip</strong> (rubber duck or quarter-wave). Low gain, all-around pattern and a hole toward the zenith. It is practical and needs no pointing.</li><li><strong>Handheld Yagi.</strong> The best-known is the Arrow, with the Elk log-periodic as an alternative. In comparisons posted to the AMSAT-BB list in 2011, the Arrow and the Elk had practically identical gain, and a homebrew crossed 4/9-element Yagi measured 2 dB more.</li><li><strong>Homebrew designs.</strong> This is where the Brazilian community shines: 2-element Yagis per band, Moxon with sleeve and OWAs, led by the work of PY4ZBZ, detailed below.</li><li><strong>Fixed omnidirectional antennas</strong> (turnstile, eggbeater). For beginners on a budget, AMSAT suggests <a href="https://www.amsat.org/wordpress/xtra/Getting%20Started%203.pdf" target="_blank" rel="noopener">considering an omni</a> because it needs no rotator. The price is low gain, and about 3 dB is lost when gain is split to make circular polarization.</li></ol>
+<p>There is no best antenna, only the best one for your yard, your radio and your patience for pointing.</p>
+<h2 id="radiation-pattern-where-each-antenna-listens">Radiation pattern: where each antenna "listens"</h2>
+<p>The HT whip has a doughnut pattern: sensitive all around, nearly blind overhead. The Yagi has a main lobe along its elements and much less sensitivity elsewhere.</p>
+<figure class="wide"><img src="/assets/satelites-fm/infografico/diagramas-de-irradiacao.jpg" alt="Radiation patterns: the whip's doughnut and the Yagi's directed lobe" loading="lazy"><figcaption>Left, the whip's doughnut. Right, the Yagi's lobe. Illustration from the infographic, in Portuguese.<span class="credit">PU4FOS</span></figcaption></figure>
+<p>Two practical consequences:</p>
+<ul><li>On a <strong>high</strong> pass the satellite sits exactly where the whip is weakest and where a Yagi pointed up is strongest.</li><li>On a <strong>low</strong> pass the Yagi points at the horizon, where it also "sees" the city. The gain helps, but the noise rejection disappears.</li></ul>
+<h2 id="what-about-city-noise">What about city noise?</h2>
+<p>The infographic names three culprits: building reflections, electronic sources and signals from the horizon.</p>
+<figure class="wide"><img src="/assets/satelites-fm/infografico/ruidos-da-cidade.jpg" alt="Three sources of urban noise: buildings, electronics and towers on the horizon" loading="lazy"><figcaption>The infographic's three noise sources. In Portuguese.<span class="credit">PU4FOS</span></figcaption></figure>
+<p>The technical picture behind it:</p>
+<ul><li>On VHF/UHF, man-made noise dominates, according to <a href="https://www.itu.int/dms_pub/itu-r/opb/rep/R-REP-SM.2155-2009-PDF-E.pdf" target="_blank" rel="noopener">ITU-R Report SM.2155</a>. <a href="https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.372-18-202609-I!!PDF-E.pdf" target="_blank" rel="noopener">Recommendation ITU-R P.372</a> is the reference for the levels, and <a href="https://its.ntia.gov/publications/download/TR-02-390.pdf" target="_blank" rel="noopener">NTIA measurements</a> show much of it is impulsive, made of short bursts.</li><li>Gain by itself <strong>does not improve signal-to-noise ratio</strong> when the noise arrives from the same direction as the signal. What helps is having more gain toward the satellite than toward the noise. Since much urban noise comes from the ground and the horizon, pointing up helps.</li><li>There is a second problem many people mistake for noise: <strong>receiver overload</strong>. Cheap handhelds have wide inputs and little selectivity. As <a href="https://www.qsl.net/z/z33t/baofeng_uv-5r.html" target="_blank" rel="noopener">Z33T notes</a>, a better antenna exposes the front end to more strong out-of-band signals, such as broadcast FM, and the receiver loses sensitivity. A better directional can therefore make things worse if there is no filter.</li></ul>
+<h3 id="the-infographic-comparison-as-a-table">The infographic comparison, as a table</h3>
+<div class="table-wrap"><table><thead><tr><th>Feature</th><th>HT whip</th><th>Directional Yagi</th></tr></thead><tbody><tr><td>Side-noise rejection</td><td>Low</td><td>Good</td></tr><tr><td>Ground-noise rejection</td><td>Limited</td><td>Usually better</td></tr><tr><td>Gain toward the satellite</td><td>Low</td><td>Higher</td></tr><tr><td>High-elevation reception</td><td>Unfavorable</td><td>Favorable if pointed</td></tr><tr><td>Ease of use</td><td>Excellent</td><td>Needs pointing</td></tr><tr><td>Urban multipath</td><td>More susceptible</td><td>Can reduce the problem</td></tr></tbody></table></div>
+<p>Read the table as a tendency, not a law. The "high elevation" row shows the whip as worse because of its overhead null, and the Yagi as better because you can tilt the beam.</p>
+<h2 id="polarization-the-point-that-surprises-people-most">Polarization: the point that surprises people most</h2>
+<p>Radio waves have an orientation. If the satellite antenna is linear and so is yours, rotating yours changes the signal. If one is circular and the other linear, the loss is near 3 dB. Cross-polarized linear antennas can cost 20 dB or more, according to AMSAT-BB discussions.</p>
+<figure class="wide"><img src="/assets/satelites-fm/infografico/polarizacao-leo.jpg" alt="A crossed-element Yagi and arrows showing polarization rotating during a pass" loading="lazy"><figcaption>Polarization changes along the pass. Infographic in Portuguese.<span class="credit">PU4FOS</span></figcaption></figure>
+<p>The infographic says a crossed-element Yagi can give circular polarization. That is true with a condition: the two planes must be fed 90° out of phase. A satellite project published by the ARRL explains why it pays off: circular polarization removes the fading caused by satellite spin and by Faraday rotation in the ionosphere.</p>
+<p>Two lessons from daily use:</p>
+<ul><li>In the Arrow and Elk tests mentioned above, the authors note that antenna orientation (horizontal, vertical, or in between) matters even with a circular satellite. If you hold the antenna by hand, <strong>rotate it for the best signal</strong> on both frequencies. That polarization mismatch can cost more than the extra gain.</li><li>Not every satellite is circular. PY4ZBZ writes on <a href="https://www.qsl.net/p/py4zbz/satelite.htm" target="_blank" rel="noopener">his satellite page</a> that most transmit circularly, that the SO-50 is linear, and that the signal can arrive linear or elliptical because of satellite attitude.</li></ul>
+<h2 id="antenna-science-without-the-equations">Antenna science, without the equations</h2>
+<p><strong>Yagi-Uda.</strong> A Yagi has a driven element (the radiator), a reflector behind it and one or more directors in front. The passive elements re-radiate the signal with a different phase. Summed together, energy concentrates forward and falls behind and to the sides.</p>
+<figure class="diagram sm"><img src="/assets/img/technical/satelites-fm-antena-direcional-vs-vertical-ht/yagi-3-element.svg" alt="Three-element Yagi: reflector, radiator and director" width="155" height="213" loading="lazy" style="background-color: white"><figcaption>Reflector, radiator and director. With more directors, this is how the Yagi lobe is built.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Yagi_3_element.svg" target="_blank" rel="noopener">Sankeytm, CC BY-SA 3.0</a></span></figcaption></figure>
+<p><strong>Gain.</strong> Measured in dBi (against an isotropic source) or dBd (against a half-wave dipole). The conversion is dBi = dBd + 2.15. Gain exists only because the antenna stops radiating in other directions.</p>
+<p><strong>Front-to-back ratio (F/B).</strong> The less signal enters from behind, the better. It helps reject interference from the side opposite the satellite.</p>
+<p><strong>SWR.</strong> It shows how well the antenna matches the 50 Ω cable. Near 1:1 is great; near 1.5:1 still works. On receive a worse SWR usually costs little, but on transmit it wastes power and stresses the radio.</p>
+<p><strong>Beamwidth.</strong> This is the price of gain. More gain means a narrower beam and a harder time following the satellite by hand. On portable antennas the choice usually stops at 6 to 10 dBi.</p>
+<p><strong>OWA.</strong> The acronym stands for Optimized Wideband Antenna. According to <a href="https://www.qsl.net/p/py4zbz/antenas/owa.htm" target="_blank" rel="noopener">PY4ZBZ's page on it</a>, it is a Yagi optimized to keep SWR low over a wide band, not for maximum gain. Features: impedance near 50 Ω with no matching network, a simple driven element and a first director very close to it. The gain is slightly below a gain-optimized Yagi, which suits satellites, where one antenna must cover a whole band including Doppler.</p>
+<h2 id="mmana-gal-the-bench-laboratory">MMANA-GAL: the bench laboratory</h2>
+<p>MMANA-GAL is free antenna simulation software. The <a href="https://hamsoft.ca/pages/mmana-gal/basic-help.php" target="_blank" rel="noopener">official help</a> describes an analyzer based on the method of moments, derived from MININEC and written by DL1PBD, DL2KQ and JE3HHT. The Basic version is limited to 512 wires and 8192 segments, according to <a href="https://cq.sk/en/mmana-gal-basic-antenna-modeling/" target="_blank" rel="noopener">this article</a>, which is plenty for any satellite Yagi.</p>
+<p>The workflow is simple:</p>
+<ol><li>On the <strong>Geometry</strong> tab you enter each element as a wire: start and end coordinates in meters and the radius in millimeters.</li><li>You define the feed points and the frequencies.</li><li>The program computes impedance, SWR, gain, F/B and radiation patterns, in 2D and 3D.</li><li>An automatic optimizer adjusts lengths and spacings to hit SWR, gain and F/B targets.</li></ol>
+<p>The attributes in the results table are:</p>
+<div class="table-wrap"><table><thead><tr><th>Column</th><th>Meaning</th></tr></thead><tbody><tr><td>F (MHz)</td><td>Calculated frequency</td></tr><tr><td>R (Ω) and jX (Ω)</td><td>Resistive and reactive parts of the impedance at the feed point. Ideally R is near 50 and jX near 0</td></tr><tr><td>SWR 50</td><td>SWR in a 50 Ω system</td></tr><tr><td>Gh dBd</td><td>Gain over a half-wave dipole</td></tr><tr><td>Ga dBi</td><td>Absolute gain, over an isotropic source</td></tr><tr><td>F/B dB</td><td>Front-to-back ratio</td></tr></tbody></table></div>
+<p>Note that MMANA computes in free space by default. Ground, cable, mast and nearby bodies change the result in real life. PY4ZBZ checks his designs with a wattmeter, and that is the best path for you too.</p>
+<h2 id="py4zbz-antennas">PY4ZBZ antennas</h2>
+<p>The ham <a href="https://www.qsl.net/py4zbz/" target="_blank" rel="noopener">PY4ZBZ</a> keeps one of the best collections of satellite antennas in Portuguese on qsl.net. Four pages are good starting points:</p>
+<ul><li><a href="https://qsl.net/py4zbz/antenas/yagips.htm" target="_blank" rel="noopener">Portable satellite Yagi</a>: two 2-element Yagis, one on VHF and one on UHF, 90° apart on a 540 mm PVC boom. Gain of 6.2 dBi on VHF and 4.5 dBi on UHF, with one coax and no diplexer. The .maa file for MMANA is on the page.</li><li><a href="https://qsl.net/py4zbz/antenas/slv4zbz.htm" target="_blank" rel="noopener">Dual-band portable antenna</a>: a coupled-resonator dipole derived from the open sleeve, with 10 dBi on UHF and 6.3 dBi on VHF, fed by one coax and no diplexer.</li><li><a href="https://www.qsl.net/p/py4zbz/antenas/owa.htm" target="_blank" rel="noopener">OWA Yagis</a>: the OWA family, including the ZBZ46 and ZBZ46BL satellite antennas, with tip-to-tip dimensions.</li><li><a href="https://www.qsl.net/p/py4zbz/satelite.htm" target="_blank" rel="noopener">Satellites</a>: his view on operating, FM and linear repeaters, plus reception logs.</li></ul>
+<p>If you plan to build, start with them. The dimensions are tested and the MMANA files save weeks.</p>
+<h2 id="pu4fos-s-antenna-crossed-owa-2-elements-on-vhf-and-4-on-uhf">PU4FOS's antenna: crossed OWA, 2 elements on VHF and 4 on UHF</h2>
+<p>The antenna I use is a crossed OWA: two elements for VHF and four for UHF on the same boom, with the two sets at 90° to each other. It follows the same layout idea as the PY4ZBZ antennas above. The boom is PVC pipe, as the photo shows.</p>
+<figure class="sm right"><img src="/assets/satelites-fm/fotos/owa-cruzada-pu4fos-montada.jpg" alt="PU4FOS's crossed OWA assembled, with the HT at the base and cables running to the radios" loading="lazy"><figcaption>The crossed OWA assembled for testing, with the radio at the base.<span class="credit">PU4FOS</span></figcaption></figure>
+<h3 id="the-mmana-gal-model">The MMANA-GAL model</h3>
+<figure class="diagram wide"><img src="/assets/satelites-fm/modelagem/mmana-owa-cruzada-pu4fos.png" alt="Antenna geometry in MMANA-GAL, wire table, UHF and VHF patterns and the results table" loading="lazy"><figcaption>The MMANA-GAL model: geometry, wires, patterns and results at 436.8 and 145.85 MHz.<span class="credit">PU4FOS</span></figcaption></figure>
+<p>From the wire table, the geometry is this (tip-to-tip lengths, computed from the coordinates):</p>
+<div class="table-wrap"><table><thead><tr><th>Band</th><th>Role</th><th>Boom position</th><th>Length</th></tr></thead><tbody><tr><td>VHF</td><td>Reflector</td><td>0 mm</td><td>1000 mm</td></tr><tr><td>VHF</td><td>Driven</td><td>410 mm</td><td>945 mm</td></tr><tr><td>UHF</td><td>Reflector</td><td>40 mm</td><td>340 mm</td></tr><tr><td>UHF</td><td>Driven</td><td>177 mm</td><td>329 mm</td></tr><tr><td>UHF</td><td>Director 1</td><td>290 mm</td><td>302 mm</td></tr><tr><td>UHF</td><td>Director 2</td><td>475 mm</td><td>298 mm</td></tr></tbody></table></div>
+<p>All wires have a 1.6 mm radius. Note that the reflector is always longer than the driven element and the directors are shorter, exactly as theory says. Note also that in the model the VHF wires run along the Y axis and the UHF wires along Z. So both bands are <strong>linear</strong>, turned 90° from each other, rather than a circularly polarized antenna.</p>
+<p>The simulated results in free space:</p>
+<div class="table-wrap"><table><thead><tr><th>Frequency</th><th>R (Ω)</th><th>jX (Ω)</th><th>SWR</th><th>Gain (dBd)</th><th>Gain (dBi)</th><th>F/B (dB)</th></tr></thead><tbody><tr><td>436.8 MHz (UHF)</td><td>48.18</td><td>-3.40</td><td>1.08</td><td>7.36</td><td>9.51</td><td>13.1</td></tr><tr><td>145.85 MHz (VHF)</td><td>49.17</td><td>-0.49</td><td>1.02</td><td>4.34</td><td>6.49</td><td>8.07</td></tr></tbody></table></div>
+<p>Quick reading: both bands match 50 Ω almost perfectly, UHF gives 9.5 dBi with four elements and VHF gives 6.5 dBi with two, and F/B is better on UHF. It is not a record-breaker, it is a good balance of size, gain and ease of pointing. With 6.5 dBi, the VHF beam tends to be wider, which forgives pointing errors; on UHF it narrows.</p>
+<p>The design frequencies, 145.85 and 436.8 MHz, are the SO-50's: 145.85 MHz is the uplink and 436.8 MHz the downlink.</p>
+<h3 id="full-duplex-the-two-radios-and-the-diplexer">Full duplex: the two radios and the diplexer</h3>
+<pre><code>My station uses two radios: one transmits while the other receives continuously.
+</code></pre>
+<ul><li><code>The UV-K5(8), from Quansheng, goes straight to the OWA's VHF port. It is the radio that transmits the VHF uplink.
+</code></li></ul>
+<ul><li><code>The KG-UV9D Plus, from Wouxun, is the radio that receives UHF while I transmit on VHF.
+</code></li></ul>
+<ul><li><code>At the UHF radio's input sits a 10 W micro-diplexer used only as a receive filter, connected the unusual way round: the diplexer's UHF port goes to the radio and its "radio" port goes to the antenna's UHF cable.
+</code></li></ul>
+<ul><li><code>The diplexer's VHF port carries a 50 Ω dummy load.
+</code></li></ul>
+<pre><code>
+Why this arrangement? It is filter reasoning, not a measurement. A diplexer has one branch for UHF and one for VHF, joined at a common port. With the common port on the antenna, the UHF branch passes 436 MHz and attenuates what is on VHF, such as the signal from my own 145 MHz transmitter on the same boom. The VHF port gets a 50 Ω load so that branch sees a known termination instead of an open port.
+This targets the problem of the receiver being overloaded while I transmit, and it lets me hear my own return from the satellite in real time.</code></pre>
+<h2 id="how-to-test-it-in-your-city">How to test it in your city</h2>
+<p>The infographic's "Golden tip" is the best advice on this page: run the test yourself.</p>
+<ol><li>Pick a high SO-50 or ISS pass, preferably above 50° elevation.</li><li>Listen to the downlink with the HT whip. Note the background noise and the signal strength when it appears, at the start, middle and end.</li><li>On the next pass, repeat with the directional, pointing at the satellite and then at other regions of the sky.</li><li>Repeat on three days and at two times, one with the house "quiet" and one with everything on.</li><li>Change the antenna orientation: rotate the directional around its axis and see the difference on both bands.</li></ol>
+<p>Three precautions: keep the antenna away from switching supplies, chargers and the router; go out to the balcony or roof if you can, since a closed window reflects and attenuates; and use short, good-quality coax, especially on UHF.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>The HT whip is the entry door and never stops being useful: it is light, needs no pointing and works well on high passes. But in a city full of interference, a <strong>well-pointed</strong> directional tends to give cleaner reception, for three reasons: more gain toward the satellite, rejection of other directions, and a beam that can be tilted up, away from the noisy horizon.</p>
+<p>That has a cost: following the satellite, handling polarization and protecting the receiver from strong out-of-band signals. The most efficient path is PY4ZBZ's: simulate in MMANA-GAL, build with cheap material, measure SWR and test on real passes.</p>
+<figure class="wide"><img src="/assets/satelites-fm/infografico/conclusao-e-dica.jpg" alt="The infographic's conclusion: a well-pointed directional gives cleaner reception, and the tip to compare noise with both antennas" loading="lazy"><figcaption>The infographic's conclusion and golden tip. In Portuguese.<span class="credit">PU4FOS</span></figcaption></figure>
+<p>Less noise, more signal. Good contacts, and 73.</p>
+<h2 id="sources-and-further-reading">Sources and further reading</h2>
+<ul><li><a href="https://www.amsat.org/live-fm-satellites/" target="_blank" rel="noopener">AMSAT FM satellite list</a> and <a href="https://www.amsat.org/?p=2144" target="_blank" rel="noopener">FM operating guide</a></li><li><a href="https://www.qsl.net/py4zbz/" target="_blank" rel="noopener">PY4ZBZ on qsl.net</a>: antennas, OWA and satellites</li><li><a href="https://hamsoft.ca/pages/mmana-gal/basic-help.php" target="_blank" rel="noopener">MMANA-GAL Basic help</a></li><li><a href="https://www.amsat.org/wordpress/xtra/Getting%20Started%203.pdf" target="_blank" rel="noopener">Eggbeaters and omnis for LEO, AMSAT</a></li><li><a href="http://aprs.org/LEO-tracking.html" target="_blank" rel="noopener">LEO tracking, WB4APR</a></li><li><a href="https://its.ntia.gov/publications/download/TR-02-390.pdf" target="_blank" rel="noopener">Man-made noise, NTIA</a> and <a href="https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.372-18-202609-I!!PDF-E.pdf" target="_blank" rel="noopener">ITU-R P.372</a></li></ul>
+<!--/pu4:article-->
+<div class="ad-slot" aria-hidden="true"><small>Advertisement</small>
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2979531486195420" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
+</div></section></main><footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<h4>PU4FOS</h4>
+<p>Amateur radio station PU4FOS — Belo Horizonte, Brazil.</p>
+<p><a href="https://www.qrz.com/db/PU4FOS" rel="noopener" target="_blank">QRZ · PU4FOS</a></p>
+</div>
+<div>
+<h4>Explore</h4>
+<a href="/technical/">Technical library</a>
+<a href="/glossary/">Glossary</a>
+<a href="/history/">History</a>
+<a href="/bibliography/">Bibliography</a>
+<a href="/calculators/">Calculators</a>
+</div>
+<div>
+<h4>Legal & info</h4>
+<a href="/about/">About</a>
+<a href="/contact/">Contact</a>
+<a href="/privacy/">Privacy Policy</a>
+<a href="/terms/">Terms of Use</a>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 PU4FOS. All rights reserved.</span>
+<button type="button" data-manage-consent>Manage privacy settings</button>
+</div>
+</div>
+</footer>
+<div id="consent" role="dialog" aria-live="polite" aria-label="Privacy preferences">
+<div class="cw">
+<p>We use cookies and similar technologies for analytics and advertising. Analytics and non-personalized ads run either way; accepting also enables personalized ads. See our <a href="/privacy/">Privacy Policy</a>.</p>
+<div class="btns">
+<button class="manage" id="consent-manage" type="button">Manage</button>
+<button class="reject" id="consent-reject" type="button">Reject</button>
+<button class="accept" id="consent-accept" type="button">Accept all</button>
+</div>
+</div>
+</div>
+<div class="consent-modal" id="consent-modal" role="dialog" aria-modal="true" aria-label="Privacy preferences">
+<div class="box">
+<h3>Privacy preferences</h3>
+<div class="opt"><div><strong>Strictly necessary</strong><small>Required for the site and basic measurement. Always on.</small></div>
+<label class="switch"><input type="checkbox" checked disabled><span class="sl"></span></label></div>
+<div class="opt"><div><strong>Personalized advertising</strong><small>Allow ads and content tailored to you.</small></div>
+<label class="switch"><input type="checkbox" id="cm-ads"><span class="sl"></span></label></div>
+<div class="btns" style="display:flex;gap:10px;justify-content:flex-end;margin-top:18px">
+<button class="reject" id="cm-cancel" type="button" style="padding:9px 16px;border-radius:10px;background:transparent;border:1px solid var(--line-soft);color:var(--muted);cursor:pointer">Cancel</button>
+<button class="accept" id="cm-save" type="button" style="padding:9px 16px;border-radius:10px;background:var(--gold);border:1px solid var(--gold);color:#111;font-weight:700;cursor:pointer">Save</button>
+</div>
+</div>
+</div>
+<script src="/assets/js/consent.js" defer></script>
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>
