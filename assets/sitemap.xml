@@ -278,27 +278,6 @@
 		<xhtml:link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/satellites/"/>
 	</url>
 	<url>
-		<loc>https://pu4fos.github.io/technical/radio-waves/</loc>
-		<xhtml:link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/radio-waves/"/>
-		<xhtml:link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/radio-waves/"/>
-		<xhtml:link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/technical/radio-waves/"/>
-		<xhtml:link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/radio-waves/"/>
-	</url>
-	<url>
-		<loc>https://pu4fos.github.io/pt/technical/radio-waves/</loc>
-		<xhtml:link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/radio-waves/"/>
-		<xhtml:link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/radio-waves/"/>
-		<xhtml:link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/technical/radio-waves/"/>
-		<xhtml:link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/radio-waves/"/>
-	</url>
-	<url>
-		<loc>https://pu4fos.github.io/es/technical/radio-waves/</loc>
-		<xhtml:link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/radio-waves/"/>
-		<xhtml:link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/radio-waves/"/>
-		<xhtml:link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/technical/radio-waves/"/>
-		<xhtml:link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/radio-waves/"/>
-	</url>
-	<url>
 		<loc>https://pu4fos.github.io/technical/propagation/</loc>
 		<xhtml:link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/propagation/"/>
 		<xhtml:link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/propagation/"/>
@@ -360,6 +339,27 @@
 		<xhtml:link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/swr-feedlines/"/>
 		<xhtml:link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/technical/swr-feedlines/"/>
 		<xhtml:link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/swr-feedlines/"/>
+	</url>
+	<url>
+		<loc>https://pu4fos.github.io/technical/radio-waves/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/radio-waves/"/>
+		<xhtml:link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/radio-waves/"/>
+		<xhtml:link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/technical/radio-waves/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/radio-waves/"/>
+	</url>
+	<url>
+		<loc>https://pu4fos.github.io/pt/technical/radio-waves/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/radio-waves/"/>
+		<xhtml:link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/radio-waves/"/>
+		<xhtml:link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/technical/radio-waves/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/radio-waves/"/>
+	</url>
+	<url>
+		<loc>https://pu4fos.github.io/es/technical/radio-waves/</loc>
+		<xhtml:link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/radio-waves/"/>
+		<xhtml:link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/radio-waves/"/>
+		<xhtml:link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/technical/radio-waves/"/>
+		<xhtml:link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/radio-waves/"/>
 	</url>
 	<url>
 		<loc>https://pu4fos.github.io/calculators/dipole/</loc>
