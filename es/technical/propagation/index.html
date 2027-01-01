@@ -3,30 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Propagación de Radio — Cómo Viajan las Señales por el Mundo</title>
-<meta name="description" content="Cómo viajan las señales de radioafición: onda terrestre, visión directa y salto ionosférico. Conoce la ionosfera, el ciclo solar y por qué las bandas abren y">
-<link rel="canonical" href="https://pu4fos.github.io/es/technical/propagation/">
-<link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/propagation/">
-<link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/propagation/">
-<link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/technical/propagation/">
-<link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/propagation/">
+<title>Propagación de Radio — Onda de Suelo, Salto, Ionosfera, MUF y Ciclo Solar | PU4FOS</title>
+<meta name="description" content="Cómo viajan las señales de radioaficionado: onda de suelo, línea de vista y salto ionosférico, capas D/E/F, MUF y distancia de salto, ciclo solar (SFI, índice K), esporádica E, conductos troposféricos y una guía banda por banda.">
+<meta name="keywords" content="propagación de radio, ionosfera, salto, MUF, ciclo solar, manchas solares, SFI, índice K, esporádica E, conducto troposférico, NVIS, línea gris, propagación HF, radioafición">
+<link rel="canonical" href="https://pu4fos.github.io/es/es/technical/propagation/">
+<link rel="alternate" hreflang="en" href="https://pu4fos.github.io/es/technical/propagation/">
+<link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/es/pt/technical/propagation/">
+<link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/es/technical/propagation/">
+<link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/es/technical/propagation/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="PU4FOS">
 <meta name="theme-color" content="#090909">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PU4FOS">
-<meta property="og:title" content="Propagación de Radio — Cómo Viajan las Señales por el Mundo">
-<meta property="og:description" content="Cómo viajan las señales de radioafición: onda terrestre, visión directa y salto ionosférico. Conoce la ionosfera, el ciclo solar y por qué las bandas abren y">
-<meta property="og:url" content="https://pu4fos.github.io/es/technical/propagation/">
-<meta property="og:image" content="https://pu4fos.github.io/assets/img/logo.png">
-<meta property="og:image:alt" content="PU4FOS">
+<meta property="og:title" content="Propagación de Radio — Onda de Suelo, Salto, Ionosfera, MUF y Ciclo Solar | PU4FOS">
+<meta property="og:description" content="Cómo viajan las señales de radioaficionado: onda de suelo, línea de vista y salto ionosférico, capas D/E/F, MUF y distancia de salto, ciclo solar (SFI, índice K), esporádica E, conductos troposféricos y una guía banda por banda.">
+<meta property="og:url" content="https://pu4fos.github.io/es/es/technical/propagation/">
+<meta property="og:image" content="https://pu4fos.github.io/es/assets/img/technical/propagation/propagation-ground-sky-wave.svg">
+<meta property="og:image:alt" content="Propagación">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Propagación de Radio — Cómo Viajan las Señales por el Mundo">
-<meta name="twitter:description" content="Cómo viajan las señales de radioafición: onda terrestre, visión directa y salto ionosférico. Conoce la ionosfera, el ciclo solar y por qué las bandas abren y">
-<meta name="twitter:image" content="https://pu4fos.github.io/assets/img/logo.png">
+<meta name="twitter:title" content="Propagación de Radio — Onda de Suelo, Salto, Ionosfera, MUF y Ciclo Solar | PU4FOS">
+<meta name="twitter:description" content="Cómo viajan las señales de radioaficionado: onda de suelo, línea de vista y salto ionosférico, capas D/E/F, MUF y distancia de salto, ciclo solar (SFI, índice K), esporádica E, conductos troposféricos y una guía banda por banda.">
+<meta name="twitter:image" content="https://pu4fos.github.io/es/assets/img/technical/propagation/propagation-ground-sky-wave.svg">
 <link rel="icon" type="image/png" href="/assets/img/logo.png">
 <link rel="apple-touch-icon" href="/assets/img/logo.png">
 <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -49,7 +50,8 @@
 <meta name="google-adsense-account" content="ca-pub-2979531486195420">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2979531486195420" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="/assets/css/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pu4fos.github.io/#website", "url": "https://pu4fos.github.io/", "name": "PU4FOS", "description": "Amateur radio station, tools and knowledge base by PU4FOS.", "inLanguage": "es"}, {"@type": "Person", "@id": "https://pu4fos.github.io/#person", "name": "Fernando (PU4FOS)", "jobTitle": "Amateur radio operator", "url": "https://pu4fos.github.io/", "address": {"@type": "PostalAddress", "addressLocality": "Belo Horizonte", "addressRegion": "MG", "addressCountry": "BR"}}, {"@type": "Article", "@id": "https://pu4fos.github.io/es/technical/propagation/#webpage", "url": "https://pu4fos.github.io/es/technical/propagation/", "name": "Propagación de Radio — Cómo Viajan las Señales por el Mundo", "description": "Cómo viajan las señales de radioafición: onda terrestre, visión directa y salto ionosférico. Conoce la ionosfera, el ciclo solar y por qué las bandas abren y", "isPartOf": {"@id": "https://pu4fos.github.io/#website"}, "inLanguage": "es"}, {"@type": "Article", "headline": "Propagación", "description": "Cómo viajan las señales de radioafición: onda terrestre, visión directa y salto ionosférico. Conoce la ionosfera, el ciclo solar y por qué las bandas abren y", "author": {"@id": "https://pu4fos.github.io/#person"}, "publisher": {"@id": "https://pu4fos.github.io/#person"}, "datePublished": "2026-03-01", "dateModified": "2026-03-01", "mainEntityOfPage": "https://pu4fos.github.io/es/technical/propagation/", "image": "https://pu4fos.github.io/assets/img/logo.png", "inLanguage": "es"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://pu4fos.github.io/es/"}, {"@type": "ListItem", "position": 2, "name": "Biblioteca técnica", "item": "https://pu4fos.github.io/es/technical/"}, {"@type": "ListItem", "position": 3, "name": "Propagación", "item": "https://pu4fos.github.io/es/technical/propagation/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pu4fos.github.io/#website","url":"https://pu4fos.github.io/","name":"PU4FOS","description":"Amateur radio station, tools and knowledge base by PU4FOS.","inLanguage":"es"},{"@type":"Person","@id":"https://pu4fos.github.io/#person","name":"Fernando (PU4FOS)","jobTitle":"Amateur radio operator","url":"https://pu4fos.github.io/","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},{"@type":"Article","@id":"https://pu4fos.github.io/es/es/technical/propagation/#article","url":"https://pu4fos.github.io/es/es/technical/propagation/","headline":"Propagación","name":"Propagación de Radio — Onda de Suelo, Salto, Ionosfera, MUF y Ciclo Solar | PU4FOS","description":"Cómo viajan las señales de radioaficionado: onda de suelo, línea de vista y salto ionosférico, capas D/E/F, MUF y distancia de salto, ciclo solar (SFI, índice K), esporádica E, conductos troposféricos y una guía banda por banda.","author":{"@id":"https://pu4fos.github.io/es/#person"},"publisher":{"@id":"https://pu4fos.github.io/es/#person"},"datePublished":"2026-03-01","dateModified":"2026-12-29","mainEntityOfPage":"https://pu4fos.github.io/es/es/technical/propagation/","image":"https://pu4fos.github.io/es/assets/img/technical/propagation/propagation-ground-sky-wave.svg","isPartOf":{"@id":"https://pu4fos.github.io/es/#website"},"inLanguage":"es","keywords":"propagación de radio, ionosfera, salto, MUF, ciclo solar, manchas solares, SFI, índice K, esporádica E, conducto troposférico, NVIS, línea gris, propagación HF, radioafición"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://pu4fos.github.io/es/es/"},{"@type":"ListItem","position":2,"name":"Biblioteca técnica","item":"https://pu4fos.github.io/es/es/technical/"},{"@type":"ListItem","position":3,"name":"Propagación","item":"https://pu4fos.github.io/es/es/technical/propagation/"}]}]}</script>
+
 </head>
 <body>
 <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -64,15 +66,101 @@
 </div>
 <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile"><a href="/es/">Inicio</a><a href="/es/tools/">Herramientas</a><a href="/es/technical/">Aprender</a><a href="/es/glossary/">Glosario</a><a href="/es/history/">Historia</a><a href="/es/bibliography/">Libros</a><a href="/es/about/">Acerca</a></nav>
 </header>
-<nav class="crumb container" aria-label="Breadcrumb">Estás en: <a href="/es/">Inicio</a> <span style="opacity:.5">/</span> <a href="/es/technical/">Biblioteca técnica</a> <span style="opacity:.5">/</span> <span>Propagación</span></nav><main id="main"><section class="section"><div class="container prose"><h1>Propagación</h1>
-<p>La propagación estudia cómo llega tu señal de aquí hasta allá. La misma potencia puede alcanzar el pueblo vecino o el otro lado del planeta según la frecuencia, la hora del día y el estado del Sol.</p>
-<figure><img src="/assets/img/svg/propagation.svg" alt="Diagrama de propagación por salto ionosférico" loading="lazy" width="800" height="400"></figure>
-<h2>Tres formas en que viaja una señal</h2>
-<p>La <strong>onda terrestre</strong> sigue la superficie de la Tierra y domina en bajas frecuencias y distancias cortas. La <strong>visión directa</strong> reina en VHF/UHF: la señal sigue trayectos casi rectos, así que el alcance depende de la altura de la antena y los obstáculos. La <strong>onda ionosférica (salto)</strong> es la magia del HF: la ionosfera curva las señales de vuelta a la Tierra, permitiendo contactos mundiales con potencia modesta.</p>
-<h2>La ionosfera</h2>
-<p>Muy por encima de nosotros, la radiación solar ioniza la alta atmósfera en capas (D, E, F). La <strong>capa F</strong> refracta las señales de HF de vuelta; una señal puede rebotar entre ionosfera y suelo en <em>saltos</em> sucesivos, cruzando océanos. Como la ionización depende de la luz solar, la propagación cambia entre día y noche y sigue el <strong>ciclo solar</strong> de unos 11 años: cerca del máximo solar, las bandas altas (10, 12, 15 m) cobran vida.</p>
-<h2>Por qué las bandas 'abren' y 'cierran'</h2>
-<p>En cada momento existe una frecuencia máxima que la ionosfera aún refleja — la <strong>MUF</strong> (Frecuencia Máxima Utilizable). Por encima, las señales atraviesan al espacio; por debajo de la <strong>LUF</strong> se absorben. El operador aprende a leer las bandas, perseguir la <strong>línea gris</strong> al amanecer y al anochecer y aprovechar las breves aperturas de <strong>E esporádica</strong> en VHF.</p>
+<nav class="crumb container" aria-label="Breadcrumb">Estás en: <a href="/es/">Inicio</a> <span style="opacity:.5">/</span> <a href="/es/technical/">Biblioteca técnica</a> <span style="opacity:.5">/</span> <span>Propagación</span></nav><main id="main"><section class="section"><div class="container prose"><!--pu4:article--><h1>Propagación</h1>
+<!--pu4:meta--><p class="article-meta">Última actualización: <time datetime="2026-12-29">2026-12-29</time></p><!--/pu4:meta-->
+<!--pu4:toc--><nav class="toc" aria-label="En este artículo"><strong>En este artículo</strong><ol><li><a href="#tres-formas-basicas-de-viajar">Tres formas básicas de viajar</a></li><li><a href="#linea-de-vista-y-horizonte-de-radio">Línea de vista y horizonte de radio</a></li><li><a href="#la-ionosfera">La ionosfera</a></li><li><a href="#frecuencia-critica-muf-luf-y-distancia-de-salto">Frecuencia crítica, MUF, LUF y distancia de salto</a></li><li><a href="#el-ciclo-del-sol">El ciclo del Sol</a></li><li><a href="#banda-por-banda-que-esperar">Banda por banda: qué esperar</a></li><li><a href="#mas-alla-de-la-capa-f-otras-formas-de-llegar-lejos">Más allá de la capa F: otras formas de llegar lejos</a></li><li><a href="#leer-las-bandas-en-la-practica">Leer las bandas en la práctica</a></li><li><a href="#errores-comunes">Errores comunes</a></li><li><a href="#puntos-clave">Puntos clave</a></li></ol></nav><!--/pu4:toc-->
+<p class="lead">¿Por qué puedes contactar con Japón en 15 m al mediodía y no a medianoche? ¿Por qué un handy de 2 m llega a la colina vecina pero no al país vecino — salvo ciertas tardes de verano? La propagación estudia <em>cómo llegan las ondas de radio del transmisor al receptor</em>, y es la parte del hobby que nunca se repite exactamente.</p>
+<h2 id="tres-formas-basicas-de-viajar">Tres formas básicas de viajar</h2>
+<p>Todo camino de A a B es una combinación de tres mecanismos:</p>
+<ul>
+<li><strong>Onda de suelo</strong> — la onda sigue la curvatura de la Tierra, guiada por el suelo conductor. Funciona mejor en bajas frecuencias (MF/HF bajo) y sobre agua salada, y es el mecanismo de la cobertura de las emisoras AM de día. Alcance: decenas a pocos cientos de kilómetros.</li>
+<li><strong>Onda espacial (línea de vista)</strong> — un rayo directo más uno reflejado en el suelo. Es el caso de VHF/UHF y superiores: la señal va casi en línea recta y el horizonte limita el alcance.</li>
+<li><strong>Onda ionosférica</strong> — la onda se envía hacia arriba y la <strong>ionosfera</strong> la devuelve a la Tierra. Así cruzan los océanos las señales de HF, y es la protagonista de esta página.</li>
+</ul>
+<figure class="diagram"><img src="/assets/img/technical/propagation/propagation-ground-sky-wave.svg" alt="Diagrama de un transmisor que envía una onda de suelo por la superficie terrestre y una onda ionosférica hacia la ionosfera, que la refracta de vuelta a un receptor lejano" width="461" height="346" loading="lazy"><figcaption>La onda de suelo sigue la Tierra; la onda ionosférica la devuelve la ionosfera y llega mucho más allá del alcance de la onda de suelo.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Ionospheric_reflection.svg" target="_blank" rel="noopener">Sebastian Janke · CC BY-SA 2.5 · Wikimedia Commons</a></span></figcaption></figure>
+<h2 id="linea-de-vista-y-horizonte-de-radio">Línea de vista y horizonte de radio</h2>
+<p>Por encima de unos 30 MHz la ionosfera suele dejar pasar la señal, así que el alcance lo fija la geometría. La atmósfera curva ligeramente las ondas hacia abajo, de modo que el horizonte de <em>radio</em> queda un 15 % más lejos que el visual. Con alturas de antena en metros, la distancia en kilómetros es aproximadamente:</p>
+<div class="formula">d (km) ≈ 4,12 · ( √h<sub>1</sub> + √h<sub>2</sub> )</div>
+<div class="callout"><p><strong>Ejemplo:</strong> un handy a 1,5 m que alcanza una antena de repetidor a 60 m: d ≈ 4,12 × (1,22 + 7,75) ≈ <strong>37 km</strong>. Sube tu antena a 10 m y el resultado pasa a ≈ 4,12 × (3,16 + 7,75) ≈ <strong>45 km</strong>. La altura es la "potencia" más barata que existe.</p></div>
+<p>Colinas, edificios y árboles reducen aún más el alcance. Usa la <a href="/es/calculators/radio-horizon/">calculadora de horizonte de radio</a> para probar tus números.</p>
+<h2 id="la-ionosfera">La ionosfera</h2>
+<p>Entre unos 60 y 1 000 km de altura, la radiación ultravioleta y de rayos X del Sol arranca electrones a los átomos de la atmósfera tenue. La nube de electrones libres e iones resultante, la <strong>ionosfera</strong>, no es uniforme: se organiza en capas, cada una con su personalidad.</p>
+<figure class="diagram"><img src="/assets/img/technical/propagation/propagation-ionosphere-layers.svg" alt="Perfil vertical de la ionosfera con las capas D, E, F1 y F2 de día y la capa F unificada de noche" width="400" height="250" loading="lazy"><figcaption>Las capas de la ionosfera por altura, de día y de noche: D y F1 desaparecen tras la puesta de sol y F1/F2 se funden en una sola capa F.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Ionosphere_Layers_en.svg" target="_blank" rel="noopener">NPS · CC BY-SA 3.0 · Wikimedia Commons</a></span></figcaption></figure>
+<div class="table-wrap"><table>
+<thead><tr><th>Capa</th><th>Altura</th><th>Cuándo</th><th>Qué hace con tu señal</th></tr></thead>
+<tbody>
+<tr><td><strong>D</strong></td><td>60 – 90 km</td><td>Solo de día</td><td><em>Absorbe</em> el HF bajo (160, 80, 40 m) — por eso esas bandas son malas para larga distancia de día. Desaparece minutos después de la puesta de sol.</td></tr>
+<tr><td><strong>E</strong></td><td>90 – 150 km</td><td>Sobre todo de día</td><td>Refleja frecuencias de hasta unos MHz en condiciones normales; limita el salto simple a unos 2 000 km. También alberga la esporádica E.</td></tr>
+<tr><td><strong>F1</strong></td><td>150 – 220 km</td><td>De día</td><td>Reflector parcial en verano; casi siempre deja pasar la señal hasta la F2.</td></tr>
+<tr><td><strong>F2</strong></td><td>220 – 400+ km</td><td>Día y noche</td><td>El caballo de batalla del DX. Refleja las frecuencias más altas; salto simple de hasta unos 4 000 km. Se funde con la F1 de noche.</td></tr>
+</tbody></table></div>
+<p>La onda no "rebota como una pelota": se <em>refracta</em> gradualmente al entrar en regiones de densidad electrónica creciente — y cuanto mayor es la frecuencia, más densa debe ser la capa para devolverla. De ahí sale el concepto que todo DXista usa a diario.</p>
+<h2 id="frecuencia-critica-muf-luf-y-distancia-de-salto">Frecuencia crítica, MUF, LUF y distancia de salto</h2>
+<ul>
+<li><strong>Frecuencia crítica (f<sub>c</sub>)</strong> — la mayor frecuencia que se refleja al enviarla en vertical. Por encima, las señales verticales escapan al espacio.</li>
+<li><strong>Máxima Frecuencia Utilizable (MUF)</strong> — la mayor frecuencia que vuelve a la Tierra en un <em>trayecto dado</em>. Las señales con ángulo bajo se refractan a frecuencias mucho mayores que la vertical: MUF ≈ f<sub>c</sub> / sen(θ), con θ el ángulo del rayo sobre el horizonte. En trayectos largos la MUF puede ser 3–4 veces f<sub>c</sub>.</li>
+<li><strong>Mínima Frecuencia Utilizable (LUF)</strong> — por debajo, la absorción de la capa D y el ruido se tragan la señal.</li>
+<li><strong>Frecuencia de Tráfico Óptimo (FOT)</strong> — la elección más fiable, cerca del 85 % de la MUF.</li>
+</ul>
+<figure class="diagram"><img src="/assets/img/technical/propagation/propagation-muf.svg" alt="Diagrama con rayos que salen de una antena en distintos ángulos hacia la ionosfera: los empinados la atraviesan, los más rasantes vuelven a la Tierra y el de menor ángulo llega más lejos" width="1194" height="638" loading="lazy"><figcaption>Cuanto menor es el ángulo de salida, mayor es la frecuencia que la ionosfera aún devuelve y más lejos llega la señal.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:IonosphereMUF.svg" target="_blank" rel="noopener">Sebastian Janke · CC BY-SA 2.5 · Wikimedia Commons</a></span></figcaption></figure>
+<p>Esto explica también la <strong>zona de silencio</strong> (zona de salto): al transmitir cerca de la MUF, la onda de suelo ya murió y el primer retorno ionosférico cae a cientos de kilómetros. Entre ambos hay un anillo donde nadie te oye, que se reduce al bajar la frecuencia. Los trayectos largos usan <strong>saltos múltiples</strong>: la señal vuelve al suelo, se refleja y sube otra vez; cada salto cuesta unos 3–6 dB.</p>
+<div class="callout tip"><p><strong>El ángulo bajo importa.</strong> Un ángulo de salida bajo (unos 5–15°) es lo que alcanza estaciones lejanas en uno o dos saltos. Por eso la altura de la antena y su diagrama de radiación en el plano vertical marcan tanta diferencia en HF — ver <a href="/es/technical/antennas/">Antenas</a>.</p></div>
+<figure class="diagram"><img src="/assets/img/technical/propagation/propagation-ionosphere-day-night.png" alt="Corte de la ionosfera que compara sus capas de día y de noche" width="1137" height="653" loading="lazy"><figcaption>La ionosfera cambia del día a la noche. Tras la puesta de sol la capa D desaparece y la región F pasa a ser el principal reflector.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Ionospheric_layers_from_night_to_day.png" target="_blank" rel="noopener">Carlos Molina · CC BY-SA 4.0 · Wikimedia Commons</a></span></figcaption></figure>
+<h2 id="el-ciclo-del-sol">El ciclo del Sol</h2>
+<p>El Sol construye la ionosfera, así que la propagación sigue la actividad solar. El número de <strong>manchas solares</strong> sube y baja en un ciclo de unos <strong>11 años</strong>.</p>
+<p>Tres números dicen el estado actual, todos publicados por NOAA/SWPC y por sitios como hamqsl.com:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Índice</th><th>Qué es</th><th>Cómo leerlo</th></tr></thead>
+<tbody>
+<tr><td><strong>SFI</strong> (flujo solar de 10,7 cm)</td><td>Ruido de radio del Sol a 2 800 MHz — buen indicador de ionización</td><td>≈ 70 = muy malo; 100–120 = 15–20 m abiertas con fiabilidad; &gt; 150 = 10–12 m abiertas en todo el mundo</td></tr>
+<tr><td><strong>Índice A</strong> (diario)</td><td>Perturbación media del campo magnético terrestre</td><td>&lt; 10 tranquilo; &gt; 30 perturbado</td></tr>
+<tr><td><strong>Índice K</strong> (cada 3 h, 0–9)</td><td>Cuán perturbado está el campo ahora</td><td>0–2 tranquilo; 3–4 inestable; ≥ 5 tormenta geomagnética (los trayectos HF cerca de los polos se desploman)</td></tr>
+</tbody></table></div>
+<p>Una llamarada solar trae una <strong>perturbación ionosférica súbita</strong>: minutos después de llegar los rayos X, la capa D lo absorbe todo en el lado iluminado — un apagón de HF diurno de minutos a horas. Una nube posterior de partículas cargadas (CME) puede causar una tormenta geomagnética y, en latitudes altas, la aurora — que a su vez refleja señales de VHF.</p>
+<h2 id="banda-por-banda-que-esperar">Banda por banda: qué esperar</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Banda</th><th>De día</th><th>De noche</th><th>Depende de…</th></tr></thead>
+<tbody>
+<tr><td>160 / 80 m</td><td>Solo local (absorción de la capa D)</td><td>Regional hasta DX mundial</td><td>Ruido atmosférico; mejores en invierno, cerca del mínimo solar</td></tr>
+<tr><td>40 m</td><td>Regional, 500–1 500 km</td><td>Mundial</td><td>Funciona en todas las fases del ciclo</td></tr>
+<tr><td>30 / 20 m</td><td>Mundial</td><td>Cierra para larga distancia, parcial</td><td>20 m abre en casi todas las fases solares</td></tr>
+<tr><td>17 / 15 m</td><td>Mundial con SFI alto</td><td>Casi siempre cerrada</td><td>Muy dependiente del ciclo</td></tr>
+<tr><td>12 / 10 m</td><td>DX en el máximo solar; esporádica E local en otras fases</td><td>Cerrada</td><td>SFI &gt; 120–150 para DX fiable</td></tr>
+<tr><td>6 m</td><td>Esporádica E (final de primavera, verano), F2 en años de pico</td><td>Ocasional</td><td>Época del año, suerte</td></tr>
+<tr><td>2 m y superiores</td><td>Línea de vista; aperturas por tropo y esporádica E</td><td>El conducto troposférico mejora</td><td>Clima, estación</td></tr>
+</tbody></table></div>
+<h2 id="mas-alla-de-la-capa-f-otras-formas-de-llegar-lejos">Más allá de la capa F: otras formas de llegar lejos</h2>
+<ul>
+<li><strong>Esporádica E (Es)</strong> — parches finos y densos de ionización en la capa E, más comunes en los meses de verano cerca de los trópicos. Pueden reflejar 28 MHz, 50 MHz y a veces 144 MHz a 1 000–2 300 km, normalmente abriendo y cerrando en minutos.</li>
+<li><strong>Conducto troposférico</strong> — una inversión térmica (aire caliente sobre aire frío, típica tras días calurosos sobre el agua o con alta presión estable) atrapa señales de VHF/UHF en un conducto y las lleva cientos de kilómetros, a veces más de 1 000 km a lo largo de la costa.</li>
+<li><strong>NVIS (Near Vertical Incidence Skywave)</strong> — un dipolo de 80/40 m instalado bajo (0,1–0,25 λ), de ángulo alto, cubre la "zona de silencio" hasta unos 500 km. Es el caballo de batalla de la comunicación de emergencia.</li>
+<li><strong>Propagación por la línea gris</strong> — a lo largo del terminador (amanecer/atardecer) la capa D es débil y la F aún es fuerte, con señales sorprendentemente buenas en 160–40 m entre estaciones ambas en el crepúsculo.</li>
+<li><strong>Camino largo</strong> — la señal da la vuelta al planeta por el otro lado (por ejemplo, Brasil–Japón hacia el este en lugar del oeste) cuando el camino corto está perturbado.</li>
+<li><strong>Meteor scatter, aurora, EME</strong> — modos especializados: señales reflejadas en el rastro ionizado de un meteoro (VHF), en la aurora (hasta 144 MHz en el norte) y en la Luna (EME, con antenas grandes).</li>
+</ul>
+<h2 id="leer-las-bandas-en-la-practica">Leer las bandas en la práctica</h2>
+<ol>
+<li><strong>Escucha primero.</strong> Las balizas ayudan: la red IARU/NCDXF transmite en 14,100, 18,110, 21,150, 24,930 y 28,200 MHz, cada baliza en un turno de un ciclo de 3 minutos — oírlas dice qué caminos están abiertos ahora.</li>
+<li><strong>Mira los datos.</strong> <em>PSK Reporter</em> (mapa de quién oye a quién en FT8/PSK/CW), los mapas de <em>WSPR</em> y los clústeres de DX muestran aperturas en vivo de estaciones a tu alrededor.</li>
+<li><strong>Predice.</strong> Programas como VOACAP/Proppy y el panel de Hamqsl estiman aperturas para un trayecto y hora; úsalos como guía, no como verdad absoluta.</li>
+<li><strong>Revisa el clima espacial.</strong> Un índice K ≥ 5 o una llamarada clase X reciente explica una banda "muerta".</li>
+<li><strong>Ve donde está la señal.</strong> Pasos por la línea gris, caminos norte-sur que evitan la zona auroral y las ventanas de amanecer/atardecer suelen ser los mejores momentos del día.</li>
+</ol>
+<h2 id="errores-comunes">Errores comunes</h2>
+<ul>
+<li><em>"Más potencia arregla una banda cerrada."</em> Si la MUF está por debajo de tu frecuencia, ninguna potencia devuelve la señal. Cambia de banda.</li>
+<li><em>"Mínimo solar = sin DX."</em> 20, 30, 40 y 80 m siguen siendo productivas, y los modos digitales de baja potencia (FT8, WSPR) hacen que los años de mínimo sean sorprendentemente gratificantes.</li>
+<li><em>"La ionosfera es un espejo."</em> Es un medio refractor gradual — frecuencia, ángulo y hora lo determinan todo.</li>
+</ul>
+<h2 id="puntos-clave">Puntos clave</h2>
+<ul>
+<li>Tres mecanismos: onda de suelo, línea de vista, onda ionosférica — el DX en HF es onda ionosférica vía capa F.</li>
+<li>De día: la capa D absorbe las bandas bajas y las altas abren. De noche: las bajas abren y las altas cierran.</li>
+<li>La MUF depende del trayecto; ángulos de salida menores llegan más lejos.</li>
+<li>Sigue el SFI, el índice K y los reportes en vivo en lugar de adivinar.</li>
+<li>A continuación: la estructura de la propia onda en <a href="/es/technical/radio-waves/">Ondas de radio</a> y la antena que fija tu ángulo de salida en <a href="/es/technical/antennas/">Antenas</a>.</li>
+</ul>
+<!--/pu4:article-->
 <div class="ad-slot" aria-hidden="true"><small>Publicidad</small>
 <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2979531486195420" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
 <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>

@@ -3,30 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Operar Satélites — Uplink, Downlink y Doppler</title>
-<meta name="description" content="Cómo operar satélites de radioafición: uplink y downlink, transpondedores, seguimiento de pasos y corrección del efecto Doppler. Una introducción práctica.">
-<link rel="canonical" href="https://pu4fos.github.io/es/technical/satellites/">
-<link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/satellites/">
-<link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/satellites/">
-<link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/technical/satellites/">
-<link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/technical/satellites/">
+<title>Satélites de Radioaficionado — Cómo Trabajar Satélites FM y Lineales | PU4FOS</title>
+<meta name="description" content="Cómo trabajar satélites de radioaficionado: órbitas y pasos, efecto Doppler en 2 m/70 cm, transpondedores FM y lineales, equipo (antena Arrow, handy), programas de predicción, reglas de subida/bajada y una guía para el primer contacto.">
+<meta name="keywords" content="satélites de radioaficionado, AMSAT, ISS, SO-50, AO-91, transpondedor lineal, efecto Doppler, paso de satélite, antena Arrow, Gpredict, QO-100, satélite FM, radioafición">
+<link rel="canonical" href="https://pu4fos.github.io/es/es/technical/satellites/">
+<link rel="alternate" hreflang="en" href="https://pu4fos.github.io/es/technical/satellites/">
+<link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/es/pt/technical/satellites/">
+<link rel="alternate" hreflang="es" href="https://pu4fos.github.io/es/es/technical/satellites/">
+<link rel="alternate" hreflang="x-default" href="https://pu4fos.github.io/es/technical/satellites/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="PU4FOS">
 <meta name="theme-color" content="#090909">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PU4FOS">
-<meta property="og:title" content="Operar Satélites — Uplink, Downlink y Doppler">
-<meta property="og:description" content="Cómo operar satélites de radioafición: uplink y downlink, transpondedores, seguimiento de pasos y corrección del efecto Doppler. Una introducción práctica.">
-<meta property="og:url" content="https://pu4fos.github.io/es/technical/satellites/">
-<meta property="og:image" content="https://pu4fos.github.io/assets/img/logo.png">
-<meta property="og:image:alt" content="PU4FOS">
+<meta property="og:title" content="Satélites de Radioaficionado — Cómo Trabajar Satélites FM y Lineales | PU4FOS">
+<meta property="og:description" content="Cómo trabajar satélites de radioaficionado: órbitas y pasos, efecto Doppler en 2 m/70 cm, transpondedores FM y lineales, equipo (antena Arrow, handy), programas de predicción, reglas de subida/bajada y una guía para el primer contacto.">
+<meta property="og:url" content="https://pu4fos.github.io/es/es/technical/satellites/">
+<meta property="og:image" content="https://pu4fos.github.io/es/assets/img/technical/satellites/satellites-doppler-effect.svg">
+<meta property="og:image:alt" content="Satélites">
 <meta property="og:locale" content="es_ES">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Operar Satélites — Uplink, Downlink y Doppler">
-<meta name="twitter:description" content="Cómo operar satélites de radioafición: uplink y downlink, transpondedores, seguimiento de pasos y corrección del efecto Doppler. Una introducción práctica.">
-<meta name="twitter:image" content="https://pu4fos.github.io/assets/img/logo.png">
+<meta name="twitter:title" content="Satélites de Radioaficionado — Cómo Trabajar Satélites FM y Lineales | PU4FOS">
+<meta name="twitter:description" content="Cómo trabajar satélites de radioaficionado: órbitas y pasos, efecto Doppler en 2 m/70 cm, transpondedores FM y lineales, equipo (antena Arrow, handy), programas de predicción, reglas de subida/bajada y una guía para el primer contacto.">
+<meta name="twitter:image" content="https://pu4fos.github.io/es/assets/img/technical/satellites/satellites-doppler-effect.svg">
 <link rel="icon" type="image/png" href="/assets/img/logo.png">
 <link rel="apple-touch-icon" href="/assets/img/logo.png">
 <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -49,7 +50,8 @@
 <meta name="google-adsense-account" content="ca-pub-2979531486195420">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2979531486195420" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="/assets/css/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pu4fos.github.io/#website", "url": "https://pu4fos.github.io/", "name": "PU4FOS", "description": "Amateur radio station, tools and knowledge base by PU4FOS.", "inLanguage": "es"}, {"@type": "Person", "@id": "https://pu4fos.github.io/#person", "name": "Fernando (PU4FOS)", "jobTitle": "Amateur radio operator", "url": "https://pu4fos.github.io/", "address": {"@type": "PostalAddress", "addressLocality": "Belo Horizonte", "addressRegion": "MG", "addressCountry": "BR"}}, {"@type": "Article", "@id": "https://pu4fos.github.io/es/technical/satellites/#webpage", "url": "https://pu4fos.github.io/es/technical/satellites/", "name": "Operar Satélites — Uplink, Downlink y Doppler", "description": "Cómo operar satélites de radioafición: uplink y downlink, transpondedores, seguimiento de pasos y corrección del efecto Doppler. Una introducción práctica.", "isPartOf": {"@id": "https://pu4fos.github.io/#website"}, "inLanguage": "es"}, {"@type": "Article", "headline": "Satélites", "description": "Cómo operar satélites de radioafición: uplink y downlink, transpondedores, seguimiento de pasos y corrección del efecto Doppler. Una introducción práctica.", "author": {"@id": "https://pu4fos.github.io/#person"}, "publisher": {"@id": "https://pu4fos.github.io/#person"}, "datePublished": "2026-03-01", "dateModified": "2026-03-01", "mainEntityOfPage": "https://pu4fos.github.io/es/technical/satellites/", "image": "https://pu4fos.github.io/assets/img/logo.png", "inLanguage": "es"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://pu4fos.github.io/es/"}, {"@type": "ListItem", "position": 2, "name": "Biblioteca técnica", "item": "https://pu4fos.github.io/es/technical/"}, {"@type": "ListItem", "position": 3, "name": "Satélites", "item": "https://pu4fos.github.io/es/technical/satellites/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pu4fos.github.io/#website","url":"https://pu4fos.github.io/","name":"PU4FOS","description":"Amateur radio station, tools and knowledge base by PU4FOS.","inLanguage":"es"},{"@type":"Person","@id":"https://pu4fos.github.io/#person","name":"Fernando (PU4FOS)","jobTitle":"Amateur radio operator","url":"https://pu4fos.github.io/","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},{"@type":"Article","@id":"https://pu4fos.github.io/es/es/technical/satellites/#article","url":"https://pu4fos.github.io/es/es/technical/satellites/","headline":"Satélites","name":"Satélites de Radioaficionado — Cómo Trabajar Satélites FM y Lineales | PU4FOS","description":"Cómo trabajar satélites de radioaficionado: órbitas y pasos, efecto Doppler en 2 m/70 cm, transpondedores FM y lineales, equipo (antena Arrow, handy), programas de predicción, reglas de subida/bajada y una guía para el primer contacto.","author":{"@id":"https://pu4fos.github.io/es/#person"},"publisher":{"@id":"https://pu4fos.github.io/es/#person"},"datePublished":"2026-03-01","dateModified":"2026-12-29","mainEntityOfPage":"https://pu4fos.github.io/es/es/technical/satellites/","image":"https://pu4fos.github.io/es/assets/img/technical/satellites/satellites-doppler-effect.svg","isPartOf":{"@id":"https://pu4fos.github.io/es/#website"},"inLanguage":"es","keywords":"satélites de radioaficionado, AMSAT, ISS, SO-50, AO-91, transpondedor lineal, efecto Doppler, paso de satélite, antena Arrow, Gpredict, QO-100, satélite FM, radioafición"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://pu4fos.github.io/es/es/"},{"@type":"ListItem","position":2,"name":"Biblioteca técnica","item":"https://pu4fos.github.io/es/es/technical/"},{"@type":"ListItem","position":3,"name":"Satélites","item":"https://pu4fos.github.io/es/es/technical/satellites/"}]}]}</script>
+
 </head>
 <body>
 <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -64,15 +66,72 @@
 </div>
 <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile"><a href="/es/">Inicio</a><a href="/es/tools/">Herramientas</a><a href="/es/technical/">Aprender</a><a href="/es/glossary/">Glosario</a><a href="/es/history/">Historia</a><a href="/es/bibliography/">Libros</a><a href="/es/about/">Acerca</a></nav>
 </header>
-<nav class="crumb container" aria-label="Breadcrumb">Estás en: <a href="/es/">Inicio</a> <span style="opacity:.5">/</span> <a href="/es/technical/">Biblioteca técnica</a> <span style="opacity:.5">/</span> <span>Satélites</span></nav><main id="main"><section class="section"><div class="container prose"><h1>Satélites</h1>
-<p>No necesitas una gran estación para hablar por el espacio. Con un portátil, una pequeña antena directiva y software de seguimiento gratuito, los radioaficionados hacen contactos por <strong>satélites</strong> a unos cientos de kilómetros de altura.</p>
-<figure><img src="/assets/img/svg/satellite.svg" alt="Geometría de paso de satélite y efecto Doppler" loading="lazy" width="800" height="400"></figure>
-<h2>Uplink, downlink y transpondedores</h2>
-<p>Un satélite escucha en una banda (el <strong>uplink</strong>) y retransmite en otra (el <strong>downlink</strong>) — a menudo 2 m de subida, 70 cm de bajada, o al revés. Su <strong>transpondedor</strong> retransmite una porción del espectro para que muchas estaciones compartan el paso. Como uplink y downlink están en bandas distintas, transmites y recibes a la vez (full dúplex) y debes oír tu propio downlink.</p>
-<h2>Seguir un paso</h2>
-<p>Un satélite de órbita baja solo es visible unos 5–15 minutos. Un software (o app de móvil) predice cada paso — cuándo asoma (<strong>AOS</strong>), dónde estará más alto y cuándo se pone (<strong>LOS</strong>). Apuntas una pequeña Yagi y la sigues por el cielo.</p>
-<h2>Corregir el Doppler</h2>
-<p>Como el satélite corre hacia ti y luego se aleja, su frecuencia parece desplazarse — el <strong>efecto Doppler</strong>. En el downlink la señal empieza más alta y baja a lo largo del paso; reajustas de continuo para mantenerte enganchado. Gestionar el Doppler a mano, en plena conversación, es una de las pequeñas satisfacciones de la operación por satélite.</p>
+<nav class="crumb container" aria-label="Breadcrumb">Estás en: <a href="/es/">Inicio</a> <span style="opacity:.5">/</span> <a href="/es/technical/">Biblioteca técnica</a> <span style="opacity:.5">/</span> <span>Satélites</span></nav><main id="main"><section class="section"><div class="container prose"><!--pu4:article--><h1>Satélites</h1>
+<!--pu4:meta--><p class="article-meta">Última actualización: <time datetime="2026-12-29">2026-12-29</time></p><!--/pu4:meta-->
+<!--pu4:toc--><nav class="toc" aria-label="En este artículo"><strong>En este artículo</strong><ol><li><a href="#que-hace-un-satelite-de-radioaficionado">Qué hace un satélite de radioaficionado</a></li><li><a href="#orbitas-y-pasos">Órbitas y pasos</a></li><li><a href="#efecto-doppler">Efecto Doppler</a></li><li><a href="#equipo-para-el-primer-contacto">Equipo para el primer contacto</a></li><li><a href="#un-primer-contacto-lista-de-pasos">Un primer contacto: lista de pasos</a></li><li><a href="#mas-alla-del-primer-contacto">Más allá del primer contacto</a></li><li><a href="#puntos-clave">Puntos clave</a></li></ol></nav><!--/pu4:toc-->
+<p class="lead">Los radioaficionados construyen y lanzan sus propios satélites desde 1961 (OSCAR 1). Hoy hay decenas en órbita y, con solo un handy y una pequeña antena direccional, puedes hablar <em>a través del espacio</em> con radioaficionados a mil kilómetros de distancia.</p>
+<h2 id="que-hace-un-satelite-de-radioaficionado">Qué hace un satélite de radioaficionado</h2>
+<p>La mayoría de los satélites de radioaficionado son <strong>repetidores en el cielo</strong>. Tu estación envía una señal en la frecuencia de <em>subida</em> (uplink); el satélite la recibe y la retransmite en otra frecuencia, la de <em>bajada</em> (downlink), para que todas las estaciones dentro de su "huella" la oigan. Como el satélite está a unos 400–800 km (LEO) de la Tierra, la huella cubre un radio de 2 000–3 000 km. Hay tres tipos principales:</p>
+<ul>
+<li><strong>Repetidores de voz FM</strong> (SO-50, AO-91 y similares): una conversación a la vez, subida en 2 m o 70 cm con un tono CTCSS, bajada en la otra banda. Los principiantes empiezan aquí.</li>
+<li><strong>Transpondedores lineales</strong> (SSB/CW; p. ej. FO-29, RS-44, AO-7): se traslada una porción entera de espectro (~30 kHz), y muchos QSO ocurren a la vez — tantos como quepan.</li>
+<li><strong>Digipeaters, balizas y telemetría</strong>: satélites de packet/APRS y CubeSats con telemetría que se puede recibir y enviar a una red de voluntarios. La Estación Espacial Internacional (ISS) tiene un repetidor FM y un digipeater APRS que funcionan de forma intermitente, además de contactos ocasionales con escuelas.</li>
+</ul>
+<p>Algunos satélites (como el <strong>QO-100</strong>/Es'hail-2) están en órbita <em>geoestacionaria</em>, a 36 000 km: siempre en el mismo punto del cielo, con subida en 2,4 GHz y bajada en 10,5 GHz — necesitan antenas mayores, pero ningún seguimiento.</p>
+<h2 id="orbitas-y-pasos">Órbitas y pasos</h2>
+<p>Los satélites de órbita baja (LEO) dan la vuelta a la Tierra en unos <strong>90–100 minutos</strong>, así que pasan deprisa: desde que sale por tu horizonte hasta que se pone, un paso dura <strong>5–15 minutos</strong>. Un satélite dado pasa sobre ti solo unas pocas veces al día, normalmente en grupos de 2–3 pasos separados unos 100 minutos.</p>
+<p>La calidad de un paso depende de su <strong>elevación máxima</strong>: un paso casi cenital (60–90°) es largo y fuerte; uno que apenas roza el horizonte (5–10°) es corto y débil. La predicción de pasos usa los elementos orbitales del satélite (<em>elementos keplerianos o TLE</em>), disponibles gratis en AMSAT o Celestrak y cargados en un programa de seguimiento.</p>
+<h3 id="programas-de-seguimiento">Programas de seguimiento</h3>
+<ul>
+<li><strong>Gpredict</strong> (Windows, macOS, Linux) — gratuito, con mapas y listas de pasos.</li>
+<li><strong>En línea:</strong> N2YO, los predictores de pasos de AMSAT y la página de estado de AMSAT que muestra qué satélites están activos.</li>
+<li><strong>Aplicaciones móviles</strong> — como SatPC32, Look4Sat o Heavens-Above para encontrar pasos en tu ubicación.</li>
+</ul>
+<p>Introduce correctamente tu locator o coordenadas y actualiza los TLE al menos una vez por semana.</p>
+<h2 id="efecto-doppler">Efecto Doppler</h2>
+<p>Un satélite se mueve a unos <strong>7,5 km/s</strong>. Cuando se acerca, la frecuencia recibida es mayor que la transmitida; cuando se aleja, menor. Es el efecto Doppler — el mismo que cambia el tono de una sirena.</p>
+<figure class="diagram"><img src="/assets/img/technical/satellites/satellites-doppler-effect.svg" alt="Diagrama de una fuente en movimiento que emite frentes de onda circulares comprimidos delante de la fuente y estirados detrás" width="1000" height="1000" loading="lazy"><figcaption>El efecto Doppler: los frentes de onda se comprimen delante de una fuente en movimiento (frecuencia mayor) y se estiran detrás (frecuencia menor).<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Doppler_effect.svg" target="_blank" rel="noopener">Pbroks13 · Public domain · Wikimedia Commons</a></span></figcaption></figure>
+<div class="formula">Δf ≈ f · (v<sub>radial</sub> / c)</div>
+<div class="callout"><p><strong>Ejemplo, bajada en 435 MHz (70 cm):</strong> en el horizonte, la velocidad radial es de unos 7 km/s. Δf = 435 × 10<sup>6</sup> × 7 / 300 000 ≈ <strong>±10 kHz</strong>. En 145 MHz el desplazamiento es un tercio: ±3,3 kHz. Durante el paso la frecuencia varía suavemente de "alta" a "baja", pasando por cero en el momento de máximo acercamiento (TCA).</p></div>
+<p>Para una señal FM de 25 kHz de ancho, un desplazamiento de ±10 kHz en 70 cm importa mucho, así que hay que resintonizar en pasos de 5 kHz. Práctica recomendada: <strong>fija la subida</strong> (o ajústala en pasos) y sintoniza la bajada; muchas radios modernas (IC-705, FT-991A, IC-9700, etc.) y programas como Gpredict pueden hacerlo automáticamente (control CAT).</p>
+<p>En un transpondedor lineal la práctica habitual es <em>corregir la subida</em> para que tu propia señal vuelva en la frecuencia deseada, y escuchar en una bajada fija.</p>
+<h2 id="equipo-para-el-primer-contacto">Equipo para el primer contacto</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Elemento</th><th>Recomendación</th></tr></thead>
+<tbody>
+<tr><td>Radio</td><td>Un handy FM doble banda (VHF/UHF) de 5 W. Lo ideal es uno que reciba en una banda mientras transmite en la otra (full dúplex); si no, usa dos radios, una para TX y otra para RX.</td></tr>
+<tr><td>Antena</td><td>Una Yagi portátil doble banda (p. ej. la <strong>Arrow</strong> 146/437 o la Elk) con 6–7 dBi de ganancia. Apúntala al satélite y gírala ligeramente para combatir el desvanecimiento. Una antena "de goma" a veces oye satélites fuertes, como la ISS, en un paso alto, pero rara vez sirve para transmitir.</td></tr>
+<tr><td>Auriculares</td><td>Esenciales para evitar la realimentación de audio: oyes tu propia señal con ≈ 0,5 s de retardo, procedente del satélite.</td></tr>
+<tr><td>Programa</td><td>Gpredict o una aplicación de pasos, más una lista de frecuencias de subida/bajada y el tono (CTCSS).</td></tr>
+<tr><td>Lugar</td><td>Vista abierta del cielo, sobre todo baja hacia el horizonte; evita tejados metálicos y edificios cercanos.</td></tr>
+</tbody></table></div>
+<p>Potencia de transmisión: <strong>5 W es más que suficiente</strong>. Si el satélite ya está saturado de señales fuertes, más potencia no ayuda — el repetidor es sensible y transmitir demasiado fuerte solo bloquea a los demás ("el satélite no es una banda de DX").</p>
+<h2 id="un-primer-contacto-lista-de-pasos">Un primer contacto: lista de pasos</h2>
+<ol>
+<li>Elige un satélite <strong>activo</strong> (mira la página de estado de AMSAT) y un paso con buena elevación (≥ 30°) a una hora cómoda.</li>
+<li>Programa las frecuencias en tu radio (canales de memoria para los pasos de Doppler: por ejemplo, SO-50 subida 145,850 MHz + CTCSS 67 Hz, bajada 436,795 MHz — comprueba siempre los valores actuales en AMSAT).</li>
+<li>Sal 5 minutos antes, abre el programa y prepara la antena, apuntándola con el acimut/elevación del programa.</li>
+<li><strong>Escucha primero</strong>: oirás a otras estaciones llamando con "indicativo + locator". Una llamada corta es lo normal: <em>"PU4FOS, GG66"</em> (indicativo y locator). No llames CQ.</li>
+<li>Intercambia indicativo y cuadrícula, después "73" — los pasos son cortos y hay muchas estaciones esperando. Anota hora (UTC), satélite, indicativo y locator.</li>
+<li>Confirma por LoTW o tarjeta QSL, y mira los diplomas de satélite (p. ej. WAS, VUCC).</li>
+</ol>
+<div class="callout warn"><p>Comprueba las <strong>normas de operación vigentes</strong> de cada satélite: algunos están en "modo FM" solo ciertos días o limitados a emergencias; la estación de la ISS solo está activa cuando la tripulación la enciende. Nunca transmitas en la frecuencia de bajada de un satélite, y no uses la subida para transmitir si no puedes oír la bajada.</p></div>
+<h2 id="mas-alla-del-primer-contacto">Más allá del primer contacto</h2>
+<ul>
+<li><strong>Satélites lineales</strong> con una radio SSB y una Yagi para cada banda; bastan unos pocos vatios.</li>
+<li><strong>Solo recepción</strong>: satélites meteorológicos (NOAA APT/Meteor LRPT en 137 MHz) con un RTL-SDR y un dipolo en V, o telemetría de CubeSats de radioaficionado.</li>
+<li><strong>Construye</strong> una estación terrena de CubeSat o participa en proyectos educativos a través de AMSAT y la coordinación de satélites de la IARU.</li>
+<li><strong>EME (Tierra–Luna–Tierra)</strong>: la Luna como reflector pasivo; necesita antenas grandes, pero ningún satélite.</li>
+</ul>
+<h2 id="puntos-clave">Puntos clave</h2>
+<ul>
+<li>Un satélite es un repetidor en el cielo; los pasos LEO duran 5–15 min.</li>
+<li>El desplazamiento Doppler de unos ±10 kHz en 70 cm hay que compensarlo.</li>
+<li>Un handy doble banda, una pequeña Yagi y un programa de seguimiento bastan para satélites FM.</li>
+<li>Sé breve: indicativo + locator. Cede el paso a estaciones con señales más débiles.</li>
+<li>Temas relacionados: <a href="/es/technical/antennas/">Antenas</a> (Yagi, polarización), <a href="/es/technical/modes/">Modos</a> (FM, SSB).</li>
+</ul>
+<!--/pu4:article-->
 <div class="ad-slot" aria-hidden="true"><small>Publicidad</small>
 <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2979531486195420" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
 <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
