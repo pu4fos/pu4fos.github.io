@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Radio Propagation — How Signals Travel Around the World</title>
-<meta name="description" content="How amateur radio signals travel: ground wave, line of sight, and ionospheric skip. Learn about the ionosphere, the solar cycle, and why bands open and close.">
+<title>Radio Propagation for Hams — Ground Wave, Skip, Ionosphere, MUF and the Solar Cycle | PU4FOS</title>
+<meta name="description" content="How amateur radio signals travel: ground wave, line of sight and ionospheric skip, the D/E/F layers, MUF and skip distance, the solar cycle (SFI, K-index), sporadic-E, tropo ducting and a band-by-band guide.">
+<meta name="keywords" content="radio propagation, ionosphere, skip, MUF, solar cycle, sunspots, SFI, K index, sporadic E, tropospheric ducting, NVIS, gray line, HF propagation, ham radio">
 <link rel="canonical" href="https://pu4fos.github.io/technical/propagation/">
 <link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/propagation/">
 <link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/propagation/">
@@ -15,18 +16,18 @@
 <meta name="theme-color" content="#090909">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PU4FOS">
-<meta property="og:title" content="Radio Propagation — How Signals Travel Around the World">
-<meta property="og:description" content="How amateur radio signals travel: ground wave, line of sight, and ionospheric skip. Learn about the ionosphere, the solar cycle, and why bands open and close.">
+<meta property="og:title" content="Radio Propagation for Hams — Ground Wave, Skip, Ionosphere, MUF and the Solar Cycle | PU4FOS">
+<meta property="og:description" content="How amateur radio signals travel: ground wave, line of sight and ionospheric skip, the D/E/F layers, MUF and skip distance, the solar cycle (SFI, K-index), sporadic-E, tropo ducting and a band-by-band guide.">
 <meta property="og:url" content="https://pu4fos.github.io/technical/propagation/">
-<meta property="og:image" content="https://pu4fos.github.io/assets/img/logo.png">
-<meta property="og:image:alt" content="PU4FOS">
+<meta property="og:image" content="https://pu4fos.github.io/assets/img/technical/propagation/propagation-ground-sky-wave.svg">
+<meta property="og:image:alt" content="Propagation">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="pt_BR">
 <meta property="og:locale:alternate" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Radio Propagation — How Signals Travel Around the World">
-<meta name="twitter:description" content="How amateur radio signals travel: ground wave, line of sight, and ionospheric skip. Learn about the ionosphere, the solar cycle, and why bands open and close.">
-<meta name="twitter:image" content="https://pu4fos.github.io/assets/img/logo.png">
+<meta name="twitter:title" content="Radio Propagation for Hams — Ground Wave, Skip, Ionosphere, MUF and the Solar Cycle | PU4FOS">
+<meta name="twitter:description" content="How amateur radio signals travel: ground wave, line of sight and ionospheric skip, the D/E/F layers, MUF and skip distance, the solar cycle (SFI, K-index), sporadic-E, tropo ducting and a band-by-band guide.">
+<meta name="twitter:image" content="https://pu4fos.github.io/assets/img/technical/propagation/propagation-ground-sky-wave.svg">
 <link rel="icon" type="image/png" href="/assets/img/logo.png">
 <link rel="apple-touch-icon" href="/assets/img/logo.png">
 <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -49,7 +50,8 @@
 <meta name="google-adsense-account" content="ca-pub-2979531486195420">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2979531486195420" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="/assets/css/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pu4fos.github.io/#website", "url": "https://pu4fos.github.io/", "name": "PU4FOS", "description": "Amateur radio station, tools and knowledge base by PU4FOS.", "inLanguage": "en"}, {"@type": "Person", "@id": "https://pu4fos.github.io/#person", "name": "Fernando (PU4FOS)", "jobTitle": "Amateur radio operator", "url": "https://pu4fos.github.io/", "address": {"@type": "PostalAddress", "addressLocality": "Belo Horizonte", "addressRegion": "MG", "addressCountry": "BR"}}, {"@type": "Article", "@id": "https://pu4fos.github.io/technical/propagation/#webpage", "url": "https://pu4fos.github.io/technical/propagation/", "name": "Radio Propagation — How Signals Travel Around the World", "description": "How amateur radio signals travel: ground wave, line of sight, and ionospheric skip. Learn about the ionosphere, the solar cycle, and why bands open and close.", "isPartOf": {"@id": "https://pu4fos.github.io/#website"}, "inLanguage": "en"}, {"@type": "Article", "headline": "Propagation", "description": "How amateur radio signals travel: ground wave, line of sight, and ionospheric skip. Learn about the ionosphere, the solar cycle, and why bands open and close.", "author": {"@id": "https://pu4fos.github.io/#person"}, "publisher": {"@id": "https://pu4fos.github.io/#person"}, "datePublished": "2026-03-01", "dateModified": "2026-03-01", "mainEntityOfPage": "https://pu4fos.github.io/technical/propagation/", "image": "https://pu4fos.github.io/assets/img/logo.png", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pu4fos.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Technical library", "item": "https://pu4fos.github.io/technical/"}, {"@type": "ListItem", "position": 3, "name": "Propagation", "item": "https://pu4fos.github.io/technical/propagation/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pu4fos.github.io/#website","url":"https://pu4fos.github.io/","name":"PU4FOS","description":"Amateur radio station, tools and knowledge base by PU4FOS.","inLanguage":"en"},{"@type":"Person","@id":"https://pu4fos.github.io/#person","name":"Fernando (PU4FOS)","jobTitle":"Amateur radio operator","url":"https://pu4fos.github.io/","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},{"@type":"Article","@id":"https://pu4fos.github.io/technical/propagation/#article","url":"https://pu4fos.github.io/technical/propagation/","headline":"Propagation","name":"Radio Propagation for Hams — Ground Wave, Skip, Ionosphere, MUF and the Solar Cycle | PU4FOS","description":"How amateur radio signals travel: ground wave, line of sight and ionospheric skip, the D/E/F layers, MUF and skip distance, the solar cycle (SFI, K-index), sporadic-E, tropo ducting and a band-by-band guide.","author":{"@id":"https://pu4fos.github.io/#person"},"publisher":{"@id":"https://pu4fos.github.io/#person"},"datePublished":"2026-03-01","dateModified":"2026-12-29","mainEntityOfPage":"https://pu4fos.github.io/technical/propagation/","image":"https://pu4fos.github.io/assets/img/technical/propagation/propagation-ground-sky-wave.svg","isPartOf":{"@id":"https://pu4fos.github.io/#website"},"inLanguage":"en","keywords":"radio propagation, ionosphere, skip, MUF, solar cycle, sunspots, SFI, K index, sporadic E, tropospheric ducting, NVIS, gray line, HF propagation, ham radio"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pu4fos.github.io/"},{"@type":"ListItem","position":2,"name":"Technical library","item":"https://pu4fos.github.io/technical/"},{"@type":"ListItem","position":3,"name":"Propagation","item":"https://pu4fos.github.io/technical/propagation/"}]}]}</script>
+
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -64,15 +66,101 @@
 </div>
 <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile"><a href="/">Home</a><a href="/tools/">Tools</a><a href="/technical/">Learn</a><a href="/glossary/">Glossary</a><a href="/history/">History</a><a href="/bibliography/">Books</a><a href="/about/">About</a></nav>
 </header>
-<nav class="crumb container" aria-label="Breadcrumb">You are here: <a href="/">Home</a> <span style="opacity:.5">/</span> <a href="/technical/">Technical library</a> <span style="opacity:.5">/</span> <span>Propagation</span></nav><main id="main"><section class="section"><div class="container prose"><h1>Propagation</h1>
-<p>Propagation is the study of how your signal gets from here to there. The same power can reach the next town or the far side of the planet depending on frequency, time of day and the state of the Sun.</p>
-<figure><img src="/assets/img/svg/propagation.svg" alt="Diagram of ionospheric skip propagation" loading="lazy" width="800" height="400"></figure>
-<h2>Three ways a signal travels</h2>
-<p><strong>Ground wave</strong> hugs the Earth's surface and dominates at low frequencies over short ranges. <strong>Line of sight</strong> rules at VHF/UHF: the signal travels in roughly straight paths, so range depends on antenna height and obstacles. <strong>Skywave (skip)</strong> is the magic of HF: the ionosphere bends signals back to Earth, allowing worldwide contacts with modest power.</p>
-<h2>The ionosphere</h2>
-<p>High above us, solar radiation ionizes the upper atmosphere into layers (D, E, F). The <strong>F layer</strong> refracts HF signals back down; a signal can bounce between ionosphere and ground in successive <em>hops</em>, spanning oceans. Because ionization depends on sunlight, propagation changes between day and night and follows the roughly 11-year <strong>solar cycle</strong>: near solar maximum the higher bands (10, 12, 15 m) come alive.</p>
-<h2>Why bands 'open' and 'close'</h2>
-<p>At any moment there is a highest frequency the ionosphere will still reflect — the <strong>MUF</strong> (Maximum Usable Frequency). Above it, signals punch through into space; below the <strong>LUF</strong> they are absorbed. Operators learn to read the bands, chase the <strong>gray line</strong> at dawn and dusk, and pounce on brief <strong>sporadic-E</strong> openings on VHF.</p>
+<nav class="crumb container" aria-label="Breadcrumb">You are here: <a href="/">Home</a> <span style="opacity:.5">/</span> <a href="/technical/">Technical library</a> <span style="opacity:.5">/</span> <span>Propagation</span></nav><main id="main"><section class="section"><div class="container prose"><!--pu4:article--><h1>Propagation</h1>
+<!--pu4:meta--><p class="article-meta">Last updated: <time datetime="2026-12-29">2026-12-29</time></p><!--/pu4:meta-->
+<!--pu4:toc--><nav class="toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#three-basic-ways-a-signal-travels">Three basic ways a signal travels</a></li><li><a href="#line-of-sight-and-the-radio-horizon">Line of sight and the radio horizon</a></li><li><a href="#the-ionosphere">The ionosphere</a></li><li><a href="#critical-frequency-muf-luf-and-skip-distance">Critical frequency, MUF, LUF and skip distance</a></li><li><a href="#the-sun-s-cycle">The Sun&#039;s cycle</a></li><li><a href="#band-by-band-what-to-expect">Band-by-band: what to expect</a></li><li><a href="#beyond-the-f-layer-other-ways-to-go-far">Beyond the F layer: other ways to go far</a></li><li><a href="#reading-the-bands-in-practice">Reading the bands in practice</a></li><li><a href="#common-misunderstandings">Common misunderstandings</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></nav><!--/pu4:toc-->
+<p class="lead">Why can you work Japan from Brazil on 15 m at noon but not at midnight? Why does a 2 m handheld reach the next hill but not the next country — except on certain summer afternoons? Propagation is the study of <em>how radio waves get from the transmitter to the receiver</em>, and it is the part of the hobby that never repeats itself exactly twice.</p>
+<h2 id="three-basic-ways-a-signal-travels">Three basic ways a signal travels</h2>
+<p>Every path from A to B is a combination of three mechanisms:</p>
+<ul>
+<li><strong>Ground wave</strong> — the wave follows the curvature of the Earth, guided by the conductive ground. It works best at low frequencies (MF/low HF) and over sea water, and is the mechanism behind AM broadcast coverage in the daytime. Range: tens to a few hundred kilometres.</li>
+<li><strong>Space wave (line of sight)</strong> — a direct ray, plus a ray reflected from the ground. This is VHF/UHF and above: the signal goes essentially in a straight line, and the horizon limits the range.</li>
+<li><strong>Sky wave</strong> — the wave is sent upward and returned to Earth by the <strong>ionosphere</strong>. This is how HF signals cross oceans, and it is the star of this page.</li>
+</ul>
+<figure class="diagram"><img src="/assets/img/technical/propagation/propagation-ground-sky-wave.svg" alt="Diagram of a transmitter sending a ground wave along the Earth's surface and a sky wave up to the ionosphere, which refracts it back to a distant receiver" width="461" height="346" loading="lazy"><figcaption>A ground wave hugs the Earth; a sky wave is returned by the ionosphere, landing far beyond the ground-wave range.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Ionospheric_reflection.svg" target="_blank" rel="noopener">Sebastian Janke · CC BY-SA 2.5 · Wikimedia Commons</a></span></figcaption></figure>
+<h2 id="line-of-sight-and-the-radio-horizon">Line of sight and the radio horizon</h2>
+<p>Above about 30 MHz the ionosphere usually lets the signal pass straight through, so range is set by geometry. The atmosphere bends waves slightly downward, so the <em>radio</em> horizon is about 15 % farther than the visual one. For antenna heights in metres, the distance in kilometres is approximately:</p>
+<div class="formula">d (km) ≈ 4.12 · ( √h<sub>1</sub> + √h<sub>2</sub> )</div>
+<div class="callout"><p><strong>Example:</strong> a handheld at 1.5 m reaching a repeater antenna at 60 m: d ≈ 4.12 × (1.22 + 7.75) ≈ <strong>37 km</strong>. Lift your own antenna to 10 m and the figure becomes ≈ 4.12 × (3.16 + 7.75) ≈ <strong>45 km</strong>. Height is the cheapest "power" there is.</p></div>
+<p>Hills, buildings and trees reduce the range further. Use the <a href="/calculators/radio-horizon/">radio-horizon calculator</a> to try your own numbers.</p>
+<h2 id="the-ionosphere">The ionosphere</h2>
+<p>Between roughly 60 and 1 000 km above us, solar ultraviolet and X-ray radiation strips electrons from atoms of the thin upper atmosphere. The resulting cloud of free electrons and ions, the <strong>ionosphere</strong>, is not uniform: it organises itself in layers, each with its own personality.</p>
+<figure class="diagram"><img src="/assets/img/technical/propagation/propagation-ionosphere-layers.svg" alt="Vertical profile of the ionosphere showing the D, E, F1 and F2 layers by day and the merged F layer by night" width="400" height="250" loading="lazy"><figcaption>The ionospheric layers by altitude, by day and by night: D and F1 fade after sunset and F1/F2 merge into one F layer.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Ionosphere_Layers_en.svg" target="_blank" rel="noopener">NPS · CC BY-SA 3.0 · Wikimedia Commons</a></span></figcaption></figure>
+<div class="table-wrap"><table>
+<thead><tr><th>Layer</th><th>Altitude</th><th>When</th><th>What it does to your signal</th></tr></thead>
+<tbody>
+<tr><td><strong>D</strong></td><td>60 – 90 km</td><td>Daytime only</td><td><em>Absorbs</em> low HF (160, 80, 40 m) — which is why these bands are poor for long distance in daylight. Disappears minutes after sunset.</td></tr>
+<tr><td><strong>E</strong></td><td>90 – 150 km</td><td>Mostly daytime</td><td>Reflects frequencies up to a few MHz in normal conditions; limits single-hop distance to about 2 000 km. Also hosts sporadic-E.</td></tr>
+<tr><td><strong>F1</strong></td><td>150 – 220 km</td><td>Daytime</td><td>Partial reflector in summer; mostly lets signals through to F2.</td></tr>
+<tr><td><strong>F2</strong></td><td>220 – 400+ km</td><td>Day and night</td><td>The DX workhorse. Reflects the highest frequencies; single hop up to about 4 000 km. Merges with F1 at night.</td></tr>
+</tbody></table></div>
+<p>The wave is not "bounced like a ball" but gradually <em>refracted</em> as it enters regions of increasing electron density — and the higher the frequency, the denser the layer needed to turn it back. That leads to the concept every DXer uses daily.</p>
+<h2 id="critical-frequency-muf-luf-and-skip-distance">Critical frequency, MUF, LUF and skip distance</h2>
+<ul>
+<li><strong>Critical frequency (f<sub>c</sub>)</strong> — the highest frequency that is reflected when sent straight up. Above it, vertical signals escape into space.</li>
+<li><strong>Maximum Usable Frequency (MUF)</strong> — the highest frequency that will return to Earth over a <em>given path</em>. Signals sent at a low angle are refracted at much higher frequencies than the vertical one: MUF ≈ f<sub>c</sub> / sin(θ), θ being the angle of the ray above the horizon. For long paths the MUF can be 3–4 times f<sub>c</sub>.</li>
+<li><strong>Lowest Usable Frequency (LUF)</strong> — below this, D-layer absorption and noise swallow the signal.</li>
+<li><strong>Frequency of Optimum Traffic (FOT)</strong> — the most reliable choice, about 85 % of the MUF.</li>
+</ul>
+<figure class="diagram"><img src="/assets/img/technical/propagation/propagation-muf.svg" alt="Diagram showing rays leaving an antenna at different angles to the ionosphere: steep rays pass through, shallower rays return to Earth, and the lowest-angle ray travels farthest" width="1194" height="638" loading="lazy"><figcaption>The lower the take-off angle, the higher the frequency the ionosphere can still return, and the farther the signal lands.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:IonosphereMUF.svg" target="_blank" rel="noopener">Sebastian Janke · CC BY-SA 2.5 · Wikimedia Commons</a></span></figcaption></figure>
+<p>This also explains the <strong>skip zone</strong>: when you transmit at a frequency near the MUF, the ground wave has died out and the first sky-wave return lands hundreds of kilometres away. Between the two there is a ring where nobody hears you — a "skip zone" — which shrinks as you move to a lower frequency. Longer paths use <strong>multi-hop</strong>: the signal returns to the ground, is reflected, and goes up again; each hop costs some 3–6 dB.</p>
+<div class="callout tip"><p><strong>Low angle matters.</strong> A low take-off angle (about 5–15°) is what reaches distant stations in one or two hops. That is why antenna height and the radiation pattern in the vertical plane make such a difference on HF — see <a href="/technical/antennas/">Antennas</a>.</p></div>
+<figure class="diagram"><img src="/assets/img/technical/propagation/propagation-ionosphere-day-night.png" alt="Cross-section of the ionosphere comparing its layers during the day and at night" width="1137" height="653" loading="lazy"><figcaption>The ionosphere changes from day to night. After sunset the D layer disappears and the F region becomes the main reflector.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Ionospheric_layers_from_night_to_day.png" target="_blank" rel="noopener">Carlos Molina · CC BY-SA 4.0 · Wikimedia Commons</a></span></figcaption></figure>
+<h2 id="the-sun-s-cycle">The Sun's cycle</h2>
+<p>The ionosphere is built by the Sun, so propagation follows solar activity. The number of <strong>sunspots</strong> rises and falls in a cycle of about <strong>11 years</strong>.</p>
+<p>Three numbers tell you the current state, and all are published by NOAA/SWPC and on sites such as hamqsl.com:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Index</th><th>What it is</th><th>Reading it</th></tr></thead>
+<tbody>
+<tr><td><strong>SFI</strong> (10.7 cm solar flux)</td><td>Radio noise from the Sun at 2 800 MHz — a good proxy for ionisation</td><td>≈ 70 = very poor; 100–120 = 15–20 m reliably open; &gt; 150 = 10–12 m open worldwide</td></tr>
+<tr><td><strong>A-index</strong> (daily)</td><td>Average disturbance of the Earth's magnetic field</td><td>&lt; 10 quiet; &gt; 30 disturbed</td></tr>
+<tr><td><strong>K-index</strong> (3-hourly, 0–9)</td><td>How disturbed the field is right now</td><td>0–2 quiet; 3–4 unsettled; ≥ 5 geomagnetic storm (HF paths near the poles collapse)</td></tr>
+</tbody></table></div>
+<p>A solar flare brings a <strong>sudden ionospheric disturbance</strong>: minutes after the X-rays arrive, the D layer absorbs everything on the sunlit side — a daytime HF blackout lasting from minutes to hours. A later cloud of charged particles (CME) can cause a geomagnetic storm and, at high latitudes, the aurora — which itself reflects VHF signals.</p>
+<h2 id="band-by-band-what-to-expect">Band-by-band: what to expect</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Band</th><th>Daytime</th><th>Night</th><th>Depends on…</th></tr></thead>
+<tbody>
+<tr><td>160 / 80 m</td><td>Local only (D-layer absorption)</td><td>Regional to worldwide DX</td><td>Atmospheric noise; best in winter, near solar minimum</td></tr>
+<tr><td>40 m</td><td>Regional, 500–1 500 km</td><td>Worldwide</td><td>Works in every phase of the cycle</td></tr>
+<tr><td>30 / 20 m</td><td>Worldwide</td><td>Closes at long distances, partial</td><td>20 m is open at almost every solar phase</td></tr>
+<tr><td>17 / 15 m</td><td>Worldwide when SFI is high</td><td>Mostly closed</td><td>Strongly cycle-dependent</td></tr>
+<tr><td>12 / 10 m</td><td>DX at solar maximum; local sporadic-E otherwise</td><td>Closed</td><td>SFI &gt; 120–150 for reliable DX</td></tr>
+<tr><td>6 m</td><td>Sporadic-E (late spring, summer), F2 at peak years</td><td>Occasional</td><td>Time of year, luck</td></tr>
+<tr><td>2 m and up</td><td>Line of sight; tropo and sporadic-E openings</td><td>Tropo ducting improves</td><td>Weather, season</td></tr>
+</tbody></table></div>
+<h2 id="beyond-the-f-layer-other-ways-to-go-far">Beyond the F layer: other ways to go far</h2>
+<ul>
+<li><strong>Sporadic-E (Es)</strong> — dense, thin patches of ionisation in the E layer, most common in the summer months near the tropics. They can reflect 28 MHz, 50 MHz and sometimes 144 MHz over 1 000–2 300 km, usually opening and closing within minutes.</li>
+<li><strong>Tropospheric ducting</strong> — a temperature inversion (warm air above cool air, typical after hot days over water or in stable high-pressure weather) traps VHF/UHF signals in a duct and carries them hundreds of kilometres, sometimes over 1 000 km along coasts.</li>
+<li><strong>NVIS (Near Vertical Incidence Skywave)</strong> — a high-angle, 80/40 m dipole mounted low (0.1–0.25 λ) fills the "skip zone" up to roughly 500 km. It is the emergency-communications workhorse.</li>
+<li><strong>Gray-line propagation</strong> — along the sunrise/sunset terminator the D layer is weak while the F layer is still strong, giving surprisingly good signals on 160–40 m between stations both in twilight.</li>
+<li><strong>Long path</strong> — the signal goes the other way around the planet (for example Brazil–Japan to the east instead of the west) when the short path is disrupted.</li>
+<li><strong>Meteor scatter, aurora, EME</strong> — specialised modes: signals bouncing off the ionised trail of a meteor (VHF), off aurora (up to 144 MHz in the north), and off the Moon (EME, with large antennas).</li>
+</ul>
+<h2 id="reading-the-bands-in-practice">Reading the bands in practice</h2>
+<ol>
+<li><strong>Listen first.</strong> Beacons help: the IARU/NCDXF network transmits on 14.100, 18.110, 21.150, 24.930 and 28.200 MHz, each beacon taking a slot in a 3-minute cycle — hearing them tells you which paths are open right now.</li>
+<li><strong>Look at the data.</strong> <em>PSK Reporter</em> (map of who is hearing whom on FT8/PSK/CW), <em>WSPR</em> maps and DX clusters show live openings from stations around you.</li>
+<li><strong>Predict.</strong> Programs like VOACAP/Proppy and Hamqsl's panel estimate band openings for a given path and time; use them as guidance, not gospel.</li>
+<li><strong>Check space weather.</strong> A K-index ≥ 5 or a recent X-class flare explains a "dead" band.</li>
+<li><strong>Go where the signal is.</strong> Gray-line passes, North-South paths avoiding the auroral zone, and sunrise/sunset DX windows are often the best times of the day.</li>
+</ol>
+<h2 id="common-misunderstandings">Common misunderstandings</h2>
+<ul>
+<li><em>"More power fixes a closed band."</em> If the MUF is below your frequency, no power will return the signal. Change band.</li>
+<li><em>"Solar minimum = no DX."</em> 20, 30, 40 and 80 m remain productive, and low-power digital modes (FT8, WSPR) make minimum years surprisingly rewarding.</li>
+<li><em>"The ionosphere is a mirror."</em> It is a graded refracting medium — frequency, angle and time determine everything.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Three mechanisms: ground wave, line of sight, sky wave — HF DX is sky wave via the F layer.</li>
+<li>Day: D layer absorbs low bands, high bands open. Night: low bands open, high bands close.</li>
+<li>MUF is path-dependent; lower take-off angles reach farther.</li>
+<li>Follow SFI, K-index and live reports instead of guessing.</li>
+<li>Next: the structure of the wave itself in <a href="/technical/radio-waves/">Radio waves</a>, and the antenna that sets your take-off angle in <a href="/technical/antennas/">Antennas</a>.</li>
+</ul>
+<!--/pu4:article-->
 <div class="ad-slot" aria-hidden="true"><small>Advertisement</small>
 <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2979531486195420" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
 <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>

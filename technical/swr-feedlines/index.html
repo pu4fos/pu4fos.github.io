@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SWR and Feedlines — Impedance, Coax and Matching</title>
-<meta name="description" content="What SWR really means, how coaxial feedline and impedance matching work, and why 50 ohms matters. Practical antenna-matching concepts for amateur radio.">
+<title>SWR and Coax Feedlines — Reflection, Return Loss, Cable Loss and Matching | PU4FOS</title>
+<meta name="description" content="What SWR really means: impedance mismatch, reflection coefficient, return loss and mismatch loss with a lookup table; coax types (RG-58, RG-213, LMR-400) with loss per 100 m, baluns, tuners and how to measure SWR properly.">
+<meta name="keywords" content="SWR, VSWR, standing wave ratio, coax, feedline, RG-58, RG-213, LMR-400, return loss, reflection coefficient, impedance matching, antenna tuner, balun, ham radio">
 <link rel="canonical" href="https://pu4fos.github.io/technical/swr-feedlines/">
 <link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/swr-feedlines/">
 <link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/swr-feedlines/">
@@ -15,18 +16,18 @@
 <meta name="theme-color" content="#090909">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PU4FOS">
-<meta property="og:title" content="SWR and Feedlines — Impedance, Coax and Matching">
-<meta property="og:description" content="What SWR really means, how coaxial feedline and impedance matching work, and why 50 ohms matters. Practical antenna-matching concepts for amateur radio.">
+<meta property="og:title" content="SWR and Coax Feedlines — Reflection, Return Loss, Cable Loss and Matching | PU4FOS">
+<meta property="og:description" content="What SWR really means: impedance mismatch, reflection coefficient, return loss and mismatch loss with a lookup table; coax types (RG-58, RG-213, LMR-400) with loss per 100 m, baluns, tuners and how to measure SWR properly.">
 <meta property="og:url" content="https://pu4fos.github.io/technical/swr-feedlines/">
-<meta property="og:image" content="https://pu4fos.github.io/assets/img/logo.png">
-<meta property="og:image:alt" content="PU4FOS">
+<meta property="og:image" content="https://pu4fos.github.io/assets/img/technical/swr-feedlines/swr-feedlines-transmission-line-reflections.gif">
+<meta property="og:image:alt" content="SWR &amp; feedlines">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="pt_BR">
 <meta property="og:locale:alternate" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="SWR and Feedlines — Impedance, Coax and Matching">
-<meta name="twitter:description" content="What SWR really means, how coaxial feedline and impedance matching work, and why 50 ohms matters. Practical antenna-matching concepts for amateur radio.">
-<meta name="twitter:image" content="https://pu4fos.github.io/assets/img/logo.png">
+<meta name="twitter:title" content="SWR and Coax Feedlines — Reflection, Return Loss, Cable Loss and Matching | PU4FOS">
+<meta name="twitter:description" content="What SWR really means: impedance mismatch, reflection coefficient, return loss and mismatch loss with a lookup table; coax types (RG-58, RG-213, LMR-400) with loss per 100 m, baluns, tuners and how to measure SWR properly.">
+<meta name="twitter:image" content="https://pu4fos.github.io/assets/img/technical/swr-feedlines/swr-feedlines-transmission-line-reflections.gif">
 <link rel="icon" type="image/png" href="/assets/img/logo.png">
 <link rel="apple-touch-icon" href="/assets/img/logo.png">
 <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -49,7 +50,8 @@
 <meta name="google-adsense-account" content="ca-pub-2979531486195420">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2979531486195420" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="/assets/css/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pu4fos.github.io/#website", "url": "https://pu4fos.github.io/", "name": "PU4FOS", "description": "Amateur radio station, tools and knowledge base by PU4FOS.", "inLanguage": "en"}, {"@type": "Person", "@id": "https://pu4fos.github.io/#person", "name": "Fernando (PU4FOS)", "jobTitle": "Amateur radio operator", "url": "https://pu4fos.github.io/", "address": {"@type": "PostalAddress", "addressLocality": "Belo Horizonte", "addressRegion": "MG", "addressCountry": "BR"}}, {"@type": "Article", "@id": "https://pu4fos.github.io/technical/swr-feedlines/#webpage", "url": "https://pu4fos.github.io/technical/swr-feedlines/", "name": "SWR and Feedlines — Impedance, Coax and Matching", "description": "What SWR really means, how coaxial feedline and impedance matching work, and why 50 ohms matters. Practical antenna-matching concepts for amateur radio.", "isPartOf": {"@id": "https://pu4fos.github.io/#website"}, "inLanguage": "en"}, {"@type": "Article", "headline": "SWR & feedlines", "description": "What SWR really means, how coaxial feedline and impedance matching work, and why 50 ohms matters. Practical antenna-matching concepts for amateur radio.", "author": {"@id": "https://pu4fos.github.io/#person"}, "publisher": {"@id": "https://pu4fos.github.io/#person"}, "datePublished": "2026-03-01", "dateModified": "2026-03-01", "mainEntityOfPage": "https://pu4fos.github.io/technical/swr-feedlines/", "image": "https://pu4fos.github.io/assets/img/logo.png", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pu4fos.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Technical library", "item": "https://pu4fos.github.io/technical/"}, {"@type": "ListItem", "position": 3, "name": "SWR & feedlines", "item": "https://pu4fos.github.io/technical/swr-feedlines/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pu4fos.github.io/#website","url":"https://pu4fos.github.io/","name":"PU4FOS","description":"Amateur radio station, tools and knowledge base by PU4FOS.","inLanguage":"en"},{"@type":"Person","@id":"https://pu4fos.github.io/#person","name":"Fernando (PU4FOS)","jobTitle":"Amateur radio operator","url":"https://pu4fos.github.io/","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},{"@type":"Article","@id":"https://pu4fos.github.io/technical/swr-feedlines/#article","url":"https://pu4fos.github.io/technical/swr-feedlines/","headline":"SWR & feedlines","name":"SWR and Coax Feedlines — Reflection, Return Loss, Cable Loss and Matching | PU4FOS","description":"What SWR really means: impedance mismatch, reflection coefficient, return loss and mismatch loss with a lookup table; coax types (RG-58, RG-213, LMR-400) with loss per 100 m, baluns, tuners and how to measure SWR properly.","author":{"@id":"https://pu4fos.github.io/#person"},"publisher":{"@id":"https://pu4fos.github.io/#person"},"datePublished":"2026-03-01","dateModified":"2026-12-29","mainEntityOfPage":"https://pu4fos.github.io/technical/swr-feedlines/","image":"https://pu4fos.github.io/assets/img/technical/swr-feedlines/swr-feedlines-transmission-line-reflections.gif","isPartOf":{"@id":"https://pu4fos.github.io/#website"},"inLanguage":"en","keywords":"SWR, VSWR, standing wave ratio, coax, feedline, RG-58, RG-213, LMR-400, return loss, reflection coefficient, impedance matching, antenna tuner, balun, ham radio"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pu4fos.github.io/"},{"@type":"ListItem","position":2,"name":"Technical library","item":"https://pu4fos.github.io/technical/"},{"@type":"ListItem","position":3,"name":"SWR & feedlines","item":"https://pu4fos.github.io/technical/swr-feedlines/"}]}]}</script>
+
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -64,14 +66,86 @@
 </div>
 <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile"><a href="/">Home</a><a href="/tools/">Tools</a><a href="/technical/">Learn</a><a href="/glossary/">Glossary</a><a href="/history/">History</a><a href="/bibliography/">Books</a><a href="/about/">About</a></nav>
 </header>
-<nav class="crumb container" aria-label="Breadcrumb">You are here: <a href="/">Home</a> <span style="opacity:.5">/</span> <a href="/technical/">Technical library</a> <span style="opacity:.5">/</span> <span>SWR &amp; feedlines</span></nav><main id="main"><section class="section"><div class="container prose"><h1>SWR & feedlines</h1>
-<p>Between your radio and antenna sits the <strong>feedline</strong>, and how well everything is matched decides how much of your power actually radiates. This is where the famous number <strong>SWR</strong> comes in.</p>
-<h2>Impedance and the 50-ohm world</h2>
-<p>Radios, coax and most antennas are built around a <strong>50-ohm</strong> impedance. When the antenna's impedance at the operating frequency also looks like 50 ohms, energy flows smoothly. When it does not, some power reflects back down the line, forming standing waves.</p>
-<h2>Reading SWR</h2>
-<p><strong>SWR</strong> (Standing Wave Ratio) measures that mismatch. A perfect match is <strong>1:1</strong>; most radios are happy below <strong>1.5:1</strong> and reduce power to protect themselves above about <strong>2:1</strong> or <strong>3:1</strong>. High SWR is a symptom, not a disease — it usually points to an antenna that is the wrong length, a bad connector or water in the coax.</p>
-<h2>Coax loss and matching</h2>
-<p>Coaxial cable is not lossless: thinner cable and higher frequencies waste more of your signal as heat, and that loss <em>hides</em> high SWR from the shack. Choose good cable, keep runs short at VHF/UHF, and use an <strong>antenna tuner</strong> only to satisfy the radio — remember it does not fix an antenna, it just presents the radio a 50-ohm load. The real cure is an antenna resonant on your band.</p>
+<nav class="crumb container" aria-label="Breadcrumb">You are here: <a href="/">Home</a> <span style="opacity:.5">/</span> <a href="/technical/">Technical library</a> <span style="opacity:.5">/</span> <span>SWR &amp; feedlines</span></nav><main id="main"><section class="section"><div class="container prose"><!--pu4:article--><h1>SWR &amp; feedlines</h1>
+<!--pu4:meta--><p class="article-meta">Last updated: <time datetime="2026-12-29">2026-12-29</time></p><!--/pu4:meta-->
+<!--pu4:toc--><nav class="toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#characteristic-impedance">Characteristic impedance</a></li><li><a href="#standing-waves-and-swr">Standing waves and SWR</a></li><li><a href="#how-much-power-is-actually-lost">How much power is actually lost?</a></li><li><a href="#cable-loss-and-swr">Cable loss and SWR</a></li><li><a href="#matching-tuners-and-baluns">Matching, tuners and baluns</a></li><li><a href="#measuring-swr-properly">Measuring SWR properly</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></nav><!--/pu4:toc-->
+<p class="lead">"My SWR is 1.5 — is that good?" It is one of the most common questions in the hobby, and the answer is almost always "yes, stop worrying". To understand why — and when SWR <em>does</em> matter — you need to see what is happening on the cable.</p>
+<h2 id="characteristic-impedance">Characteristic impedance</h2>
+<p>A transmission line (coax, twin-lead, ladder line) is not just a pair of wires: its geometry and insulation give it a <strong>characteristic impedance Z<sub>0</sub></strong>. It is the ratio of voltage to current of a wave travelling along the line. Z<sub>0</sub> does not depend on the cable's length and cannot be measured with a multimeter. Amateur radio standardised on <strong>50 Ω</strong> coax (transmitters, test gear, most modern antennas), while TV and some multi-band antennas use 75 Ω or 300 Ω/450 Ω lines.</p>
+<p>When the load at the end of the line (the antenna) has the same impedance as the line, all the power arriving is absorbed. When it does not, part of the wave is <strong>reflected</strong> and returns toward the transmitter.</p>
+<figure class="diagram"><img src="/assets/img/technical/swr-feedlines/swr-feedlines-transmission-line-reflections.gif" alt="Animation of a pulse travelling along a transmission line, reaching the end and being reflected back" width="900" height="330" loading="lazy"><figcaption>A pulse sent down a line partly reflects at a mismatched load; for a sinusoidal signal, forward and reflected waves add up as a standing wave.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Transmission_line_pulse_reflections.gif" target="_blank" rel="noopener">Sbyrnes321 · CC0 · Wikimedia Commons</a></span></figcaption></figure>
+<h2 id="standing-waves-and-swr">Standing waves and SWR</h2>
+<p>Forward and reflected waves interfere. Where they meet in phase, the voltage is a maximum; where they oppose, a minimum. The pattern stays in place — a <strong>standing wave</strong> — and the ratio of the maximum to the minimum voltage is the <strong>Standing Wave Ratio</strong>:</p>
+<figure class="diagram"><img src="/assets/img/technical/swr-feedlines/swr-feedlines-swr-diagram.svg" alt="Graph of voltage along a transmission line with its maximum and minimum marked, and SWR as the ratio of the two" width="720" height="460" loading="lazy"><figcaption>The voltage standing wave along a mismatched line. SWR = V<sub>max</sub> / V<sub>min</sub>. A perfectly matched line shows a flat voltage and SWR = 1:1.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Standing_Wave_Ratio.svg" target="_blank" rel="noopener">Inductiveload · Public domain · Wikimedia Commons</a></span></figcaption></figure>
+<div class="formula">SWR = V<sub>max</sub> / V<sub>min</sub> = (1 + |Γ|) / (1 − |Γ|)</div>
+<p>where <strong>Γ</strong> (gamma) is the <em>reflection coefficient</em>, the fraction of the voltage reflected. For a resistive load R<sub>L</sub> on a line of Z<sub>0</sub>:</p>
+<div class="formula">Γ = (R<sub>L</sub> − Z<sub>0</sub>) / (R<sub>L</sub> + Z<sub>0</sub>)   ⇒   SWR = R<sub>L</sub>/Z<sub>0</sub> (or Z<sub>0</sub>/R<sub>L</sub>, whichever is &gt; 1)</div>
+<div class="callout"><p><strong>Examples on a 50 Ω line</strong></p>
+<ul>
+<li>Load of 50 Ω → SWR = 1:1 (perfect).</li>
+<li>Load of 75 Ω → SWR = 75/50 = <strong>1.5:1</strong>.</li>
+<li>Load of 25 Ω → SWR = 50/25 = <strong>2:1</strong>.</li>
+<li>Load of 200 Ω → SWR = <strong>4:1</strong>.</li>
+<li>Open or short circuit → SWR = ∞.</li>
+</ul></div>
+<h2 id="how-much-power-is-actually-lost">How much power is actually lost?</h2>
+<p>Reflected power is not "burned" — on a good line it is simply reflected again at the transmitter side, adds to the forward wave, and (mostly) ends up radiated. What actually matters is the <em>mismatch loss</em> at the transmitter, and the extra loss in the cable, which is carried by the same power travelling back and forth. A lookup table:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>SWR</th><th>|Γ|</th><th>Return loss (dB)</th><th>Power reflected</th><th>Power delivered to load</th><th>Mismatch loss (dB)</th></tr></thead>
+<tbody>
+<tr><td>1.0 : 1</td><td>0</td><td>∞</td><td>0 %</td><td>100 %</td><td>0</td></tr>
+<tr><td>1.2 : 1</td><td>0.09</td><td>20.8</td><td>0.8 %</td><td>99.2 %</td><td>0.03</td></tr>
+<tr><td>1.5 : 1</td><td>0.20</td><td>13.98</td><td>4 %</td><td>96 %</td><td>0.18</td></tr>
+<tr><td>2.0 : 1</td><td>0.33</td><td>9.54</td><td>11 %</td><td>89 %</td><td>0.51</td></tr>
+<tr><td>3.0 : 1</td><td>0.50</td><td>6.02</td><td>25 %</td><td>75 %</td><td>1.25</td></tr>
+<tr><td>5.0 : 1</td><td>0.67</td><td>3.52</td><td>44 %</td><td>56 %</td><td>2.5</td></tr>
+<tr><td>10 : 1</td><td>0.82</td><td>1.74</td><td>67 %</td><td>33 %</td><td>4.8</td></tr>
+</tbody></table></div>
+<div class="callout tip"><p>SWR 2:1 costs about 0.5 dB — less than a tenth of an S-unit. Nobody on the other end can hear that difference. The real concerns at high SWR are different: modern transmitters <em>reduce power</em> (fold-back protection) at about 2:1 or 3:1, and a long, lossy cable makes the combined loss larger.</p></div>
+<h2 id="cable-loss-and-swr">Cable loss and SWR</h2>
+<p>All coax has loss, which grows with frequency and length. With a mismatch, the signal passes the line more than once, so the losses add up. A table of <em>matched-line</em> loss typical for common 50 Ω cables per 30 m (about 100 ft) — consult your cable's datasheet for exact values:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Cable</th><th>Diameter</th><th>3.5 MHz</th><th>14 MHz</th><th>28 MHz</th><th>144 MHz</th><th>432 MHz</th></tr></thead>
+<tbody>
+<tr><td>RG-174</td><td>2.8 mm</td><td>≈ 3.3 dB</td><td>≈ 6.8 dB</td><td>≈ 9.5 dB</td><td>≈ 22 dB</td><td>≈ 40 dB</td></tr>
+<tr><td>RG-58</td><td>5 mm</td><td>≈ 1.3 dB</td><td>≈ 2.7 dB</td><td>≈ 3.9 dB</td><td>≈ 9.5 dB</td><td>≈ 18 dB</td></tr>
+<tr><td>RG-8X / mini-8</td><td>6.1 mm</td><td>≈ 0.9 dB</td><td>≈ 1.8 dB</td><td>≈ 2.6 dB</td><td>≈ 6 dB</td><td>≈ 11 dB</td></tr>
+<tr><td>RG-213 / RG-8</td><td>10.3 mm</td><td>≈ 0.6 dB</td><td>≈ 1.3 dB</td><td>≈ 1.9 dB</td><td>≈ 4.5 dB</td><td>≈ 8 dB</td></tr>
+<tr><td>LMR-400 type</td><td>10.3 mm</td><td>≈ 0.4 dB</td><td>≈ 0.8 dB</td><td>≈ 1.1 dB</td><td>≈ 2.6 dB</td><td>≈ 4.7 dB</td></tr>
+</tbody></table></div>
+<p><strong>Reading the table.</strong> 30 m of RG-58 on 2 m (145 MHz) loses about 9.5 dB — only 11 % of the power reaches the antenna! The same run with LMR-400 loses 2.6 dB. On HF, even RG-58 is acceptable for short runs. The rule: <strong>the higher the frequency and the longer the run, the thicker the cable you need</strong>. Foam-dielectric cables lose less than solid ones; braid-only cables are poorer than cables with additional foil shielding.</p>
+<p>An important side effect: <strong>a lossy cable hides a bad antenna</strong>. A cable with 6 dB loss (75 % of power gone) makes any antenna look like it has SWR ≤ 1.5 at the transmitter, because most of the reflected wave is absorbed by the cable on the way back.</p>
+<h2 id="matching-tuners-and-baluns">Matching, tuners and baluns</h2>
+<ul>
+<li><strong>Cut the antenna properly.</strong> The best cure for a high SWR is to make the antenna resonant at the operating frequency (see <a href="/technical/antennas/">Antennas</a>).</li>
+<li><strong>Antenna tuner (ATU).</strong> A tuner placed at the transmitter presents the radio with 50 Ω, but it does <em>not</em> remove the standing waves on the cable between the tuner and the antenna — it avoids the radio protection circuits. For multiband wire antennas fed with ladder line, it is the standard solution.</li>
+<li><strong>Matching sections.</strong> A quarter-wave section of a different impedance can transform Z: Z<sub>m</sub> = √(Z<sub>1</sub> · Z<sub>2</sub>); a 75 Ω quarter-wave section between 50 Ω and 100 Ω is classic.</li>
+<li><strong>Baluns and ununs.</strong> A <em>balun</em> connects a balanced antenna (dipole) to unbalanced coax; an <em>unun</em> is unbalanced to unbalanced (e.g. 9:1 for end-fed wires). Impedance ratios are 1:1, 4:1, 9:1...; the ratio of impedances is the <em>square</em> of the turns ratio. A <strong>current balun / choke</strong> at the antenna also stops common-mode currents on the outside of the shield.</li>
+<li><strong>Open-wire / ladder line.</strong> With a loss of only a few tenths of a dB per 100 m even at high SWR, balanced feedlines with a tuner let one doublet work on all HF bands.</li>
+</ul>
+<h2 id="measuring-swr-properly">Measuring SWR properly</h2>
+<ol>
+<li><strong>Use the right instrument.</strong> A SWR/power meter in line with the transmitter reads forward and reflected power; an <em>antenna analyzer</em> or NanoVNA gives the complete picture — SWR, resistance, reactance — across a whole band.</li>
+<li><strong>Measure at the antenna end</strong> whenever possible, to get rid of the cable's masking effect. At least check by disconnecting the antenna: a cable that shows 1:1 into a 50 Ω dummy load is fine.</li>
+<li><strong>Keep the power low.</strong> A few watts is enough to read SWR on an analog meter; use FM/CW carrier and never key a transmitter into an open or shorted cable at full power.</li>
+<li><strong>Calibrate on a dummy load.</strong> It should read 1:1 at all frequencies you use. Take the resonance (the lowest-SWR frequency) and compare it to the band segment you need.</li>
+</ol>
+<div class="callout warn"><p>Never operate with a high SWR for long periods at high power: the reflected voltage can overheat the final amplifier. Most modern radios reduce power automatically above 2:1, but older ones and tube amplifiers do not.</p></div>
+<h2 id="common-questions">Common questions</h2>
+<ul>
+<li><strong>"Does low SWR mean a good antenna?"</strong> No. A dummy load has an SWR of 1:1 and radiates nothing. SWR only measures the match; radiation efficiency is another matter.</li>
+<li><strong>"What SWR is acceptable?"</strong> Under 1.5:1 is excellent; under 2:1 is fine for HF; above 3:1 deserves fixing at the antenna.</li>
+<li><strong>"Does cable length change SWR?"</strong> With a lossless cable, no. In real cables, longer runs read lower SWR at the transmitter because of loss.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>SWR measures impedance mismatch between line and load: SWR = R<sub>L</sub>/Z<sub>0</sub> for resistive loads.</li>
+<li>SWR 2:1 = 11 % reflected power, ~0.5 dB mismatch loss. Low SWR is convenient, not magic.</li>
+<li>Feedline loss grows with frequency; use thicker cable for VHF/UHF.</li>
+<li>Fix a high SWR first by adjusting the antenna; use a tuner as the last step and a choke to stop common-mode current.</li>
+<li>Connected topics: <a href="/technical/antennas/">Antennas</a>, <a href="/technical/radio-waves/">Radio waves</a> (decibels).</li>
+</ul>
+<!--/pu4:article-->
 <div class="ad-slot" aria-hidden="true"><small>Advertisement</small>
 <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2979531486195420" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
 <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>

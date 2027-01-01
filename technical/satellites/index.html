@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Working Amateur Satellites — Uplink, Downlink and Doppler</title>
-<meta name="description" content="How to work amateur radio satellites: uplink and downlink, transponders, tracking passes and correcting Doppler shift. A practical intro to ham satellites.">
+<title>Amateur Radio Satellites — How to Work FM and Linear Satellites | PU4FOS</title>
+<meta name="description" content="How to work amateur radio satellites: orbits and passes, Doppler shift on 2 m/70 cm, FM and linear transponders, equipment (Arrow antenna, handheld), pass prediction software, uplink/downlink rules and a first-contact checklist.">
+<meta name="keywords" content="amateur radio satellites, AMSAT, ISS, SO-50, AO-91, linear transponder, Doppler shift, satellite pass, Arrow antenna, Gpredict, QO-100, FM satellite, ham radio">
 <link rel="canonical" href="https://pu4fos.github.io/technical/satellites/">
 <link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/satellites/">
 <link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/satellites/">
@@ -15,18 +16,18 @@
 <meta name="theme-color" content="#090909">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PU4FOS">
-<meta property="og:title" content="Working Amateur Satellites — Uplink, Downlink and Doppler">
-<meta property="og:description" content="How to work amateur radio satellites: uplink and downlink, transponders, tracking passes and correcting Doppler shift. A practical intro to ham satellites.">
+<meta property="og:title" content="Amateur Radio Satellites — How to Work FM and Linear Satellites | PU4FOS">
+<meta property="og:description" content="How to work amateur radio satellites: orbits and passes, Doppler shift on 2 m/70 cm, FM and linear transponders, equipment (Arrow antenna, handheld), pass prediction software, uplink/downlink rules and a first-contact checklist.">
 <meta property="og:url" content="https://pu4fos.github.io/technical/satellites/">
-<meta property="og:image" content="https://pu4fos.github.io/assets/img/logo.png">
-<meta property="og:image:alt" content="PU4FOS">
+<meta property="og:image" content="https://pu4fos.github.io/assets/img/technical/satellites/satellites-doppler-effect.svg">
+<meta property="og:image:alt" content="Satellites">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="pt_BR">
 <meta property="og:locale:alternate" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Working Amateur Satellites — Uplink, Downlink and Doppler">
-<meta name="twitter:description" content="How to work amateur radio satellites: uplink and downlink, transponders, tracking passes and correcting Doppler shift. A practical intro to ham satellites.">
-<meta name="twitter:image" content="https://pu4fos.github.io/assets/img/logo.png">
+<meta name="twitter:title" content="Amateur Radio Satellites — How to Work FM and Linear Satellites | PU4FOS">
+<meta name="twitter:description" content="How to work amateur radio satellites: orbits and passes, Doppler shift on 2 m/70 cm, FM and linear transponders, equipment (Arrow antenna, handheld), pass prediction software, uplink/downlink rules and a first-contact checklist.">
+<meta name="twitter:image" content="https://pu4fos.github.io/assets/img/technical/satellites/satellites-doppler-effect.svg">
 <link rel="icon" type="image/png" href="/assets/img/logo.png">
 <link rel="apple-touch-icon" href="/assets/img/logo.png">
 <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -49,7 +50,8 @@
 <meta name="google-adsense-account" content="ca-pub-2979531486195420">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2979531486195420" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="/assets/css/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pu4fos.github.io/#website", "url": "https://pu4fos.github.io/", "name": "PU4FOS", "description": "Amateur radio station, tools and knowledge base by PU4FOS.", "inLanguage": "en"}, {"@type": "Person", "@id": "https://pu4fos.github.io/#person", "name": "Fernando (PU4FOS)", "jobTitle": "Amateur radio operator", "url": "https://pu4fos.github.io/", "address": {"@type": "PostalAddress", "addressLocality": "Belo Horizonte", "addressRegion": "MG", "addressCountry": "BR"}}, {"@type": "Article", "@id": "https://pu4fos.github.io/technical/satellites/#webpage", "url": "https://pu4fos.github.io/technical/satellites/", "name": "Working Amateur Satellites — Uplink, Downlink and Doppler", "description": "How to work amateur radio satellites: uplink and downlink, transponders, tracking passes and correcting Doppler shift. A practical intro to ham satellites.", "isPartOf": {"@id": "https://pu4fos.github.io/#website"}, "inLanguage": "en"}, {"@type": "Article", "headline": "Satellites", "description": "How to work amateur radio satellites: uplink and downlink, transponders, tracking passes and correcting Doppler shift. A practical intro to ham satellites.", "author": {"@id": "https://pu4fos.github.io/#person"}, "publisher": {"@id": "https://pu4fos.github.io/#person"}, "datePublished": "2026-03-01", "dateModified": "2026-03-01", "mainEntityOfPage": "https://pu4fos.github.io/technical/satellites/", "image": "https://pu4fos.github.io/assets/img/logo.png", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pu4fos.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Technical library", "item": "https://pu4fos.github.io/technical/"}, {"@type": "ListItem", "position": 3, "name": "Satellites", "item": "https://pu4fos.github.io/technical/satellites/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pu4fos.github.io/#website","url":"https://pu4fos.github.io/","name":"PU4FOS","description":"Amateur radio station, tools and knowledge base by PU4FOS.","inLanguage":"en"},{"@type":"Person","@id":"https://pu4fos.github.io/#person","name":"Fernando (PU4FOS)","jobTitle":"Amateur radio operator","url":"https://pu4fos.github.io/","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},{"@type":"Article","@id":"https://pu4fos.github.io/technical/satellites/#article","url":"https://pu4fos.github.io/technical/satellites/","headline":"Satellites","name":"Amateur Radio Satellites — How to Work FM and Linear Satellites | PU4FOS","description":"How to work amateur radio satellites: orbits and passes, Doppler shift on 2 m/70 cm, FM and linear transponders, equipment (Arrow antenna, handheld), pass prediction software, uplink/downlink rules and a first-contact checklist.","author":{"@id":"https://pu4fos.github.io/#person"},"publisher":{"@id":"https://pu4fos.github.io/#person"},"datePublished":"2026-03-01","dateModified":"2026-12-29","mainEntityOfPage":"https://pu4fos.github.io/technical/satellites/","image":"https://pu4fos.github.io/assets/img/technical/satellites/satellites-doppler-effect.svg","isPartOf":{"@id":"https://pu4fos.github.io/#website"},"inLanguage":"en","keywords":"amateur radio satellites, AMSAT, ISS, SO-50, AO-91, linear transponder, Doppler shift, satellite pass, Arrow antenna, Gpredict, QO-100, FM satellite, ham radio"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pu4fos.github.io/"},{"@type":"ListItem","position":2,"name":"Technical library","item":"https://pu4fos.github.io/technical/"},{"@type":"ListItem","position":3,"name":"Satellites","item":"https://pu4fos.github.io/technical/satellites/"}]}]}</script>
+
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -64,15 +66,72 @@
 </div>
 <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile"><a href="/">Home</a><a href="/tools/">Tools</a><a href="/technical/">Learn</a><a href="/glossary/">Glossary</a><a href="/history/">History</a><a href="/bibliography/">Books</a><a href="/about/">About</a></nav>
 </header>
-<nav class="crumb container" aria-label="Breadcrumb">You are here: <a href="/">Home</a> <span style="opacity:.5">/</span> <a href="/technical/">Technical library</a> <span style="opacity:.5">/</span> <span>Satellites</span></nav><main id="main"><section class="section"><div class="container prose"><h1>Satellites</h1>
-<p>You do not need a big station to talk through space. With a handheld, a small directional antenna and free tracking software, amateurs make contacts through <strong>satellites</strong> orbiting a few hundred kilometres up.</p>
-<figure><img src="/assets/img/svg/satellite.svg" alt="Satellite pass geometry and Doppler shift" loading="lazy" width="800" height="400"></figure>
-<h2>Uplink, downlink and transponders</h2>
-<p>A satellite listens on one band (the <strong>uplink</strong>) and retransmits on another (the <strong>downlink</strong>) — often 2 m up, 70 cm down, or the reverse. Its <strong>transponder</strong> relays a slice of spectrum so many stations can share the pass. Because uplink and downlink are on different bands, you transmit and receive at the same time (full duplex) and must hear your own downlink.</p>
-<h2>Tracking a pass</h2>
-<p>A low-orbit satellite is only in view for about 5–15 minutes. Software (or a phone app) predicts each pass — when it rises (<strong>AOS</strong>), where it will be highest, and when it sets (<strong>LOS</strong>). You point a small Yagi and follow it across the sky.</p>
-<h2>Correcting Doppler</h2>
-<p>Because the satellite races toward you and then away, its frequency appears to shift — the <strong>Doppler effect</strong>. On the downlink the signal starts high and slides lower through the pass; you continuously retune to stay locked on. Managing Doppler by hand, mid-conversation, is one of the small satisfactions of satellite work.</p>
+<nav class="crumb container" aria-label="Breadcrumb">You are here: <a href="/">Home</a> <span style="opacity:.5">/</span> <a href="/technical/">Technical library</a> <span style="opacity:.5">/</span> <span>Satellites</span></nav><main id="main"><section class="section"><div class="container prose"><!--pu4:article--><h1>Satellites</h1>
+<!--pu4:meta--><p class="article-meta">Last updated: <time datetime="2026-12-29">2026-12-29</time></p><!--/pu4:meta-->
+<!--pu4:toc--><nav class="toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#what-an-amateur-satellite-does">What an amateur satellite does</a></li><li><a href="#orbits-and-passes">Orbits and passes</a></li><li><a href="#doppler-shift">Doppler shift</a></li><li><a href="#equipment-for-a-first-contact">Equipment for a first contact</a></li><li><a href="#a-first-contact-checklist">A first contact: checklist</a></li><li><a href="#beyond-the-first-contact">Beyond the first contact</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></nav><!--/pu4:toc-->
+<p class="lead">Hams have been building and launching their own satellites since 1961 (OSCAR 1). Today dozens are in orbit, and with only a handheld radio and a small directional antenna, you can talk <em>through space</em> to hams a thousand kilometres away.</p>
+<h2 id="what-an-amateur-satellite-does">What an amateur satellite does</h2>
+<p>Most amateur satellites are <strong>repeaters in the sky</strong>. Your station sends a signal on the <em>uplink</em> frequency; the satellite receives it and retransmits it on a different <em>downlink</em> frequency, so that every station within its "footprint" can hear it. Because the satellite is some 400–800 km (LEO) above the Earth, the footprint covers a radius of 2 000–3 000 km. There are three main types:</p>
+<ul>
+<li><strong>FM voice repeaters</strong> (SO-50, AO-91 and similar): one conversation at a time, uplink on 2 m or 70 cm with a CTCSS tone, downlink on the other band. Beginners start here.</li>
+<li><strong>Linear transponders</strong> (SSB/CW; e.g. FO-29, RS-44, AO-7): a whole slice of spectrum (~30 kHz) is translated, so many QSOs happen simultaneously — as many as users fit.</li>
+<li><strong>Digipeaters, beacons and telemetry</strong>: packet/APRS satellites and CubeSats with telemetry that can be received and uploaded to a network of volunteers. The International Space Station (ISS) has an FM repeater and APRS digipeater in operation on and off, and occasional schools contacts.</li>
+</ul>
+<p>Some satellites (such as <strong>QO-100</strong>/Es'hail-2) are in <em>geostationary</em> orbit, 36 000 km up: always in the same place in the sky, with a 2.4 GHz uplink and a 10.5 GHz downlink — needing larger antennas but no tracking.</p>
+<h2 id="orbits-and-passes">Orbits and passes</h2>
+<p>Low-Earth-orbit (LEO) satellites circle the Earth in about <strong>90–100 minutes</strong>, so they go quickly: from the time it rises above your horizon until it sets, a pass lasts <strong>5–15 minutes</strong>. A given satellite passes over you only a few times per day, usually in clusters of 2–3 passes separated by about 100 minutes.</p>
+<p>The quality of a pass depends on its <strong>maximum elevation</strong>: a pass that goes nearly overhead (60–90°) is long and strong; one that barely grazes the horizon (5–10°) is short and weak. Predicting passes uses the satellite's orbital elements (<em>Keplerian elements or TLEs</em>), freely available from AMSAT or Celestrak and loaded in a tracking program.</p>
+<h3 id="tracking-software">Tracking software</h3>
+<ul>
+<li><strong>Gpredict</strong> (Windows, macOS, Linux) — free, with maps and pass lists.</li>
+<li><strong>Online:</strong> N2YO, AMSAT's pass predictors, and the AMSAT status page showing which satellites are active.</li>
+<li><strong>Mobile apps</strong> — such as SatPC32, Look4Sat or Heavens-Above for finding passes at the local location.</li>
+</ul>
+<p>Always enter your grid locator or coordinates correctly and update the TLEs at least weekly.</p>
+<h2 id="doppler-shift">Doppler shift</h2>
+<p>A satellite moves at about <strong>7.5 km/s</strong>. As it approaches, the received frequency is higher than the transmitted one; as it recedes, lower. This is the Doppler effect — the same that changes a siren's pitch.</p>
+<figure class="diagram"><img src="/assets/img/technical/satellites/satellites-doppler-effect.svg" alt="Diagram of a moving source emitting circular wavefronts that are compressed in front of the source and stretched behind it" width="1000" height="1000" loading="lazy"><figcaption>The Doppler effect: wave fronts are compressed ahead of a moving source (higher frequency) and stretched behind it (lower frequency).<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Doppler_effect.svg" target="_blank" rel="noopener">Pbroks13 · Public domain · Wikimedia Commons</a></span></figcaption></figure>
+<div class="formula">Δf ≈ f · (v<sub>radial</sub> / c)</div>
+<div class="callout"><p><strong>Example, 435 MHz (70 cm) downlink:</strong> at the horizon, the radial speed is about 7 km/s. Δf = 435 × 10<sup>6</sup> × 7 / 300 000 ≈ <strong>±10 kHz</strong>. On 145 MHz the shift is a third of that: ±3.3 kHz. During the pass the frequency swings smoothly from "high" to "low", passing through zero at the time of closest approach (TCA).</p></div>
+<p>For an FM signal that is 25 kHz wide a 70 cm shift of ±10 kHz matters a lot, so you have to retune in steps of 5 kHz. Recommended practice: <strong>fix the uplink</strong> (or adjust it in steps) and tune the downlink; many modern radios (IC-705, FT-991A, IC-9700, etc.) and programs like Gpredict can do it automatically (CAT control).</p>
+<p>On a linear transponder the usual practice is to <em>correct the uplink</em> so that your own signal returns on the frequency you want, and listen on the fixed downlink.</p>
+<h2 id="equipment-for-a-first-contact">Equipment for a first contact</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Item</th><th>Recommendation</th></tr></thead>
+<tbody>
+<tr><td>Radio</td><td>A dual-band FM handheld (VHF/UHF) with 5 W. Ideally one that can receive on one band while transmitting on the other (full duplex); otherwise use two radios, one for TX and one for RX.</td></tr>
+<tr><td>Antenna</td><td>A dual-band hand-held Yagi (e.g. the <strong>Arrow</strong> 146/437 type or the Elk) with 6–7 dBi gain. Point it at the satellite and rotate it slightly to fight fading. A rubber-duck antenna can sometimes hear strong satellites such as the ISS on a high pass, but rarely works for transmitting.</td></tr>
+<tr><td>Headphones</td><td>Essential to avoid audio feedback: you hear your own signal ≈ 0.5 s delayed from the satellite.</td></tr>
+<tr><td>Software</td><td>Gpredict or an app for passes, plus a list of uplink/downlink frequencies and tone (CTCSS).</td></tr>
+<tr><td>Location</td><td>Open view of the sky, especially low towards the horizon; avoid metal roofs and buildings nearby.</td></tr>
+</tbody></table></div>
+<p>Transmit power: <strong>5 W is plenty</strong>. If the satellite is already overloaded with strong signals, extra power does not help — the repeater is sensitive and transmitting too hard simply blocks the others ("the satellite is not a DX band").</p>
+<h2 id="a-first-contact-checklist">A first contact: checklist</h2>
+<ol>
+<li>Choose a satellite that is <strong>active</strong> (check the AMSAT status page) and a pass with a high elevation (≥ 30°) in daytime or at a comfortable hour.</li>
+<li>Program the frequencies in your radio (memory channels for Doppler steps: for example SO-50 uplink 145.850 MHz + 67 Hz CTCSS, downlink 436.795 MHz — always check current values in AMSAT).</li>
+<li>Go outside 5 minutes early, open the software and prepare the antenna — pointing it using the azimuth/elevation of the program.</li>
+<li><strong>Listen first</strong>: you'll hear other stations calling their "callsign + grid". A short call is the standard: <em>"PU4FOS, GG66"</em> (callsign and locator). Do not call CQ.</li>
+<li>Exchange callsign and grid square, then "73" — passes are short and many stations are waiting. Log time (UTC), satellite, callsign and grid.</li>
+<li>Confirm via LoTW or QSL cards, and look at the satellite awards (e.g. WAS, VUCC).</li>
+</ol>
+<div class="callout warn"><p>Check the <strong>current operating rules</strong> for each satellite: some are in "FM mode" only on certain days or limited to emergencies; the ISS station is only active when the crew switches it on. Never transmit on the downlink frequency of a satellite, and don't use the uplink to transmit if you cannot hear the downlink.</p></div>
+<h2 id="beyond-the-first-contact">Beyond the first contact</h2>
+<ul>
+<li><strong>Linear satellites</strong> with an SSB radio and a Yagi for each band; a few watts are enough.</li>
+<li><strong>Receive-only</strong>: weather satellites (NOAA APT/Meteor LRPT on 137 MHz) with an RTL-SDR and a V-dipole, or amateur CubeSat telemetry.</li>
+<li><strong>Build</strong> a CubeSat ground station or take part in educational projects through AMSAT and the IARU satellite coordination.</li>
+<li><strong>EME (Earth–Moon–Earth)</strong>: the Moon as a passive reflector; it needs large antennas but no satellite.</li>
+</ul>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>A satellite is a repeater in the sky; LEO passes are 5–15 min long.</li>
+<li>Doppler shift of about ±10 kHz on 70 cm must be compensated.</li>
+<li>A dual-band handheld, a small Yagi and tracking software are enough for FM satellites.</li>
+<li>Be brief: callsign + grid. Step back for stations with weaker signals.</li>
+<li>Related topics: <a href="/technical/antennas/">Antennas</a> (Yagi, polarization), <a href="/technical/modes/">Modes</a> (FM, SSB).</li>
+</ul>
+<!--/pu4:article-->
 <div class="ad-slot" aria-hidden="true"><small>Advertisement</small>
 <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2979531486195420" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
 <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>

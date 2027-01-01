@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Antenna Basics — Dipoles, Verticals, Gain and Radiation</title>
-<meta name="description" content="Antenna fundamentals for hams: the half-wave dipole, verticals and beams, what antenna gain really means, polarization and why height matters. A practical">
+<title>Ham Radio Antennas — Dipole, Vertical, Yagi, Gain, Polarization and Height | PU4FOS</title>
+<meta name="description" content="Practical antenna theory for hams: the half-wave dipole and its length formula, ground-plane verticals, Yagi beams, dBi vs dBd gain, radiation patterns, polarization, height, baluns and safety.">
+<meta name="keywords" content="antenna, dipole, half-wave dipole, vertical antenna, ground plane, Yagi, antenna gain, dBi, dBd, polarization, radiation pattern, balun, ham radio antennas">
 <link rel="canonical" href="https://pu4fos.github.io/technical/antennas/">
 <link rel="alternate" hreflang="en" href="https://pu4fos.github.io/technical/antennas/">
 <link rel="alternate" hreflang="pt-br" href="https://pu4fos.github.io/pt/technical/antennas/">
@@ -15,18 +16,18 @@
 <meta name="theme-color" content="#090909">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="PU4FOS">
-<meta property="og:title" content="Antenna Basics — Dipoles, Verticals, Gain and Radiation">
-<meta property="og:description" content="Antenna fundamentals for hams: the half-wave dipole, verticals and beams, what antenna gain really means, polarization and why height matters. A practical">
+<meta property="og:title" content="Ham Radio Antennas — Dipole, Vertical, Yagi, Gain, Polarization and Height | PU4FOS">
+<meta property="og:description" content="Practical antenna theory for hams: the half-wave dipole and its length formula, ground-plane verticals, Yagi beams, dBi vs dBd gain, radiation patterns, polarization, height, baluns and safety.">
 <meta property="og:url" content="https://pu4fos.github.io/technical/antennas/">
-<meta property="og:image" content="https://pu4fos.github.io/assets/img/logo.png">
-<meta property="og:image:alt" content="PU4FOS">
+<meta property="og:image" content="https://pu4fos.github.io/assets/img/technical/antennas/antennas-dipole-standing-wave.gif">
+<meta property="og:image:alt" content="Antennas">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="pt_BR">
 <meta property="og:locale:alternate" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Antenna Basics — Dipoles, Verticals, Gain and Radiation">
-<meta name="twitter:description" content="Antenna fundamentals for hams: the half-wave dipole, verticals and beams, what antenna gain really means, polarization and why height matters. A practical">
-<meta name="twitter:image" content="https://pu4fos.github.io/assets/img/logo.png">
+<meta name="twitter:title" content="Ham Radio Antennas — Dipole, Vertical, Yagi, Gain, Polarization and Height | PU4FOS">
+<meta name="twitter:description" content="Practical antenna theory for hams: the half-wave dipole and its length formula, ground-plane verticals, Yagi beams, dBi vs dBd gain, radiation patterns, polarization, height, baluns and safety.">
+<meta name="twitter:image" content="https://pu4fos.github.io/assets/img/technical/antennas/antennas-dipole-standing-wave.gif">
 <link rel="icon" type="image/png" href="/assets/img/logo.png">
 <link rel="apple-touch-icon" href="/assets/img/logo.png">
 <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -49,7 +50,8 @@
 <meta name="google-adsense-account" content="ca-pub-2979531486195420">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2979531486195420" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="/assets/css/style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://pu4fos.github.io/#website", "url": "https://pu4fos.github.io/", "name": "PU4FOS", "description": "Amateur radio station, tools and knowledge base by PU4FOS.", "inLanguage": "en"}, {"@type": "Person", "@id": "https://pu4fos.github.io/#person", "name": "Fernando (PU4FOS)", "jobTitle": "Amateur radio operator", "url": "https://pu4fos.github.io/", "address": {"@type": "PostalAddress", "addressLocality": "Belo Horizonte", "addressRegion": "MG", "addressCountry": "BR"}}, {"@type": "Article", "@id": "https://pu4fos.github.io/technical/antennas/#webpage", "url": "https://pu4fos.github.io/technical/antennas/", "name": "Antenna Basics — Dipoles, Verticals, Gain and Radiation", "description": "Antenna fundamentals for hams: the half-wave dipole, verticals and beams, what antenna gain really means, polarization and why height matters. A practical", "isPartOf": {"@id": "https://pu4fos.github.io/#website"}, "inLanguage": "en"}, {"@type": "Article", "headline": "Antennas", "description": "Antenna fundamentals for hams: the half-wave dipole, verticals and beams, what antenna gain really means, polarization and why height matters. A practical", "author": {"@id": "https://pu4fos.github.io/#person"}, "publisher": {"@id": "https://pu4fos.github.io/#person"}, "datePublished": "2026-03-01", "dateModified": "2026-03-01", "mainEntityOfPage": "https://pu4fos.github.io/technical/antennas/", "image": "https://pu4fos.github.io/assets/img/logo.png", "inLanguage": "en"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://pu4fos.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Technical library", "item": "https://pu4fos.github.io/technical/"}, {"@type": "ListItem", "position": 3, "name": "Antennas", "item": "https://pu4fos.github.io/technical/antennas/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://pu4fos.github.io/#website","url":"https://pu4fos.github.io/","name":"PU4FOS","description":"Amateur radio station, tools and knowledge base by PU4FOS.","inLanguage":"en"},{"@type":"Person","@id":"https://pu4fos.github.io/#person","name":"Fernando (PU4FOS)","jobTitle":"Amateur radio operator","url":"https://pu4fos.github.io/","address":{"@type":"PostalAddress","addressLocality":"Belo Horizonte","addressRegion":"MG","addressCountry":"BR"}},{"@type":"Article","@id":"https://pu4fos.github.io/technical/antennas/#article","url":"https://pu4fos.github.io/technical/antennas/","headline":"Antennas","name":"Ham Radio Antennas — Dipole, Vertical, Yagi, Gain, Polarization and Height | PU4FOS","description":"Practical antenna theory for hams: the half-wave dipole and its length formula, ground-plane verticals, Yagi beams, dBi vs dBd gain, radiation patterns, polarization, height, baluns and safety.","author":{"@id":"https://pu4fos.github.io/#person"},"publisher":{"@id":"https://pu4fos.github.io/#person"},"datePublished":"2026-03-01","dateModified":"2026-12-29","mainEntityOfPage":"https://pu4fos.github.io/technical/antennas/","image":"https://pu4fos.github.io/assets/img/technical/antennas/antennas-dipole-standing-wave.gif","isPartOf":{"@id":"https://pu4fos.github.io/#website"},"inLanguage":"en","keywords":"antenna, dipole, half-wave dipole, vertical antenna, ground plane, Yagi, antenna gain, dBi, dBd, polarization, radiation pattern, balun, ham radio antennas"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pu4fos.github.io/"},{"@type":"ListItem","position":2,"name":"Technical library","item":"https://pu4fos.github.io/technical/"},{"@type":"ListItem","position":3,"name":"Antennas","item":"https://pu4fos.github.io/technical/antennas/"}]}]}</script>
+
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -64,15 +66,103 @@
 </div>
 <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile"><a href="/">Home</a><a href="/tools/">Tools</a><a href="/technical/">Learn</a><a href="/glossary/">Glossary</a><a href="/history/">History</a><a href="/bibliography/">Books</a><a href="/about/">About</a></nav>
 </header>
-<nav class="crumb container" aria-label="Breadcrumb">You are here: <a href="/">Home</a> <span style="opacity:.5">/</span> <a href="/technical/">Technical library</a> <span style="opacity:.5">/</span> <span>Antennas</span></nav><main id="main"><section class="section"><div class="container prose"><h1>Antennas</h1>
-<p>The antenna is the most important part of any station. A good antenna with a modest radio beats an expensive radio with a poor antenna every time — it is where your signal actually becomes a radio wave.</p>
-<figure><img src="/assets/img/svg/dipole.svg" alt="Half-wave dipole antenna diagram" loading="lazy" width="800" height="300"></figure>
-<h2>The half-wave dipole</h2>
-<p>The dipole is the reference antenna: a wire cut to about half a wavelength, fed in the middle. Its length in metres is roughly <strong>143 ÷ frequency (MHz)</strong>. Simple, cheap and effective, it radiates best broadside to the wire and is the honest starting point for understanding every other antenna.</p>
-<h2>Verticals and beams</h2>
-<p>A <strong>vertical</strong> radiates equally in all horizontal directions (omnidirectional) and needs a ground or radials; it is popular where space is tight and for low-angle DX. A <strong>Yagi beam</strong> adds parasitic elements to focus energy in one direction, giving <strong>gain</strong> and rejecting noise from other directions — at the cost of size and a rotator.</p>
-<h2>Gain, polarization and height</h2>
-<p><strong>Gain</strong> is not free power; it is focusing — concentrating radiation where you want it, measured in dBi or dBd. <strong>Polarization</strong> (vertical or horizontal) should usually match between stations on VHF/UHF. And <strong>height</strong> matters enormously: raising an antenna clears obstacles and lowers the radiation angle, often doing more for your signal than more power ever could.</p>
+<nav class="crumb container" aria-label="Breadcrumb">You are here: <a href="/">Home</a> <span style="opacity:.5">/</span> <a href="/technical/">Technical library</a> <span style="opacity:.5">/</span> <span>Antennas</span></nav><main id="main"><section class="section"><div class="container prose"><!--pu4:article--><h1>Antennas</h1>
+<!--pu4:meta--><p class="article-meta">Last updated: <time datetime="2026-12-29">2026-12-29</time></p><!--/pu4:meta-->
+<!--pu4:toc--><nav class="toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#how-an-antenna-works">How an antenna works</a></li><li><a href="#the-half-wave-dipole">The half-wave dipole</a></li><li><a href="#verticals-and-the-ground-plane">Verticals and the ground plane</a></li><li><a href="#beams-the-yagi-uda">Beams: the Yagi-Uda</a></li><li><a href="#gain-decibels-and-erp">Gain, decibels and ERP</a></li><li><a href="#polarization">Polarization</a></li><li><a href="#height-the-ground-and-take-off-angle">Height, the ground and take-off angle</a></li><li><a href="#comparison-of-common-antennas">Comparison of common antennas</a></li><li><a href="#balun-feedline-and-common-mode-current">Balun, feedline and common-mode current</a></li><li><a href="#practical-tips">Practical tips</a></li><li><a href="#key-takeaways">Key takeaways</a></li></ol></nav><!--/pu4:toc-->
+<p class="lead">The antenna is the most important part of any station. A modest radio with a good antenna beats an expensive radio with a poor one, every time: the antenna is where your signal finally <em>becomes</em> a radio wave — and where incoming waves become signal again.</p>
+<h2 id="how-an-antenna-works">How an antenna works</h2>
+<p>An antenna is a conductor arranged so that the current flowing in it launches an electromagnetic wave (and the reverse). It is most effective when it is <strong>resonant</strong>: when its electrical length matches a simple fraction of the wavelength, the current and voltage reflect at the ends and reinforce each other, forming a <em>standing wave</em> — exactly like a guitar string vibrating at its fundamental. The animation shows this on the simplest antenna of all, the half-wave dipole: the current (blue) is largest at the centre where the radio is connected and zero at the ends, while the voltage (red) is the opposite.</p>
+<figure class="diagram"><img src="/assets/img/technical/antennas/antennas-dipole-standing-wave.gif" alt="Animation of a half-wave dipole showing the standing wave of current as blue bars largest at the centre and voltage as red bars largest at the two ends" width="682" height="316" loading="lazy"><figcaption>Standing waves on a half-wave dipole: current (blue) is maximum at the centre, voltage (red) at the tips.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Dipole_antenna_standing_waves_animation_6_-_5fps.gif" target="_blank" rel="noopener">Chetvorno · CC0 · Wikimedia Commons</a></span></figcaption></figure>
+<h2 id="the-half-wave-dipole">The half-wave dipole</h2>
+<p>Two equal wires, each about a quarter of a wavelength long, fed at the centre: the dipole is the reference antenna of the hobby, simple to build and surprisingly effective. Because the signal travels slightly slower in a real wire than in free space (end effect, wire thickness), the practical length is a little shorter than a true half wave:</p>
+<div class="formula">Total length (m) ≈ 142.5 / f (MHz)   |   each leg ≈ 71.25 / f (MHz)</div>
+<div class="callout"><p><strong>Examples</strong></p>
+<ul>
+<li>7.100 MHz (40 m): 142.5 / 7.1 ≈ <strong>20.1 m</strong> in total, 10.04 m per leg.</li>
+<li>14.200 MHz (20 m): ≈ <strong>10.0 m</strong> in total, 5.0 m per leg.</li>
+<li>145.000 MHz (2 m): ≈ <strong>0.98 m</strong> in total, 49 cm per leg.</li>
+</ul>
+<p>Always cut a little long and trim while measuring the SWR with an analyzer — the exact resonance depends on height, nearby objects and the wire. The <a href="/calculators/dipole/">dipole calculator</a> does the arithmetic for you.</p></div>
+<figure class="diagram"><img src="/assets/img/technical/antennas/antennas-dipole-impedance.svg" alt="Graph of the resistance and reactance at the feed point of a dipole as its length changes, showing resonance near half a wavelength" width="640" height="640" loading="lazy"><figcaption>The feed-point impedance of a dipole versus its length: at resonance (reactance zero) the resistance is close to 73 ohms in free space.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Dipole_antenna_impedance.svg" target="_blank" rel="noopener">Mysid · Public domain · Wikimedia Commons</a></span></figcaption></figure>
+<p><strong>Impedance.</strong> In free space the centre of a resonant dipole presents about 73 Ω; at practical heights above real ground it is typically 50–75 Ω — a fortunate match for 50 Ω coax (see <a href="/technical/swr-feedlines/">SWR &amp; feedlines</a>).</p>
+<p><strong>Pattern.</strong> A horizontal dipole radiates like a doughnut around the wire: strongest <em>broadside</em> (perpendicular to the wire), with deep nulls off the ends. Orient it so that the broadside points toward the region you want to work.</p>
+<figure class="diagram"><img src="/assets/img/technical/antennas/antennas-dipole-4-frames.png" alt="Four frames of an animation showing the electric field of a transmitting dipole forming and detaching as a radio wave over one cycle" width="816" height="636" loading="lazy"><figcaption>One cycle of radiation from a dipole: the field is strongest at right angles to the antenna and zero along its axis.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Dipole-antenna-4-frames-summary.png" target="_blank" rel="noopener">Chetvorno · CC0 · Wikimedia Commons</a></span></figcaption></figure>
+<h3 id="dipole-variations">Dipole variations</h3>
+<ul>
+<li><strong>Inverted V</strong> — centre high on a single mast, legs sloping down. Needs one support, shortens the required span, resonates a few percent lower (trim about 3–5 %) and gives a more omnidirectional pattern; the impedance drops towards 50 Ω.</li>
+<li><strong>Fan / multiband dipole</strong> — several dipoles for different bands sharing one feed point.</li>
+<li><strong>Folded dipole</strong> — impedance ≈ 300 Ω, wide bandwidth; common in FM broadcast and as the driven element of Yagis.</li>
+<li><strong>Off-centre-fed (OCF)</strong> — works on several harmonically related bands with a 4:1 balun.</li>
+</ul>
+<h2 id="verticals-and-the-ground-plane">Verticals and the ground plane</h2>
+<p>A <strong>quarter-wave vertical</strong> is half a dipole standing on a conductive surface; the ground (or a set of radials) acts as the missing half. Length ≈ <strong>71.25 / f (MHz)</strong> metres.</p>
+<figure class="diagram sm"><img src="/assets/img/technical/antennas/antennas-ground-plane.svg" alt="Diagram of a ground-plane antenna: a vertical quarter-wave element over radials, fed by coaxial cable" width="276" height="451" loading="lazy"><figcaption>A ground-plane antenna: a vertical quarter-wave element with quarter-wave radials forming the artificial ground.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Ground_plane_antenna_diagram.svg" target="_blank" rel="noopener">Chetvorno · CC0 · Wikimedia Commons</a></span></figcaption></figure>
+<ul>
+<li><strong>Omnidirectional</strong> in azimuth and vertically polarized, with a low take-off angle — good for DX on 160–40 m and for VHF repeaters.</li>
+<li><strong>The radials matter.</strong> A vertical with poor ground loses a large part of the power as heat. On HF, 16 or more radials of a quarter wave on or just above the ground are a sensible target; elevated verticals need only 2–4 resonant radials.</li>
+<li><strong>Feed impedance</strong> ≈ 36 Ω with horizontal radials; ≈ 50 Ω if the radials droop 45° — a convenient way to match coax with no tuner.</li>
+<li>Typical <strong>weak points</strong>: picks up more man-made noise than a horizontal antenna, and is sensitive to metal nearby.</li>
+</ul>
+<h2 id="beams-the-yagi-uda">Beams: the Yagi-Uda</h2>
+<p>A <strong>Yagi</strong> adds <em>parasitic elements</em> — conductors not connected to the radio — to a driven dipole. A slightly longer <strong>reflector</strong> behind and one or more slightly shorter <strong>directors</strong> in front induce currents that phase-shift the radiation so that it adds up in the forward direction and cancels backwards.</p>
+<figure class="diagram"><img src="/assets/img/technical/antennas/antennas-yagi.svg" alt="Schematic of a Yagi-Uda antenna with a driven dipole and parasitic elements" width="512" height="349" loading="lazy"><figcaption>Operation of a Yagi-Uda antenna: the parasitic elements re-radiate with a phase shift that shapes the pattern toward the front.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Yagi_en.svg" target="_blank" rel="noopener">Cmglee · CC BY-SA 3.0 · Wikimedia Commons</a></span></figcaption></figure>
+<p>Typical performance (the numbers are indicative): a 3-element Yagi gives about 7–8 dBi, a 5-element about 10–11 dBi, with 20–25 dB front-to-back ratio. The price is a narrower beamwidth (you must point the antenna), mechanical weight and a rotator. On VHF/UHF, a small handheld Yagi (such as the popular "Arrow" type) makes satellite work possible (see <a href="/technical/satellites/">Satellites</a>).</p>
+<h2 id="gain-decibels-and-erp">Gain, decibels and ERP</h2>
+<p><strong>Gain is not free power; it is focusing.</strong> Take the 100 W from your transmitter and squeeze it toward one direction: the signal there is stronger than from a source radiating equally in all directions — at the cost of being weaker elsewhere. Gain is a ratio in decibels (see <a href="/technical/radio-waves/">Radio waves</a>) relative to a reference:</p>
+<ul>
+<li><strong>dBi</strong> — relative to an <em>isotropic</em> radiator (a theoretical point source radiating equally in all directions).</li>
+<li><strong>dBd</strong> — relative to a half-wave dipole. Since the dipole has 2.15 dBi: <strong>dBi = dBd + 2.15</strong>.</li>
+</ul>
+<div class="formula">EIRP = P<sub>TX</sub> − L<sub>feed</sub> + G<sub>ant</sub> (dBi)</div>
+<p>Example: 100 W (50 dBm) − 2 dB of cable loss + 9 dBi = 57 dBm ≈ <strong>500 W EIRP</strong> in the main beam direction. <strong>Note</strong> that gain works both ways: the same antenna improves reception by the same number of dB — and improves the signal-to-<em>noise</em> ratio by rejecting noise from the sides.</p>
+<h2 id="polarization">Polarization</h2>
+<p>The polarization is the orientation of the electric field radiated by the antenna.</p>
+<figure class="diagram sm"><img src="/assets/img/technical/antennas/antennas-polarization-linear.svg" alt="Diagram of a linearly polarized electromagnetic wave with the electric field oscillating in a single plane" width="250" height="625" loading="lazy"><figcaption>In linear polarization the electric field oscillates in a single plane — vertical or horizontal in antenna terms.<span class="credit"><a href="https://commons.wikimedia.org/wiki/File:Polarisation_(Linear).svg" target="_blank" rel="noopener">Inductiveload · Public domain · Wikimedia Commons</a></span></figcaption></figure>
+<ul>
+<li><strong>Vertical</strong> — vertical wires, whips and verticals. Standard for FM repeaters and handhelds.</li>
+<li><strong>Horizontal</strong> — dipoles and beams parallel to the ground. Standard for weak-signal VHF/UHF (SSB, CW, FT8) and generally quieter.</li>
+<li><strong>Circular</strong> — the field rotates; right- or left-hand. Used for satellites because the satellite's orientation constantly changes.</li>
+</ul>
+<p>On a line-of-sight path, <em>crossed</em> polarization (one vertical, one horizontal) loses 20 dB or more. A circular antenna working with a linear one loses 3 dB regardless of orientation. On HF, reflections in the ionosphere scramble the polarization, so the choice matters much less.</p>
+<h2 id="height-the-ground-and-take-off-angle">Height, the ground and take-off angle</h2>
+<p>A horizontal antenna's radiation pattern in the <em>vertical</em> plane depends on its height above ground, because the ground reflects the wave:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Height of a horizontal dipole</th><th>Main lobe elevation</th><th>Good for</th></tr></thead>
+<tbody>
+<tr><td>0.1 – 0.25 λ</td><td>High angle (45–90°)</td><td>NVIS, regional contacts up to ~500 km</td></tr>
+<tr><td>0.5 λ</td><td>≈ 30°</td><td>Mixed range</td></tr>
+<tr><td>1 λ or more</td><td>≈ 15° and lower lobes</td><td>DX</td></tr>
+</tbody></table></div>
+<p>On 20 m (λ ≈ 21 m) a dipole at 10 m is already "half a wave" high; on 40 m the same height is only 0.25 λ — a good NVIS antenna but weak for DX. On VHF and UHF, a few metres is many wavelengths, and clearing obstacles matters even more: raising the antenna above the roofline often gives more improvement than any power amplifier.</p>
+<h2 id="comparison-of-common-antennas">Comparison of common antennas</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Antenna</th><th>Typical gain</th><th>Pattern</th><th>Pros</th><th>Cons</th></tr></thead>
+<tbody>
+<tr><td>Half-wave dipole</td><td>2.15 dBi</td><td>Bidirectional (figure-8 in plan)</td><td>Cheap, balanced, quiet</td><td>Needs two supports; one band</td></tr>
+<tr><td>Inverted V</td><td>≈ 1–2 dBi</td><td>Quasi-omni</td><td>One support, ~50 Ω</td><td>Slightly lower gain</td></tr>
+<tr><td>Quarter-wave vertical</td><td>≈ 0–5 dBi (ground-dependent)</td><td>Omnidirectional</td><td>Low angle, small footprint</td><td>Radials; noise pickup</td></tr>
+<tr><td>3-element Yagi</td><td>7–8 dBi</td><td>Directional</td><td>Gain plus rejection of noise from the sides</td><td>Rotator, mast, wind load</td></tr>
+<tr><td>5/8 λ vertical (VHF)</td><td>≈ 3–5 dBi</td><td>Omnidirectional</td><td>More gain at low angles than a ¼ λ</td><td>Matching network needed</td></tr>
+</tbody></table></div>
+<h2 id="balun-feedline-and-common-mode-current">Balun, feedline and common-mode current</h2>
+<p>A dipole is <em>balanced</em> but coax is <em>unbalanced</em>. Connecting them directly lets current flow on the outside of the coax shield — turning your feedline into part of the antenna, distorting the pattern, bringing RF into the shack and picking up noise. A <strong>balun</strong> (1:1 current balun, or a choke of ferrite beads / several turns of coax) at the feed point prevents this. A 4:1 or 9:1 transformer is used for matching high-impedance antennas. More on this in <a href="/technical/swr-feedlines/">SWR &amp; feedlines</a>.</p>
+<h2 id="practical-tips">Practical tips</h2>
+<ul>
+<li><strong>Go up, and away from noise.</strong> Keep the antenna away from switching power supplies, LED lighting and other electronics.</li>
+<li><strong>Use the right wire.</strong> Insulated copper-clad steel or stranded copper; avoid cheap aluminium that corrodes. Use proper end insulators and a centre support that relieves the strain on the coax.</li>
+<li><strong>Measure.</strong> A cheap antenna analyzer or NanoVNA gives you the resonant frequency and impedance; trim from there.</li>
+<li><strong>Ground and lightning.</strong> A mast needs a proper earth connection; disconnect and ground the coax outside during storms.</li>
+</ul>
+<div class="callout warn"><p><strong>Safety first.</strong> Never install an antenna where it can fall on, or be blown or lowered into, overhead power lines — it is the most common fatal accident in the hobby. Keep at least the height of the mast plus a generous margin away from any line, never work on a mast alone, and respect the RF-exposure limits when running high power close to people.</p></div>
+<h2 id="key-takeaways">Key takeaways</h2>
+<ul>
+<li>Antenna length scales with wavelength: dipole ≈ 142.5 / f(MHz) metres; quarter-wave vertical ≈ 71.25 / f(MHz).</li>
+<li>Gain is focusing: dBi = dBd + 2.15; a beam helps both transmitting and receiving.</li>
+<li>Match polarization on VHF/UHF; use circular for satellites.</li>
+<li>Height and ground quality often matter more than power.</li>
+<li>Prevent common-mode current with a choke/balun. Then verify the match: <a href="/technical/swr-feedlines/">SWR &amp; feedlines</a>.</li>
+</ul>
+<!--/pu4:article-->
 <div class="ad-slot" aria-hidden="true"><small>Advertisement</small>
 <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-2979531486195420" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
 <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
