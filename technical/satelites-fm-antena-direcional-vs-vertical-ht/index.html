@@ -68,7 +68,7 @@
 </header>
 <nav class="crumb container" aria-label="Breadcrumb">You are here: <a href="/">Home</a> <span style="opacity:.5">/</span> <a href="/technical/">Technical library</a> <span style="opacity:.5">/</span> <span>FM Satellites: Directional Antenna or the HT Whip?</span></nav><main id="main"><section class="section"><div class="container prose"><!--pu4:article--><h1>FM Satellites: Directional Antenna or the HT Whip?</h1>
 <!--pu4:meta--><p class="article-meta">Last updated: <time datetime="2027-01-01">2027-01-01</time></p><!--/pu4:meta-->
-<!--pu4:toc--><nav class="toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#the-question-and-the-short-answer">The question and the short answer</a></li><li><a href="#how-an-fm-satellite-works">How an FM satellite works</a></li><li><a href="#ht-whip-handheld-yagi-and-fixed-antennas">HT whip, handheld Yagi and fixed antennas</a></li><li><a href="#radiation-pattern-where-each-antenna-listens">Radiation pattern: where each antenna &quot;listens&quot;</a></li><li><a href="#what-about-city-noise">What about city noise?</a></li><li><a href="#polarization-the-point-that-surprises-people-most">Polarization: the point that surprises people most</a></li><li><a href="#antenna-science-without-the-equations">Antenna science, without the equations</a></li><li><a href="#mmana-gal-the-bench-laboratory">MMANA-GAL: the bench laboratory</a></li><li><a href="#py4zbz-antennas">PY4ZBZ antennas</a></li><li><a href="#pu4fos-s-antenna-crossed-owa-2-elements-on-vhf-and-4-on-uhf">PU4FOS&#039;s antenna: crossed OWA, 2 elements on VHF and 4 on UHF</a></li><li><a href="#how-to-test-it-in-your-city">How to test it in your city</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#sources-and-further-reading">Sources and further reading</a></li></ol></nav><!--/pu4:toc-->
+<!--pu4:toc--><nav class="toc" aria-label="In this article"><strong>In this article</strong><ol><li><a href="#the-question-and-the-short-answer">The question and the short answer</a></li><li><a href="#how-an-fm-satellite-works">How an FM satellite works</a></li><li><a href="#ht-whip-handheld-yagi-and-fixed-antennas">HT whip, handheld Yagi and fixed antennas</a></li><li><a href="#radiation-pattern-where-each-antenna-listens">Radiation pattern: where each antenna &quot;listens&quot;</a></li><li><a href="#what-about-city-noise">What about city noise?</a></li><li><a href="#polarization-the-point-that-surprises-people-most">Polarization: the point that surprises people most</a></li><li><a href="#antenna-science-without-the-equations">Antenna science, without the equations</a></li><li><a href="#mmana-gal-the-bench-laboratory">MMANA-GAL: the bench laboratory</a></li><li><a href="#py4zbz-antennas">PY4ZBZ antennas</a></li><li><a href="#pu4fos-s-antenna-crossed-owa-2-elements-on-vhf-and-4-on-uhf">PU4FOS&#039;s antenna: crossed OWA, 2 elements on VHF and 4 on UHF</a></li><li><a href="#full-duplex-the-two-radios-and-the-diplexer">Full duplex: the two radios and the diplexer</a></li><li><a href="#how-to-test-it-in-your-city">How to test it in your city</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#sources-and-further-reading">Sources and further reading</a></li></ol></nav><!--/pu4:toc-->
 <h2 id="the-question-and-the-short-answer">The question and the short answer</h2>
 <p>Most people start on FM satellites with what they already own: the handheld and its rubber duck. It works, especially on high passes, and that is why so many hams get hooked this way. In a city, though, with switching supplies, LEDs, reflecting buildings and a neighbor's electronics, a question appears: does a directional antenna hear less noise and interference than the HT whip?</p>
 <p>The short answer is yes, <strong>when it is well pointed</strong>. The honest answer has three caveats: directional gain only helps if you keep the beam on the satellite, polarization changes what you hear, and urban noise does not come from one side only. The infographic below sums up the idea. The rest of this page explains what sits behind it and where it simplifies.</p>
@@ -136,20 +136,20 @@
 <div class="table-wrap"><table><thead><tr><th>Frequency</th><th>R (Ω)</th><th>jX (Ω)</th><th>SWR</th><th>Gain (dBd)</th><th>Gain (dBi)</th><th>F/B (dB)</th></tr></thead><tbody><tr><td>436.8 MHz (UHF)</td><td>48.18</td><td>-3.40</td><td>1.08</td><td>7.36</td><td>9.51</td><td>13.1</td></tr><tr><td>145.85 MHz (VHF)</td><td>49.17</td><td>-0.49</td><td>1.02</td><td>4.34</td><td>6.49</td><td>8.07</td></tr></tbody></table></div>
 <p>Quick reading: both bands match 50 Ω almost perfectly, UHF gives 9.5 dBi with four elements and VHF gives 6.5 dBi with two, and F/B is better on UHF. It is not a record-breaker, it is a good balance of size, gain and ease of pointing. With 6.5 dBi, the VHF beam tends to be wider, which forgives pointing errors; on UHF it narrows.</p>
 <p>The design frequencies, 145.85 and 436.8 MHz, are the SO-50's: 145.85 MHz is the uplink and 436.8 MHz the downlink.</p>
-<h3 id="full-duplex-the-two-radios-and-the-diplexer">Full duplex: the two radios and the diplexer</h3>
-<pre><code>My station uses two radios: one transmits while the other receives continuously.
-</code></pre>
-<ul><li><code>The UV-K5(8), from Quansheng, goes straight to the OWA's VHF port. It is the radio that transmits the VHF uplink.
-</code></li></ul>
-<ul><li><code>The KG-UV9D Plus, from Wouxun, is the radio that receives UHF while I transmit on VHF.
-</code></li></ul>
-<ul><li><code>At the UHF radio's input sits a 10 W micro-diplexer used only as a receive filter, connected the unusual way round: the diplexer's UHF port goes to the radio and its "radio" port goes to the antenna's UHF cable.
-</code></li></ul>
-<ul><li><code>The diplexer's VHF port carries a 50 Ω dummy load.
-</code></li></ul>
-<pre><code>
-Why this arrangement? It is filter reasoning, not a measurement. A diplexer has one branch for UHF and one for VHF, joined at a common port. With the common port on the antenna, the UHF branch passes 436 MHz and attenuates what is on VHF, such as the signal from my own 145 MHz transmitter on the same boom. The VHF port gets a 50 Ω load so that branch sees a known termination instead of an open port.
-This targets the problem of the receiver being overloaded while I transmit, and it lets me hear my own return from the satellite in real time.</code></pre>
+<h2 id="full-duplex-the-two-radios-and-the-diplexer">Full duplex: the two radios and the diplexer</h2>
+<p>My station uses two radios: one transmits while the other receives continuously.
+</p>
+<ul><li><p>The UV-K5(8), from Quansheng, goes straight to the OWA's VHF port. It is the radio that transmits the VHF uplink.
+</p></li></ul>
+<ul><li><p>The KG-UV9D Plus, from Wouxun, is the radio that receives UHF while I transmit on VHF.
+</p></li></ul>
+<ul><li><p>At the UHF radio's input sits a 10 W micro-diplexer used only as a receive filter, connected the unusual way round: the diplexer's UHF port goes to the radio and its "radio" port goes to the antenna's UHF cable.
+</p></li></ul>
+<ul><li><p>The diplexer's VHF port carries a 50 Ω dummy load.
+</p></li></ul>
+<p>
+Why this arrangement? It is filter reasoning, not a measurement. A diplexer has one branch for UHF and one for VHF, joined at a common port. With the common port on the antenna, the UHF branch passes 436 MHz and attenuates what is on VHF, such as the signal from my own 145 MHz transmitter on the same boom. The VHF port gets a 50 Ω load so that branch sees a known termination instead of an open port.</p>
+<p>This targets the problem of the receiver being overloaded while I transmit, and it lets me hear my own return from the satellite in real time.</p>
 <h2 id="how-to-test-it-in-your-city">How to test it in your city</h2>
 <p>The infographic's "Golden tip" is the best advice on this page: run the test yourself.</p>
 <ol><li>Pick a high SO-50 or ISS pass, preferably above 50° elevation.</li><li>Listen to the downlink with the HT whip. Note the background noise and the signal strength when it appears, at the start, middle and end.</li><li>On the next pass, repeat with the directional, pointing at the satellite and then at other regions of the sky.</li><li>Repeat on three days and at two times, one with the house "quiet" and one with everything on.</li><li>Change the antenna orientation: rotate the directional around its axis and see the difference on both bands.</li></ol>
